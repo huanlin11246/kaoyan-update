@@ -10,6 +10,38 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 我国探索全生命周期城市更新规划设计新路径（2026-11-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 2027国考今日开考：345万人报名过审，报录比97：1（2026-11-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 我国首次发现南方猛犸象完整头骨化石（2026-11-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 我国大部持续偏暖江南多地或暖到破纪录 新疆北部仍多降雪（2026-11-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 巡河日记里的绿水青山（2026-11-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 从河长制看河长治（2026-11-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 流域治理成效如何落到红火日子里？（2026-11-05）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 让法治精神春风化雨深入人心（2026-11-29）"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 三部门部署开展2026年全国“宪法宣传周”活动（2026-11-29）"
    },
    {
@@ -378,6 +410,159 @@
      ],
      "answer": 2,
      "analysis": "正确项来自 新华网 2026-11-28 的报道：https://www.news.cn/politics/leaders/20261128/c5b885bff15d4edbb46e2193d78b3de4/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据求是网 2026-11-29 报道：我国探索全生命周期城市更新规划设计新路径。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由求是网公开发布。原文：http://www.qstheory.cn/20261129/6ea64a6f040b4a0d9ffdfcbe5d02bc04/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据人民网 2026-11-29 报道：2027国考今日开考：345万人报名过审，报录比97：1。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-29 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261129/5c6a5bce083445aa95142e6aa7fc3139/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据求是网 2026-11-29 报道：我国首次发现南方猛犸象完整头骨化石。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由求是网公开发布。原文：http://www.qstheory.cn/20261129/319f2a7a54314b3e9498dd6d1355d446/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据中国政府网 2026-11-29 报道：我国大部持续偏暖江南多地或暖到破纪录 新疆北部仍多降雪。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-29 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261129/49e4320570a34ce9b2472ceec394545c/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据人民网 2026-11-29 报道：巡河日记里的绿水青山。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由人民网公开发布。原文：http://society.people.com.cn/n1/2026/1129/c1008-40842199.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据新华网 2026-11-28 报道：从河长制看河长治。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-28 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1128/c1001-40841976.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 5 日）据人民网 2026-11-05 报道：流域治理成效如何落到红火日子里？。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-05 由人民网公开发布。原文：http://society.people.com.cn/n1/2026/1105/c1008-40827889.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据求是网 2026-11-29 报道：让法治精神春风化雨深入人心。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-29 由人民网公开发布，题干误标为求是网。原文：http://society.people.com.cn/n1/2026/1129/c1008-40842386.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据新华网 2026-11-29 报道：2027年度“国考”开考。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由新华网公开发布。原文：https://www.news.cn/photo/20261129/9df17151d21246cc83d130675e791558/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据新华网 2026-11-29 报道：一箭四星 长征六号丙遥三运载火箭发射成功。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由新华网公开发布。原文：https://www.news.cn/tech/20261129/607dbce17bf640bab3823dee8deb9d37/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据新华网 2026-11-29 报道：守望长城，从山到海。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由新华网公开发布。原文：https://www.news.cn/politics/20261129/ed5526003d864b45917c8986116d969a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据求是网 2026-11-29 报道：泉州蟳埔：非遗火爆出圈 古村焕发新生。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-29 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/photo/20261129/bf36b9d1edca43768460d9a289ed4f72/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-29 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "我国探索全生命周期城市更新规划设计新路径",
+      "2027国考今日开考：345万人报名过审，报录比97：1",
+      "我国首次发现南方猛犸象完整头骨化石",
+      "我国大部持续偏暖江南多地或暖到破纪录 新疆北部仍多降雪"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-11-29 的报道：http://www.qstheory.cn/20261129/6ea64a6f040b4a0d9ffdfcbe5d02bc04/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-29 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "我国大部持续偏暖江南多地或暖到破纪录 新疆北部仍多降雪",
+      "巡河日记里的绿水青山",
+      "从河长制看河长治",
+      "流域治理成效如何落到红火日子里？"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-11-05 的报道：http://society.people.com.cn/n1/2026/1105/c1008-40827889.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-05 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "流域治理成效如何落到红火日子里？",
+      "让法治精神春风化雨深入人心",
+      "2027年度“国考”开考",
+      "一箭四星 长征六号丙遥三运载火箭发射成功"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-11-29 的报道：https://www.news.cn/photo/20261129/9df17151d21246cc83d130675e791558/c.html"
     }
    }
   ]
