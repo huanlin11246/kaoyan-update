@@ -1,5 +1,203 @@
 [
  {
+  "id": "d20261129",
+  "date": "2026-11-29",
+  "title": "每日考情 · 11 月 29 日",
+  "tags": [
+   "政治",
+   "时政"
+  ],
+  "highlights": [
+   {
+    "subject": "政治",
+    "text": "[求是网] 持续高质量推进党内法规制度建设（2026-11-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 中老铁路：中老人民的发展路、幸福路、友谊路（2026-11-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 【新闻联播】《求是》杂志发表习近平总书记重要文章《携手共建亚太命运共同体》（2026-11-16）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 2026年第22期《求是》杂志发表习近平总书记重要文章（2026-11-15）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 匠心护非遗 文脉续新篇（2026-11-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 扎实推进文化遗产法治建设（2026-11-08）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 广东奋力构筑文化创新高地（2026-11-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] \"合作是深圳的力量之源\"（2026-11-29）"
+   }
+  ],
+  "items": [
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据求是网 2026-11-28 报道：持续高质量推进党内法规制度建设。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-28 由求是网公开发布。原文：http://www.qstheory.cn/20261128/11588e7f1d6a4b8080472a602fc2506b/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据人民网 2026-11-28 报道：中老铁路：中老人民的发展路、幸福路、友谊路。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-28 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261128/5a86a63e3630486087fdedcc7ba4685f/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 16 日）据求是网 2026-11-16 报道：【新闻联播】《求是》杂志发表习近平总书记重要文章《携手共建亚太命运共同体》。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-16 由求是网公开发布。原文：http://www.qstheory.cn/20261116/8bd911ef0ee2485984c9ae0b3118aa8e/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 15 日）据中国政府网 2026-11-15 报道：2026年第22期《求是》杂志发表习近平总书记重要文章。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-15 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261115/0ba6e3b6a09d4de682db3a4b947ff530/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据人民网 2026-11-29 报道：匠心护非遗 文脉续新篇。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由人民网公开发布。原文：http://ent.people.com.cn/n1/2026/1129/c1012-40842179.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 8 日）据新华网 2026-11-08 报道：扎实推进文化遗产法治建设。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-08 由人民网公开发布，题干误标为新华网。原文：http://ent.people.com.cn/n1/2026/1108/c1012-40829779.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据人民网 2026-11-29 报道：广东奋力构筑文化创新高地。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由人民网公开发布。原文：http://finance.people.com.cn/n1/2026/1129/c1004-40842181.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据求是网 2026-11-29 报道：\"合作是深圳的力量之源\"。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-29 由人民网公开发布，题干误标为求是网。原文：http://finance.people.com.cn/n1/2026/1129/c1004-40842185.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据新华网 2026-11-28 报道：新疆铸牢中华民族共同体意识实践观察。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-28 由新华网公开发布。原文：https://www.news.cn/politics/20261128/196b75ca3ae2499ea13f74ddfc9a3ba6/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据新华网 2026-11-28 报道：雪地龙舟划进“中国雪乡”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-28 由新华网公开发布。原文：https://www.news.cn/photo/20261128/27ad90f3193f4360819eb6fa0894286b/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据新华网 2026-11-28 报道：傣族传统土布：经纬之间蓝纹生。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-28 由新华网公开发布。原文：https://www.news.cn/photo/20261128/23ce1fd7bfae4d38b1e751b7170aef26/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据求是网 2026-11-28 报道：重庆武隆：入境游火爆 境外客源覆盖超120个国家和地区。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-28 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/photo/20261128/4f1a6c818b334d0eb7817ee628192717/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-28 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "持续高质量推进党内法规制度建设",
+      "中老铁路：中老人民的发展路、幸福路、友谊路",
+      "【新闻联播】《求是》杂志发表习近平总书记重要文章《携手共建亚太命运共同体》",
+      "2026年第22期《求是》杂志发表习近平总书记重要文章"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-11-28 的报道：http://www.qstheory.cn/20261128/11588e7f1d6a4b8080472a602fc2506b/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-15 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "2026年第22期《求是》杂志发表习近平总书记重要文章",
+      "匠心护非遗 文脉续新篇",
+      "扎实推进文化遗产法治建设",
+      "广东奋力构筑文化创新高地"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-11-29 的报道：http://finance.people.com.cn/n1/2026/1129/c1004-40842181.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-29 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "广东奋力构筑文化创新高地",
+      "\"合作是深圳的力量之源\"",
+      "新疆铸牢中华民族共同体意识实践观察",
+      "雪地龙舟划进“中国雪乡”"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-11-28 的报道：https://www.news.cn/politics/20261128/196b75ca3ae2499ea13f74ddfc9a3ba6/c.html"
+    }
+   }
+  ]
+ },
+ {
   "id": "d20261128",
   "date": "2026-11-28",
   "title": "每日考情 · 11 月 28 日",
