@@ -10,6 +10,38 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 三部门部署开展2026年全国“宪法宣传周”活动（2026-11-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 第二十八届高交会意向成交金额突破1750亿元（2026-11-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] “南客北上”，“冰雪+”释放消费热动能（2026-11-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 神舟二十三号和神舟二十四号航天员完成在轨交接（2026-11-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 一见·看中国，三座APEC之城的时间印记（2026-11-24）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 一条APEC围巾中的故事（2026-11-25）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] “创新是深圳的活力所在”（2026-11-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 人民日报头版关注:海南打造新时代对外开放重要门户（2026-11-29）"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 持续高质量推进党内法规制度建设（2026-11-28）"
    },
    {
@@ -193,6 +225,159 @@
      ],
      "answer": 2,
      "analysis": "正确项来自 新华网 2026-11-28 的报道：https://www.news.cn/politics/20261128/196b75ca3ae2499ea13f74ddfc9a3ba6/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据求是网 2026-11-29 报道：三部门部署开展2026年全国“宪法宣传周”活动。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由求是网公开发布。原文：http://www.qstheory.cn/20261129/09f28b27e9024fba9753a5dae8d5df1a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据人民网 2026-11-29 报道：第二十八届高交会意向成交金额突破1750亿元。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-29 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261129/a1fd87d85b424278a74b99ffb0166026/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据求是网 2026-11-29 报道：“南客北上”，“冰雪+”释放消费热动能。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由求是网公开发布。原文：http://www.qstheory.cn/20261129/6b2acfaf9a2c473a9da449ad10b3a70f/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据中国政府网 2026-11-29 报道：神舟二十三号和神舟二十四号航天员完成在轨交接。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-29 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261129/32c04d1b9f584c798ea4ad137c5106f5/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 24 日）据人民网 2026-11-24 报道：一见·看中国，三座APEC之城的时间印记。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-24 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1124/c461001-40839732.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据新华网 2026-11-25 报道：一条APEC围巾中的故事。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-25 由人民网公开发布，题干误标为新华网。原文：http://world.people.com.cn/n1/2026/1125/c1002-40839842.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据人民网 2026-11-28 报道：“创新是深圳的活力所在”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-28 由人民网公开发布。原文：https://finance.people.com.cn/n1/2026/1128/c1004-40841978.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据求是网 2026-11-29 报道：人民日报头版关注:海南打造新时代对外开放重要门户。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-29 由人民网公开发布，题干误标为求是网。原文：http://finance.people.com.cn/n1/2026/1129/c1004-40842182.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据新华网 2026-11-28 报道：更高标准推进改革开放。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-28 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261128/c5b885bff15d4edbb46e2193d78b3de4/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据新华网 2026-11-29 报道：中国经济面面观丨赛事经济下一程：从“万亿蓝海”到“山花烂漫”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由新华网公开发布。原文：https://www.news.cn/fortune/20261129/36d5669874c84feaa1b74a56ad8fb7aa/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据新华网 2026-11-29 报道：美丽中国丨雾凇连绵造就冬日“十里画廊”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由新华网公开发布。原文：https://www.news.cn/photo/20261129/ee06469a1d9042ed9c161eb5a62a541a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据求是网 2026-11-29 报道：从保安到文物“医生” 他用爱守护石刻。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-29 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/local/20261129/074b8982c79d4949a6bcde2252466ecd/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-29 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "三部门部署开展2026年全国“宪法宣传周”活动",
+      "第二十八届高交会意向成交金额突破1750亿元",
+      "“南客北上”，“冰雪+”释放消费热动能",
+      "神舟二十三号和神舟二十四号航天员完成在轨交接"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-11-29 的报道：http://www.qstheory.cn/20261129/09f28b27e9024fba9753a5dae8d5df1a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-29 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "神舟二十三号和神舟二十四号航天员完成在轨交接",
+      "一见·看中国，三座APEC之城的时间印记",
+      "一条APEC围巾中的故事",
+      "“创新是深圳的活力所在”"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-11-28 的报道：https://finance.people.com.cn/n1/2026/1128/c1004-40841978.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-28 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "“创新是深圳的活力所在”",
+      "人民日报头版关注:海南打造新时代对外开放重要门户",
+      "更高标准推进改革开放",
+      "中国经济面面观丨赛事经济下一程：从“万亿蓝海”到“山花烂漫”"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-11-28 的报道：https://www.news.cn/politics/leaders/20261128/c5b885bff15d4edbb46e2193d78b3de4/c.html"
     }
    }
   ]
