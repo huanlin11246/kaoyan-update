@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 习近平向联合国教科文组织第21届非遗大会致贺信（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 《习近平的文化情缘》（土耳其语版）在土耳其主流媒体播出（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 进一步发挥有效投资的关键作用（2026-11-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 更加坚决有力地贯彻落实党中央重大决策部署（2026-11-11）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 深刻领会持之以恒推进全面从严治党的指导思想和原则（2026-11-26）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 10年来累计清理河湖库\"四乱\"问题31.5万个（2026-11-30）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：heritage（文化遗产）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：revolutionary（革命的）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：innovation（创新）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 文化走出去的最终指向是什么？（2026-11-30）"
    },
    {
@@ -58,14 +102,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：cooperation（合作）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    },
    {
     "subject": "政治",
@@ -1010,6 +1046,270 @@
       "15.68"
      ],
      "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=16-\\dfrac{3^{2}}{20+8}\\)。"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据求是网 2026-11-30 报道：习近平向联合国教科文组织第21届非遗大会致贺信。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由求是网公开发布。原文：http://www.qstheory.cn/20261130/bd62268376ee49658eb84aa86b516266/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据人民网 2026-11-30 报道：《习近平的文化情缘》（土耳其语版）在土耳其主流媒体播出。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-30 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261130/d4c4cb017e1e4a249f0f619eea08ca3e/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据求是网 2026-11-29 报道：进一步发挥有效投资的关键作用。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由求是网公开发布。原文：http://www.qstheory.cn/20261129/70a2f5ee7816491396be2af53f74f708/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 11 日）据中国共产党新闻网 2026-11-11 报道：更加坚决有力地贯彻落实党中央重大决策部署。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-11 由人民网公开发布，题干误标为中国共产党新闻网。原文：http://opinion.people.com.cn/n1/2026/1111/c461530-40831578.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据人民网 2026-11-26 报道：深刻领会持之以恒推进全面从严治党的指导思想和原则。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-26 由人民网公开发布。原文：http://opinion.people.com.cn/n1/2026/1126/c461530-40840551.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据新华网 2026-11-30 报道：10年来累计清理河湖库\"四乱\"问题31.5万个。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-30 由人民网公开发布，题干误标为新华网。原文：http://env.people.com.cn/n1/2026/1130/c1010-40842923.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据人民网 2026-11-30 报道：高质量发展故事汇|书写亚太共同体建设新篇章。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由人民网公开发布。原文：https://finance.people.com.cn/n1/2026/1130/c1004-40842491.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据中国共产党新闻网 2026-11-29 报道：遗产保护传承谱写新篇章。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-29 由新华网公开发布，题干误标为中国共产党新闻网。原文：https://www.news.cn/politics/leaders/20261129/f52d475960ec41e996a62a28b6830fef/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据新华网 2026-11-30 报道：在场丨五日往返：“太空出差”的12个瞬间。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由新华网公开发布。原文：https://www.news.cn/politics/20261130/81654ce8e9c34dfeaab3ca82b205d8b3/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据新华网 2026-11-30 报道：雄忻高铁河北段开始联调联试。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由新华网公开发布。原文：https://www.news.cn/photo/20261130/ae745e51f4524712bd55d7a76a82018d/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据新华网 2026-11-30 报道：深圳蛇口：“国际会客厅”的开放“接力”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由新华网公开发布。原文：https://www.news.cn/world/20261130/daeb386287df40698e789c8e697bd5c3/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-30 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平向联合国教科文组织第21届非遗大会致贺信",
+      "《习近平的文化情缘》（土耳其语版）在土耳其主流媒体播出",
+      "进一步发挥有效投资的关键作用",
+      "更加坚决有力地贯彻落实党中央重大决策部署"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-11-30 的报道：http://www.qstheory.cn/20261130/bd62268376ee49658eb84aa86b516266/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-11 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "更加坚决有力地贯彻落实党中央重大决策部署",
+      "深刻领会持之以恒推进全面从严治党的指导思想和原则",
+      "10年来累计清理河湖库\"四乱\"问题31.5万个",
+      "高质量发展故事汇|书写亚太共同体建设新篇章"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-11-30 的报道：https://finance.people.com.cn/n1/2026/1130/c1004-40842491.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-30 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "高质量发展故事汇|书写亚太共同体建设新篇章",
+      "遗产保护传承谱写新篇章",
+      "在场丨五日往返：“太空出差”的12个瞬间",
+      "雄忻高铁河北段开始联调联试"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-11-30 的报道：https://www.news.cn/politics/20261130/81654ce8e9c34dfeaab3ca82b205d8b3/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Xi sends congratulatory letter to UNESCO meeting on intangible cultural heritage** 其中的 “heritage” 最接近的意思是（　）",
+     "options": [
+      "改革",
+      "公民的",
+      "人口",
+      "文化遗产"
+     ],
+     "answer": 3,
+     "analysis": "“heritage” 在新闻中意为「文化遗产」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0cd702e4b03ebf8519f5d6.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Tianjin preserves martyr's rich revolutionary legacy** 其中的 “revolutionary” 最接近的意思是（　）",
+     "options": [
+      "革命的",
+      "选举",
+      "博物馆",
+      "半导体"
+     ],
+     "answer": 0,
+     "analysis": "“revolutionary” 在新闻中意为「革命的」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0cc869e4b03ebf8519f4e2.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Innovation redraws biz map across Asia-Pacific** 其中的 “innovation” 最接近的意思是（　）",
+     "options": [
+      "投资",
+      "创新",
+      "艺术",
+      "经济"
+     ],
+     "answer": 1,
+     "analysis": "“innovation” 在新闻中意为「创新」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0ccfbce4b03ebf8519f56e.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China's economic evolution creating fresh opportunities** 其中的 “economic” 最接近的意思是（　）",
+     "options": [
+      "合作",
+      "现代化",
+      "航空",
+      "经济的"
+     ],
+     "answer": 3,
+     "analysis": "“economic” 在新闻中意为「经济的」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0cccd1e4b03ebf8519f530.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Clarins confident in skincare market** 其中的 “market” 最接近的意思是（　）",
+     "options": [
+      "市场",
+      "立法",
+      "议会",
+      "政策"
+     ],
+     "answer": 0,
+     "analysis": "“market” 在新闻中意为「市场」。原文：https://www.chinadaily.com.cn/a/202611/28/WS6b0a18ade4b03ebf8519f25b.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Millions take national civil service exam** 其中的 “civil” 最接近的意思是（　）",
+     "options": [
+      "购物",
+      "医疗保健",
+      "体育",
+      "公民的"
+     ],
+     "answer": 3,
+     "analysis": "“civil” 在新闻中意为「公民的」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0cbc1de4b03ebf8519f49a.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**New AI platform to bolster Earth science research** 其中的 “research” 最接近的意思是（　）",
+     "options": [
+      "住房",
+      "研究",
+      "政策",
+      "遗产"
+     ],
+     "answer": 1,
+     "analysis": "“research” 在新闻中意为「研究」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0ccc49e4b03ebf8519f523.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Reporters and influencers uncover BRICS cooperation in Hangzhou** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "合作",
+      "就业",
+      "绿色的",
+      "人口"
+     ],
+     "answer": 0,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202611/27/WS6b0982dfe4b03ebf8519f1c1.html"
     }
    }
   ]
