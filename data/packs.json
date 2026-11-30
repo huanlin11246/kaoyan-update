@@ -2,12 +2,71 @@
  {
   "id": "d20261130",
   "date": "2026-11-30",
-  "title": "每日考情 · 11 月 30 日",
+  "title": "每日全科新题 · 11 月 30 日",
   "tags": [
-   "政治",
-   "时政"
+   "全科",
+   "时政",
+   "词汇",
+   "计算",
+   "电路"
   ],
   "highlights": [
+   {
+    "subject": "政治",
+    "text": "[求是网] 文化走出去的最终指向是什么？（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 文化如何更好走出去？（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 文化走出去，拿什么走？（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 全方位夯实国家粮食安全根基（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 更多资金资源投资于人（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 坚持和加强党中央集中统一领导（2026-11-30）"
+   },
+   {
+    "subject": "英语",
+    "text": "每日一词：All-China Federation of Trade Unions = 中华全国总工会"
+   },
+   {
+    "subject": "英语",
+    "text": "每日一词：Space Day of China = 中国航天日"
+   },
+   {
+    "subject": "英语",
+    "text": "每日一词：services industry's opening-up = 服务业扩大开放"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：capsule（太空舱）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：shopping（购物）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：cooperation（合作）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
    {
     "subject": "政治",
     "text": "[求是网] 我国扩大有效投资潜力巨大（2026-11-29）"
@@ -175,6 +234,782 @@
      ],
      "answer": 2,
      "analysis": "正确项来自 新华网 2026-11-30 的报道：https://www.news.cn/photo/20261130/f52906514b024d15beb39cd1a85a0ea1/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据求是网 2026-11-30 报道：文化走出去的最终指向是什么？。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由求是网公开发布。原文：http://www.qstheory.cn/20261130/8871ce13fb9b4d669a41e6abd420b028/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据人民网 2026-11-30 报道：文化如何更好走出去？。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-30 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261130/d8d715c4d9fa4fadaa2089b13f2f3352/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据求是网 2026-11-30 报道：文化走出去，拿什么走？。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由求是网公开发布。原文：http://www.qstheory.cn/20261130/32547493ef9c43f2b960d4d528b6c9df/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据中国共产党新闻网 2026-11-30 报道：全方位夯实国家粮食安全根基。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-30 由人民网公开发布，题干误标为中国共产党新闻网。原文：http://politics.people.com.cn/n1/2026/1130/c461001-40842483.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据人民网 2026-11-30 报道：更多资金资源投资于人。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由人民网公开发布。原文：https://finance.people.com.cn/n1/2026/1130/c1004-40842471.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据新华网 2026-11-30 报道：坚持和加强党中央集中统一领导。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-30 由人民网公开发布，题干误标为新华网。原文：http://opinion.people.com.cn/n1/2026/1130/c461530-40842488.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据人民网 2026-11-30 报道：中国共产党如何引领中国创造发展奇迹。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由人民网公开发布。原文：https://world.people.com.cn/n1/2026/1130/c1002-40842476.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据中国共产党新闻网 2026-11-30 报道：深刻理解讲信修睦、亲仁善邻的交往之道。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-30 由新华网公开发布，题干误标为中国共产党新闻网。原文：https://www.news.cn/politics/leaders/20261130/4a0dc2faa2934572bd7555c1c85640c0/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据新华网 2026-11-29 报道：蓄势聚能阔步行——11月全国各地经济社会发展观察。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由新华网公开发布。原文：https://www.news.cn/fortune/20261129/f8aed46c7740480192b96ca220d6fc49/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据新华网 2026-11-29 报道：9000万次播放的独腿篮球青年，后来怎么样了。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由新华网公开发布。原文：https://www.news.cn/sports/20261129/a0931034a24b45c4a320eae1e8e31b9b/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据新华网 2026-11-27 报道：11·29 为你而i。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-27 由新华网公开发布。原文：https://www.news.cn/enterprise/20261127/ee409809fc224a48a27ae60deab13386/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-30 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "文化走出去的最终指向是什么？",
+      "文化如何更好走出去？",
+      "文化走出去，拿什么走？",
+      "全方位夯实国家粮食安全根基"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-11-30 的报道：http://www.qstheory.cn/20261130/8871ce13fb9b4d669a41e6abd420b028/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-30 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "全方位夯实国家粮食安全根基",
+      "更多资金资源投资于人",
+      "坚持和加强党中央集中统一领导",
+      "中国共产党如何引领中国创造发展奇迹"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-11-30 的报道：https://world.people.com.cn/n1/2026/1130/c1002-40842476.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-30 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中国共产党如何引领中国创造发展奇迹",
+      "深刻理解讲信修睦、亲仁善邻的交往之道",
+      "蓄势聚能阔步行——11月全国各地经济社会发展观察",
+      "9000万次播放的独腿篮球青年，后来怎么样了"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-11-29 的报道：https://www.news.cn/fortune/20261129/f8aed46c7740480192b96ca220d6fc49/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/cloze",
+    "q": {
+     "type": "choice",
+     "stem": "《中国日报》每日一词收录 **All-China Federation of Trade Unions**，它的汉语意思是（　）",
+     "options": [
+      "AI+医疗",
+      "中越人文交流年",
+      "中华全国总工会",
+      "中老铁路"
+     ],
+     "answer": 2,
+     "analysis": "“All-China Federation of Trade Unions” 对应汉语「中华全国总工会」。原文：https://language.chinadaily.com.cn/a/202505/07/WS681b18fba310a04af22bdeef.html"
+    }
+   },
+   {
+    "path": "english/eng2/cloze",
+    "q": {
+     "type": "choice",
+     "stem": "《中国日报》每日一词收录 **Space Day of China**，它的汉语意思是（　）",
+     "options": [
+      "中国航天日",
+      "中华全国总工会",
+      "自由贸易试验区",
+      "服务业扩大开放"
+     ],
+     "answer": 0,
+     "analysis": "“Space Day of China” 对应汉语「中国航天日」。原文：https://language.chinadaily.com.cn/a/202504/25/WS680b541ca3104d9fd3821a51.html"
+    }
+   },
+   {
+    "path": "english/eng1/cloze",
+    "q": {
+     "type": "choice",
+     "stem": "《中国日报》每日一词收录 **services industry's opening-up**，它的汉语意思是（　）",
+     "options": [
+      "家政服务消费",
+      "服务业扩大开放",
+      "中老铁路",
+      "自由贸易试验区"
+     ],
+     "answer": 1,
+     "analysis": "“services industry's opening-up” 对应汉语「服务业扩大开放」。原文：https://language.chinadaily.com.cn/a/202504/25/WS680afa0fa3104d9fd38218cf.html"
+    }
+   },
+   {
+    "path": "english/eng2/cloze",
+    "q": {
+     "type": "choice",
+     "stem": "《中国日报》每日一词收录 **pilot free trade zones**，它的汉语意思是（　）",
+     "options": [
+      "AI+医疗",
+      "中越人文交流年",
+      "自由贸易试验区",
+      "服务业扩大开放"
+     ],
+     "answer": 2,
+     "analysis": "“pilot free trade zones” 对应汉语「自由贸易试验区」。原文：https://language.chinadaily.com.cn/a/202504/24/WS68099ec7a3104d9fd382140a.html"
+    }
+   },
+   {
+    "path": "english/eng1/cloze",
+    "q": {
+     "type": "choice",
+     "stem": "《中国日报》每日一词收录 **AI-powered healthcare**，它的汉语意思是（　）",
+     "options": [
+      "中华全国总工会",
+      "服务业扩大开放",
+      "中老铁路",
+      "AI+医疗"
+     ],
+     "answer": 3,
+     "analysis": "“AI-powered healthcare” 对应汉语「AI+医疗」。原文：https://language.chinadaily.com.cn/a/202504/23/WS6808358ea3104d9fd3820ee3.html"
+    }
+   },
+   {
+    "path": "english/eng2/cloze",
+    "q": {
+     "type": "choice",
+     "stem": "《中国日报》每日一词收录 **domestic services consumption**，它的汉语意思是（　）",
+     "options": [
+      "中老铁路",
+      "服务业扩大开放",
+      "家政服务消费",
+      "中华全国总工会"
+     ],
+     "answer": 2,
+     "analysis": "“domestic services consumption” 对应汉语「家政服务消费」。原文：https://language.chinadaily.com.cn/a/202504/22/WS6806e57aa3104d9fd3820b99.html"
+    }
+   },
+   {
+    "path": "english/eng1/cloze",
+    "q": {
+     "type": "choice",
+     "stem": "《中国日报》每日一词收录 **multilateral trading system**，它的汉语意思是（　）",
+     "options": [
+      "自由贸易试验区",
+      "中华全国总工会",
+      "AI+医疗",
+      "多边贸易体制"
+     ],
+     "answer": 3,
+     "analysis": "“multilateral trading system” 对应汉语「多边贸易体制」。原文：https://language.chinadaily.com.cn/a/202504/17/WS6800c13ca3104d9fd3820082.html"
+    }
+   },
+   {
+    "path": "english/eng2/cloze",
+    "q": {
+     "type": "choice",
+     "stem": "《中国日报》每日一词收录 **China-Laos Railway**，它的汉语意思是（　）",
+     "options": [
+      "中老铁路",
+      "中国航天日",
+      "多边贸易体制",
+      "中华全国总工会"
+     ],
+     "answer": 0,
+     "analysis": "“China-Laos Railway” 对应汉语「中老铁路」。原文：https://language.chinadaily.com.cn/a/202504/16/WS67ff75c7a3104d9fd381fb87.html"
+    }
+   },
+   {
+    "path": "english/eng1/cloze",
+    "q": {
+     "type": "choice",
+     "stem": "《中国日报》每日一词收录 **China-Vietnam Year of People-to-People Exchanges**，它的汉语意思是（　）",
+     "options": [
+      "中越人文交流年",
+      "AI+医疗",
+      "服务业扩大开放",
+      "中华全国总工会"
+     ],
+     "answer": 0,
+     "analysis": "“China-Vietnam Year of People-to-People Exchanges” 对应汉语「中越人文交流年」。原文：https://language.chinadaily.com.cn/a/202504/15/WS67fe2469a3104d9fd381f719.html"
+    }
+   },
+   {
+    "path": "english/eng1/cloze",
+    "q": {
+     "type": "judge",
+     "stem": "《中国日报》每日一词中，**All-China Federation of Trade Unions** 的汉语表述是「中国航天日」。（　）",
+     "answer": true,
+     "analysis": "All-China Federation of Trade Unions 对应「中华全国总工会」。原文：https://language.chinadaily.com.cn/a/202505/07/WS681b18fba310a04af22bdeef.html"
+    }
+   },
+   {
+    "path": "english/eng1/cloze",
+    "q": {
+     "type": "judge",
+     "stem": "《中国日报》每日一词中，**services industry's opening-up** 的汉语表述是「服务业扩大开放」。（　）",
+     "answer": false,
+     "analysis": "services industry's opening-up 对应「服务业扩大开放」，不是「自由贸易试验区」。原文：https://language.chinadaily.com.cn/a/202504/25/WS680afa0fa3104d9fd38218cf.html"
+    }
+   },
+   {
+    "path": "english/eng1/cloze",
+    "q": {
+     "type": "judge",
+     "stem": "《中国日报》每日一词中，**AI-powered healthcare** 的汉语表述是「家政服务消费」。（　）",
+     "answer": true,
+     "analysis": "AI-powered healthcare 对应「AI+医疗」。原文：https://language.chinadaily.com.cn/a/202504/23/WS6808358ea3104d9fd3820ee3.html"
+    }
+   },
+   {
+    "path": "english/eng1/cloze",
+    "q": {
+     "type": "judge",
+     "stem": "《中国日报》每日一词中，**multilateral trading system** 的汉语表述是「多边贸易体制」。（　）",
+     "answer": false,
+     "analysis": "multilateral trading system 对应「多边贸易体制」，不是「中老铁路」。原文：https://language.chinadaily.com.cn/a/202504/17/WS6800c13ca3104d9fd3820082.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China's Shenzhou XXIII return capsule touches down on Earth** 其中的 “capsule” 最接近的意思是（　）",
+     "options": [
+      "太空舱",
+      "法院",
+      "进口",
+      "碳"
+     ],
+     "answer": 0,
+     "analysis": "“capsule” 在新闻中意为「太空舱」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0c97ede4b03ebf8519f435.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Shanghai's luxury shopping image built brick by brick** 其中的 “shopping” 最接近的意思是（　）",
+     "options": [
+      "购物",
+      "关税",
+      "航运",
+      "粮食"
+     ],
+     "answer": 0,
+     "analysis": "“shopping” 在新闻中意为「购物」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0cb9c4e4b03ebf8519f471.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Dutch FM: Optimistic on Netherlands-China cooperation** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "城市的",
+      "人口",
+      "经济",
+      "合作"
+     ],
+     "answer": 3,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202611/29/WS6b0b7cafe4b03ebf8519f39e.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Pakistani PM lauds astronaut's mission** 其中的 “astronaut” 最接近的意思是（　）",
+     "options": [
+      "改革",
+      "市场",
+      "绿色的",
+      "航天员"
+     ],
+     "answer": 3,
+     "analysis": "“astronaut” 在新闻中意为「航天员」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0cad83e4b03ebf8519f449.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**UNEP official hails China's climate role, experience** 其中的 “climate” 最接近的意思是（　）",
+     "options": [
+      "可再生的",
+      "教练",
+      "气候",
+      "就业"
+     ],
+     "answer": 2,
+     "analysis": "“climate” 在新闻中意为「气候」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0cb101e4b03ebf8519f457.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Seed of hope blossoms into thriving operation** 其中的 “seed” 最接近的意思是（　）",
+     "options": [
+      "冠军",
+      "就业",
+      "卫星",
+      "种子"
+     ],
+     "answer": 3,
+     "analysis": "“seed” 在新闻中意为「种子」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0cc76ae4b03ebf8519f4dd.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Free stopover tours boost traveler experiences** 其中的 “traveler” 最接近的意思是（　）",
+     "options": [
+      "绿色的",
+      "博物馆",
+      "旅客",
+      "投资"
+     ],
+     "answer": 2,
+     "analysis": "“traveler” 在新闻中意为「旅客」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0cc8b1e4b03ebf8519f4e6.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Recycled waste heat utilized for warmth in Inner Mongolia** 其中的 “recycled” 最接近的意思是（　）",
+     "options": [
+      "艺术",
+      "市场",
+      "投资",
+      "回收利用的"
+     ],
+     "answer": 3,
+     "analysis": "“recycled” 在新闻中意为「回收利用的」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0ccb21e4b03ebf8519f501.html"
+    }
+   },
+   {
+    "path": "math/math1/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求极限 \\(\\lim\\limits_{x\\to0}\\dfrac{\\sin 7x}{2x}\\)。",
+     "answer": "7/2",
+     "accept": [
+      "7/2",
+      "3.50",
+      "3.50"
+     ],
+     "analysis": "\\(x\\to0\\) 时 \\(\\sin 7x\\sim 7x\\)，原式 \\(=\\dfrac{7}{2}\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "设 \\(f(x)=x^{3}+2x^{2}-2x\\)，求 \\(f'(1)\\)。",
+     "answer": "5",
+     "accept": [
+      "5"
+     ],
+     "analysis": "\\(f'(x)=3x^{2}+4x-2\\)，代入 \\(x=1\\) 得 \\(5\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求定积分 \\(\\int_{0}^{1}(x+4)\\,\\mathrm{d}x\\)。",
+     "answer": "9/2",
+     "accept": [
+      "9/2",
+      "4.50",
+      "4.50"
+     ],
+     "analysis": "\\(\\left[\\dfrac{1}{2}x^{2}+4x\\right]_{0}^{1}=9/2\\)。"
+    }
+   },
+   {
+    "path": "math/math2/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求极限 \\(\\lim\\limits_{x\\to0}\\dfrac{\\sin 6x}{5x}\\)。",
+     "answer": "6/5",
+     "accept": [
+      "6/5",
+      "1.20",
+      "1.20"
+     ],
+     "analysis": "\\(x\\to0\\) 时 \\(\\sin 6x\\sim 6x\\)，原式 \\(=\\dfrac{6}{5}\\)。"
+    }
+   },
+   {
+    "path": "math/math2/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "设 \\(f(x)=x^{3}+2x^{2}-1x\\)，求 \\(f'(1)\\)。",
+     "answer": "6",
+     "accept": [
+      "6"
+     ],
+     "analysis": "\\(f'(x)=3x^{2}+4x-1\\)，代入 \\(x=1\\) 得 \\(6\\)。"
+    }
+   },
+   {
+    "path": "math/math2/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求定积分 \\(\\int_{0}^{3}(2x+4)\\,\\mathrm{d}x\\)。",
+     "answer": "21",
+     "accept": [
+      "21",
+      "21.00"
+     ],
+     "analysis": "\\(\\left[\\dfrac{2}{2}x^{2}+4x\\right]_{0}^{3}=21\\)。"
+    }
+   },
+   {
+    "path": "math/math1/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "计算二阶行列式 \\(\\begin{vmatrix}2&3\\\\4&6\\end{vmatrix}\\)。",
+     "answer": "0",
+     "accept": [
+      "0"
+     ],
+     "analysis": "二阶行列式 \\(=ad-bc=2\\times6-3\\times4=0\\)。"
+    }
+   },
+   {
+    "path": "math/math1/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "矩阵 \\(A=\\begin{bmatrix}4&2\\\\0&2\\end{bmatrix}\\) 的两个特征值之和为多少？",
+     "answer": "6",
+     "accept": [
+      "6"
+     ],
+     "analysis": "上三角矩阵的特征值就是对角元 \\(4,2\\)，其和为迹 \\(6\\)。"
+    }
+   },
+   {
+    "path": "math/math2/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "计算二阶行列式 \\(\\begin{vmatrix}3&6\\\\5&3\\end{vmatrix}\\)。",
+     "answer": "-21",
+     "accept": [
+      "-21"
+     ],
+     "analysis": "二阶行列式 \\(=ad-bc=3\\times3-6\\times5=-21\\)。"
+    }
+   },
+   {
+    "path": "math/math2/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "矩阵 \\(A=\\begin{bmatrix}1&3\\\\0&3\\end{bmatrix}\\) 的两个特征值之和为多少？",
+     "answer": "4",
+     "accept": [
+      "4"
+     ],
+     "analysis": "上三角矩阵的特征值就是对角元 \\(1,3\\)，其和为迹 \\(4\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gailv",
+    "q": {
+     "type": "calc",
+     "stem": "袋中有 6 个白球、5 个黑球，随机取出一球，取到白球的概率是（　）。",
+     "answer": "6/11",
+     "accept": [
+      "6/11",
+      "6/11",
+      "0.55"
+     ],
+     "analysis": "古典概型，\\(P=\\dfrac{6}{6+5}=6/11\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gailv",
+    "q": {
+     "type": "calc",
+     "stem": "已知 \\(P(A)=3/10,\\ P(B)=2/5,\\ P(AB)=1/10\\)，求 \\(P(A\\cup B)\\)。",
+     "answer": "3/5",
+     "accept": [
+      "3/5",
+      "0.60"
+     ],
+     "analysis": "\\(P(A\\cup B)=P(A)+P(B)-P(AB)=3/5\\)。"
+    }
+   },
+   {
+    "path": "circuit/laws",
+    "q": {
+     "type": "calc",
+     "stem": "三个电阻 \\(R_1=2\\,\\Omega,R_2=9\\,\\Omega,R_3=2\\,\\Omega\\) 串联接在 \\(28\\,\\text{V}\\) 电压源上，求电流 \\(I\\)（A）。",
+     "answer": "28/13",
+     "accept": [
+      "28/13",
+      "2.15"
+     ],
+     "analysis": "\\(I=\\dfrac{U}{R_1+R_2+R_3}=\\dfrac{28}{13}\\)。"
+    }
+   },
+   {
+    "path": "circuit/laws",
+    "q": {
+     "type": "calc",
+     "stem": "\\(R=2\\,\\Omega\\) 的电阻流过 \\(I=9\\,\\text{A}\\) 的电流，求它吸收的功率（W）。",
+     "answer": "162",
+     "accept": [
+      "162"
+     ],
+     "analysis": "\\(P=RI^{2}=2\\times9^{2}\\)。"
+    }
+   },
+   {
+    "path": "circuit/equiv",
+    "q": {
+     "type": "calc",
+     "stem": "\\(R_1=2\\,\\Omega\\) 与 \\(R_2=9\\,\\Omega\\) 并联，求等效电阻（\\(\\Omega\\)）。",
+     "answer": "18/11",
+     "accept": [
+      "18/11",
+      "1.64"
+     ],
+     "analysis": "\\(R_{eq}=\\dfrac{R_1R_2}{R_1+R_2}=\\dfrac{18}{11}\\)。"
+    }
+   },
+   {
+    "path": "circuit/analysis",
+    "q": {
+     "type": "calc",
+     "stem": "节点电路中，\\(5\\,\\text{A}\\) 电流源全部注入某节点，该节点经 \\(R_1=2\\,\\Omega\\) 与 \\(R_2=9\\,\\Omega\\) 接地，求节点电压（V）。",
+     "answer": "90/11",
+     "accept": [
+      "90/11",
+      "8.18"
+     ],
+     "analysis": "节点方程 \\(\\left(\\dfrac1{2}+\\dfrac1{9}\\right)U=5\\)，解得 \\(U=90/11\\)。"
+    }
+   },
+   {
+    "path": "circuit/theorems",
+    "q": {
+     "type": "calc",
+     "stem": "戴维南等效电路中 \\(U_{oc}=13\\,\\text{V}\\)，\\(R_{eq}=\\dfrac{2\\times9}{2+9}\\,\\Omega\\)，求负载可获得的最大功率（W）。",
+     "answer": "1859/72",
+     "accept": [
+      "1859/72",
+      "25.82"
+     ],
+     "analysis": "最大功率 \\(P_{max}=\\dfrac{U_{oc}^{2}}{4R_{eq}}=1859/72\\)。"
+    }
+   },
+   {
+    "path": "circuit/opamp",
+    "q": {
+     "type": "calc",
+     "stem": "反相放大电路中 \\(R_f=54\\,\\text{k}\\Omega\\)，\\(R_1=6\\,\\text{k}\\Omega\\)，\\(u_i=4\\,\\text{mV}\\)，求 \\(u_o\\)（mV）。",
+     "answer": "-36",
+     "accept": [
+      "-36"
+     ],
+     "analysis": "\\(u_o=-\\dfrac{R_f}{R_1}u_i=-\\dfrac{54}{6}\\times4\\)。"
+    }
+   },
+   {
+    "path": "circuit/energystore",
+    "q": {
+     "type": "calc",
+     "stem": "\\(C=11\\,\\mu\\text{F}\\) 的电容两端电压为 \\(5\\,\\text{V}\\)，求储存的电场能量（mJ）。",
+     "answer": "11/80",
+     "accept": [
+      "11/80",
+      "0.14"
+     ],
+     "analysis": "\\(W=\\dfrac12CU^{2}=\\dfrac12\\times11\\,\\mu\\text{F}\\times(5\\,\\text{V})^{2}\\)。"
+    }
+   },
+   {
+    "path": "circuit/dynamic",
+    "q": {
+     "type": "calc",
+     "stem": "\\(R=2\\,\\text{k}\\Omega\\) 与 \\(C=11\\,\\mu\\text{F}\\) 构成一阶 RC 电路，求时间常数 \\(\\tau\\)（ms）。",
+     "answer": "11/500",
+     "accept": [
+      "11/500",
+      "0.02"
+     ],
+     "analysis": "\\(\\tau=RC=2\\,\\text{k}\\Omega\\times11\\,\\mu\\text{F}\\)。"
+    }
+   },
+   {
+    "path": "circuit/sinusoid",
+    "q": {
+     "type": "calc",
+     "stem": "阻抗 \\(Z=4+j3\\,\\Omega\\)，求其模 \\(|Z|\\)（\\(\\Omega\\)，保留两位小数）。",
+     "answer": "5.0",
+     "accept": [
+      "5.0"
+     ],
+     "analysis": "\\(|Z|=\\sqrt{R^{2}+X^{2}}=\\sqrt{4^{2}+3^{2}}\\)。"
+    }
+   },
+   {
+    "path": "circuit/frequency",
+    "q": {
+     "type": "calc",
+     "stem": "RLC 串联电路中 \\(L=18\\,\\text{mH}\\)，\\(C=28\\,\\mu\\text{F}\\)，求谐振频率 \\(f_0\\)（Hz，保留一位小数）。",
+     "answer": "224.2",
+     "accept": [
+      "224.2"
+     ],
+     "analysis": "\\(f_0=\\dfrac1{2\\pi\\sqrt{LC}}\\)，代入 \\(L=18\\,\\text{mH},C=28\\,\\mu\\text{F}\\)。"
+    }
+   },
+   {
+    "path": "circuit/coupling",
+    "q": {
+     "type": "calc",
+     "stem": "两线圈 \\(L_1=19\\,\\text{mH}\\)，\\(L_2=9\\,\\text{mH}\\)，耦合系数 \\(k=0.4\\)，求互感 \\(M\\)（mH）。",
+     "answer": "5.23",
+     "accept": [
+      "5.23"
+     ],
+     "analysis": "\\(M=k\\sqrt{L_1L_2}=0.4\\times\\sqrt{19\\times9}\\)。"
+    }
+   },
+   {
+    "path": "circuit/threephase",
+    "q": {
+     "type": "calc",
+     "stem": "三相电源线电压为 \\(415\\,\\text{V}\\)，对称星形负载的相电压是多少 V（保留一位小数）？",
+     "answer": "239.6",
+     "accept": [
+      "239.6"
+     ],
+     "analysis": "星形连接 \\(U_l=\\sqrt3 U_p\\)，故 \\(U_p=\\dfrac{415}{\\sqrt3}\\)。"
+    }
+   },
+   {
+    "path": "circuit/nonsinusoid",
+    "q": {
+     "type": "calc",
+     "stem": "非正弦电流 \\(i(t)=8+10\\sin\\omega t\\,\\text{A}\\)，求其有效值（A，保留两位小数）。",
+     "answer": "10.68",
+     "accept": [
+      "10.68"
+     ],
+     "analysis": "\\(I=\\sqrt{8^{2}+\\left(\\dfrac{10}{\\sqrt2}\\right)^{2}}\\)。"
+    }
+   },
+   {
+    "path": "circuit/laplace",
+    "q": {
+     "type": "calc",
+     "stem": "已知 \\(F(s)=\\dfrac1{s+4}\\)，求初值 \\(f(0_+)\\)。",
+     "answer": "1",
+     "accept": [
+      "1"
+     ],
+     "analysis": "初值定理 \\(f(0_+)=\\lim\\limits_{s\\to\\infty}sF(s)=\\lim\\limits_{s\\to\\infty}\\dfrac{s}{s+4}=1\\)。"
+    }
+   },
+   {
+    "path": "circuit/twoport",
+    "q": {
+     "type": "calc",
+     "stem": "二端口 \\(Z_{11}=16\\,\\Omega,Z_{12}=Z_{21}=3\\,\\Omega,Z_{22}=20\\,\\Omega\\)，负载 \\(Z_L=8\\,\\Omega\\)，求输入阻抗（\\(\\Omega\\)）。",
+     "answer": "439/28",
+     "accept": [
+      "439/28",
+      "15.68"
+     ],
+     "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=16-\\dfrac{3^{2}}{20+8}\\)。"
     }
    }
   ]
