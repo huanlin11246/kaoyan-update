@@ -1,4 +1,4 @@
-name: 每日考情
+name: 每日全科新题
 
 on:
   schedule:
@@ -62,8 +62,8 @@ jobs:
         with:
           script: |
             const code = process.env.CODE;
-            const title = `每日考情自动更新异常（${new Date().toISOString().slice(0, 10)}）`;
-            const why = code === "2" ? "五个来源都取不到 30 天内的新条目（可能站点改版或被限流）。" : `抓取脚本异常退出（码 ${code}）。`;
+            const title = `每日全科新题自动更新异常（${new Date().toISOString().slice(0, 10)}）`;
+            const why = code === "2" ? "全科都没有生成任何题目（政治源限流、英语源改版且模板也异常）。" : `抓取脚本异常退出（码 ${code}）。`;
             const body = [
               why,
               "",
@@ -74,7 +74,7 @@ jobs:
             const open = await github.rest.issues.listForRepo({
               owner: context.repo.owner, repo: context.repo.repo, state: "open",
             });
-            const same = open.data.find((i) => i.title.startsWith("每日考情自动更新异常"));
+            const same = open.data.find((i) => i.title.startsWith("每日全科新题自动更新异常"));
             if (same) {
               await github.rest.issues.createComment({
                 owner: context.repo.owner, repo: context.repo.repo, issue_number: same.number, body,
