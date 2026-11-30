@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[中国政府网] 跨境赌博防治条例（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平对法治宣传教育工作作出重要指示（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 《习近平法治思想学习纲要（2025年版）》英文版出版发行（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 神舟二十三号载人飞船返回舱成功着陆 首次中外航天员联合飞行顺利完成（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 12月新规，一起来看（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 习近平：弘扬社会主义法治精神 努力形成全社会尊法学法守法用法的良好氛围（2026-11-30）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：education（教育）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：cooperation（合作）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：port（港口）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 习近平向联合国教科文组织第21届非遗大会致贺信（2026-11-30）"
    },
    {
@@ -46,14 +90,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：innovation（创新）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    },
    {
     "subject": "政治",
@@ -98,10 +134,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：shopping（购物）"
-   },
-   {
-    "subject": "英语",
-    "text": "新闻词义：cooperation（合作）"
    },
    {
     "subject": "政治",
@@ -1310,6 +1342,321 @@
      ],
      "answer": 0,
      "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202611/27/WS6b0982dfe4b03ebf8519f1c1.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据中国政府网 2026-11-30 报道：跨境赌博防治条例。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由中国政府网公开发布。原文：https://www.gov.cn/zhengce/content/202611/content_7087643.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据人民网 2026-11-30 报道：习近平对法治宣传教育工作作出重要指示。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-30 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261130/eb81debe8eef424cb6a5bbc46d09bc50/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据求是网 2026-11-30 报道：《习近平法治思想学习纲要（2025年版）》英文版出版发行。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由求是网公开发布。原文：http://www.qstheory.cn/20261130/0008766a434b451fb75ae5cca924f3af/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据中国政府网 2026-11-30 报道：神舟二十三号载人飞船返回舱成功着陆 首次中外航天员联合飞行顺利完成。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-30 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261130/f310d9425fda400d8125742ae9173b07/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据求是网 2026-11-30 报道：12月新规，一起来看。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由求是网公开发布。原文：http://www.qstheory.cn/20261130/7609a2ac06404f61b0b0ed86ed13c2d2/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据人民网 2026-11-30 报道：习近平：弘扬社会主义法治精神 努力形成全社会尊法学法守法用法的良好氛围。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-30 由中国共产党新闻网公开发布，题干误标为人民网。原文：https://cpc.people.com.cn/n1/2026/1130/c64094-40843194.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据中国共产党新闻网 2026-11-30 报道：《求是》发表习近平总书记重要文章《使互联网成为思想引领、道德培育、文化传承的重要阵地》。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由中国共产党新闻网公开发布。原文：https://cpc.people.com.cn/n1/2026/1130/c64094-40843072.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据求是网 2026-11-30 报道：网络生态治理是网络强国建设的重要任务，事关国家发展和安全，事关人民群众切身利益。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-30 由人民网公开发布，题干误标为求是网。原文：http://politics.people.com.cn/n1/2026/1130/c1024-40843060.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据人民网 2026-11-30 报道：习近平文化思想引领非物质文化遗产保护传承谱写新篇章。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1130/c461001-40843211.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据人民网 2026-11-30 报道：李强签署国务院令。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1130/c1024-40843209.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据人民网 2026-11-30 报道：《跨境赌博防治条例》。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由人民网公开发布。原文：http://society.people.com.cn/n1/2026/1130/c1008-40843210.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据求是网 2026-11-30 报道：神舟二十三号：凌月归来。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-30 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/photo/20261130/cddd6b28258942a8b66a94b9f27a7c2a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据新华网 2026-11-30 报道：空军八一飞行表演队飞抵广东珠海 将亮相中国航展。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由新华网公开发布。原文：https://www.news.cn/photo/20261130/a95d6db7d3d94410ad45d44289de6dd3/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据人民网 2026-11-30 报道：中国海警位中国台湾岛以东海域依法开展常态化执法巡查。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-30 由新华网公开发布，题干误标为人民网。原文：https://www.news.cn/politics/20261130/d06099fceb5948c4acff3b1be87678e5/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据新华网 2026-11-30 报道：联合国教科文组织第21届非遗大会在福建厦门开幕。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由新华网公开发布。原文：https://www.news.cn/photo/20261130/3da71429f63149c4a176233a3f0defd1/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-30 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "跨境赌博防治条例",
+      "习近平对法治宣传教育工作作出重要指示",
+      "《习近平法治思想学习纲要（2025年版）》英文版出版发行",
+      "神舟二十三号载人飞船返回舱成功着陆 首次中外航天员联合飞行顺利完成"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 中国政府网 2026-11-30 的报道：https://www.gov.cn/zhengce/content/202611/content_7087643.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-30 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "神舟二十三号载人飞船返回舱成功着陆 首次中外航天员联合飞行顺利完成",
+      "12月新规，一起来看",
+      "习近平：弘扬社会主义法治精神 努力形成全社会尊法学法守法用法的良好氛围",
+      "《求是》发表习近平总书记重要文章《使互联网成为思想引领、道德培育、文化传承的重要阵地》"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 中国共产党新闻网 2026-11-30 的报道：https://cpc.people.com.cn/n1/2026/1130/c64094-40843072.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-30 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "《求是》发表习近平总书记重要文章《使互联网成为思想引领、道德培育、文化传承的重要阵地》",
+      "网络生态治理是网络强国建设的重要任务，事关国家发展和安全，事关人民群众切身利益",
+      "习近平文化思想引领非物质文化遗产保护传承谱写新篇章",
+      "李强签署国务院令"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 人民网 2026-11-30 的报道：http://politics.people.com.cn/n1/2026/1130/c461001-40843211.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-30 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "李强签署国务院令",
+      "《跨境赌博防治条例》",
+      "神舟二十三号：凌月归来",
+      "空军八一飞行表演队飞抵广东珠海 将亮相中国航展"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 人民网 2026-11-30 的报道：http://society.people.com.cn/n1/2026/1130/c1008-40843210.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China incorporates students' AI literacy into education quality assessment** 其中的 “education” 最接近的意思是（　）",
+     "options": [
+      "购物",
+      "教育",
+      "种子",
+      "城市的"
+     ],
+     "answer": 1,
+     "analysis": "“education” 在新闻中意为「教育」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0d2fc8e4b03ebf8519f6f4.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Zhoushan's modern fisheries model inspires global cooperation** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "合作",
+      "就业",
+      "公民的",
+      "政策"
+     ],
+     "answer": 0,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0d230de4b03ebf8519f6ca.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Saudi coalition calls for port evacuation** 其中的 “port” 最接近的意思是（　）",
+     "options": [
+      "研究",
+      "铁路",
+      "对外开放",
+      "港口"
+     ],
+     "answer": 3,
+     "analysis": "“port” 在新闻中意为「港口」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0ccfbce4b03ebf8519f56f.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**UNESCO intangible cultural heritage committee opens session in Xiamen** 其中的 “heritage” 最接近的意思是（　）",
+     "options": [
+      "消费",
+      "文化遗产",
+      "公民的",
+      "污染"
+     ],
+     "answer": 1,
+     "analysis": "“heritage” 在新闻中意为「文化遗产」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0d1838e4b03ebf8519f67f.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Shanxi culture dazzles visitors at Barcelona event** 其中的 “culture” 最接近的意思是（　）",
+     "options": [
+      "数字的",
+      "文化",
+      "改革",
+      "农村的"
+     ],
+     "answer": 1,
+     "analysis": "“culture” 在新闻中意为「文化」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0cc449e4b03ebf8519f4ce.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Silk Road Tourism Cities Alliance carnival wraps up in Fuzhou** 其中的 “tourism” 最接近的意思是（　）",
+     "options": [
+      "城市的",
+      "法院",
+      "旅游业",
+      "技术"
+     ],
+     "answer": 2,
+     "analysis": "“tourism” 在新闻中意为「旅游业」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0d2813e4b03ebf8519f6dd.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Global Olympic museum community convenes in Beijing** 其中的 “olympic” 最接近的意思是（　）",
+     "options": [
+      "奥运的",
+      "种子",
+      "铁路",
+      "监管"
+     ],
+     "answer": 0,
+     "analysis": "“olympic” 在新闻中意为「奥运的」。原文：https://www.chinadaily.com.cn/a/202611/28/WS6b0a659de4b03ebf8519f325.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**New airport boosts Inner Mongolia's aviation capacity** 其中的 “aviation” 最接近的意思是（　）",
+     "options": [
+      "丰收",
+      "航空",
+      "现代化",
+      "就业"
+     ],
+     "answer": 1,
+     "analysis": "“aviation” 在新闻中意为「航空」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0d3f92e4b03ebf8519f741.html"
     }
    }
   ]
