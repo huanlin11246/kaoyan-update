@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 习近平同朝鲜劳动党总书记、国务委员长金正恩会谈（2026-12-01）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平同朝鲜劳动党总书记、国务委员长金正恩会谈（2026-12-01）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表（2026-12-01）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话（2026-12-01）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 中共中央1日上午在人民大会堂举行座谈会，纪念朱德同志诞辰140周年（2026-12-01）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 习近平同朝鲜劳动党总书记、国务委员长金正恩会谈（2026-12-01）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：heritage（文化遗产）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：satellite（卫星）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：research（研究）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 奋力建设新时代“记者之家”（2026-12-01）"
    },
    {
@@ -41,19 +85,7 @@
    },
    {
     "subject": "英语",
-    "text": "新闻词义：green（绿色的）"
-   },
-   {
-    "subject": "英语",
     "text": "新闻词义：education（教育）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    },
    {
     "subject": "政治",
@@ -78,10 +110,6 @@
    {
     "subject": "政治",
     "text": "[人民网] 今日谈｜让法治信仰深植人心（2026-12-01）"
-   },
-   {
-    "subject": "英语",
-    "text": "新闻词义：heritage（文化遗产）"
    },
    {
     "subject": "英语",
@@ -1007,6 +1035,345 @@
      ],
      "answer": 3,
      "analysis": "“digital” 在新闻中意为「数字的」。原文：https://www.chinadaily.com.cn/a/202612/01/WS6b0e22f5e4b03ebf8519f92d.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据求是网 2026-12-01 报道：习近平同朝鲜劳动党总书记、国务委员长金正恩会谈。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-01 由求是网公开发布。原文：http://www.qstheory.cn/20261201/22a3d892506949789123613d04504997/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据人民网 2026-12-01 报道：习近平同朝鲜劳动党总书记、国务委员长金正恩会谈。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-01 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261201/fcb20161af3b4c4fa6ce37899f13893b/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据求是网 2026-12-01 报道：习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-01 由求是网公开发布。原文：http://www.qstheory.cn/20261201/099d9972e9bd4287a1d7b4fe5e226387/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据中国政府网 2026-12-01 报道：中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-01 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261201/b5884d868e324c81b2a9a24b6e7baeb9/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据中国共产党新闻网 2026-12-01 报道：中共中央1日上午在人民大会堂举行座谈会，纪念朱德同志诞辰140周年。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-01 由中国共产党新闻网公开发布。原文：https://cpc.people.com.cn/n1/2026/1201/c64094-40843888.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据人民网 2026-12-01 报道：习近平同朝鲜劳动党总书记、国务委员长金正恩会谈。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-01 由中国共产党新闻网公开发布，题干误标为人民网。原文：https://cpc.people.com.cn/n1/2026/1201/c435113-40843934.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据中国共产党新闻网 2026-12-01 报道：中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-01 由中国共产党新闻网公开发布。原文：https://cpc.people.com.cn/n1/2026/1201/c435113-40843936.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据中国政府网 2026-12-01 报道：习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-01 由中国共产党新闻网公开发布，题干误标为中国政府网。原文：https://cpc.people.com.cn/n1/2026/1201/c435113-40843935.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据人民网 2026-12-01 报道：中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-01 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1201/c1024-40843862.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据人民网 2026-12-01 报道：总书记走进百姓家|人民的生活一定会越来越幸福。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-01 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1201/c461001-40843874.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据人民网 2026-12-01 报道：王沪宁会见台企联第七届会员代表大会代表。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-01 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1201/c1024-40843911.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据中国政府网 2026-12-01 报道：《关于恢复和弘扬人民军队优良传统的意见》印发。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-01 由人民网公开发布，题干误标为中国政府网。原文：http://politics.people.com.cn/n1/2026/1201/c1001-40843929.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据新华网 2026-12-01 报道：让非物质文化遗产绽放出更加迷人的光彩。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-01 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261201/d684ddb6d9794fca836a97fc679efc68/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据人民网 2026-12-01 报道：习近平同朝鲜劳动党总书记、国务委员长金正恩会谈。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-01 由新华网公开发布，题干误标为人民网。原文：https://www.news.cn/politics/leaders/20261201/47c39d09bb024036b495458ddc218a04/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据新华网 2026-12-01 报道：中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-01 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261201/e08ee940dddf40d09897250c199f017f/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据中国政府网 2026-12-01 报道：习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-01 由新华网公开发布，题干误标为中国政府网。原文：https://www.news.cn/politics/leaders/20261201/4ed463a38b17411196979dbba040bb76/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-01 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
+      "习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
+      "习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表",
+      "中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-01 的报道：http://www.qstheory.cn/20261201/22a3d892506949789123613d04504997/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-01 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话",
+      "中共中央1日上午在人民大会堂举行座谈会，纪念朱德同志诞辰140周年",
+      "习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
+      "中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 中国共产党新闻网 2026-12-01 的报道：https://cpc.people.com.cn/n1/2026/1201/c435113-40843936.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-01 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话",
+      "习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表",
+      "中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话",
+      "总书记走进百姓家|人民的生活一定会越来越幸福"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 人民网 2026-12-01 的报道：http://politics.people.com.cn/n1/2026/1201/c1024-40843862.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-01 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "总书记走进百姓家|人民的生活一定会越来越幸福",
+      "王沪宁会见台企联第七届会员代表大会代表",
+      "《关于恢复和弘扬人民军队优良传统的意见》印发",
+      "让非物质文化遗产绽放出更加迷人的光彩"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 人民网 2026-12-01 的报道：http://politics.people.com.cn/n1/2026/1201/c1024-40843911.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-01 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "让非物质文化遗产绽放出更加迷人的光彩",
+      "习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
+      "中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话",
+      "习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 新华网 2026-12-01 的报道：https://www.news.cn/politics/leaders/20261201/d684ddb6d9794fca836a97fc679efc68/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Chinese cuisine inscribed on UNESCO intangible cultural heritage list** 其中的 “heritage” 最接近的意思是（　）",
+     "options": [
+      "立法",
+      "文化遗产",
+      "住房",
+      "省"
+     ],
+     "answer": 1,
+     "analysis": "“heritage” 在新闻中意为「文化遗产」。原文：https://www.chinadaily.com.cn/a/202612/01/WS6b0e766ce4b03ebf8519fa89.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Satellite testing center consolidates commercial services in Xiong'an New Area** 其中的 “satellite” 最接近的意思是（　）",
+     "options": [
+      "汽车",
+      "污染",
+      "卫星",
+      "市场"
+     ],
+     "answer": 2,
+     "analysis": "“satellite” 在新闻中意为「卫星」。原文：https://www.chinadaily.com.cn/a/202612/01/WS6b0e9249e4b03ebf8519fb16.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China releases ethical guidelines for intelligent robot research, development** 其中的 “research” 最接近的意思是（　）",
+     "options": [
+      "人才",
+      "航空",
+      "研究",
+      "革命的"
+     ],
+     "answer": 2,
+     "analysis": "“research” 在新闻中意为「研究」。原文：https://www.chinadaily.com.cn/a/202612/01/WS6b0e7fd3e4b03ebf8519fac0.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China extends unilateral visa-free policy** 其中的 “policy” 最接近的意思是（　）",
+     "options": [
+      "绿色的",
+      "政策",
+      "航空",
+      "航天器"
+     ],
+     "answer": 1,
+     "analysis": "“policy” 在新闻中意为「政策」。原文：https://www.chinadaily.com.cn/a/202612/01/WS6b0e8005e4b03ebf8519fac4.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**UN Security Council holds 10th straw poll on secretary-general candidates** 其中的 “security” 最接近的意思是（　）",
+     "options": [
+      "安全",
+      "疫苗",
+      "出口",
+      "气候"
+     ],
+     "answer": 0,
+     "analysis": "“security” 在新闻中意为「安全」。原文：https://www.chinadaily.com.cn/a/202612/01/WS6b0e24fde4b03ebf8519f957.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Chinese cuisine inscribed on UNESCO intangible cultural heritage list** 其中的 “heritage” 最接近的意思是（　）",
+     "options": [
+      "卫星",
+      "政策",
+      "文化遗产",
+      "教育"
+     ],
+     "answer": 2,
+     "analysis": "“heritage” 在新闻中意为「文化遗产」。原文：https://www.chinadaily.com.cn/a/202612/01/WS6b0e7715e4b03ebf8519fa91.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Turkish UNESCO expert highlights food's role in preserving intangible cultural heritage** 其中的 “heritage” 最接近的意思是（　）",
+     "options": [
+      "监管",
+      "航天器",
+      "外交",
+      "文化遗产"
+     ],
+     "answer": 3,
+     "analysis": "“heritage” 在新闻中意为「文化遗产」。原文：https://www.chinadaily.com.cn/a/202612/01/WS6b0e2d46e4b03ebf8519f9bf.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Make good use of intangible cultural heritage for harmonious coexistence of civilizations** 其中的 “heritage” 最接近的意思是（　）",
+     "options": [
+      "文化遗产",
+      "进口",
+      "回收利用的",
+      "数字的"
+     ],
+     "answer": 0,
+     "analysis": "“heritage” 在新闻中意为「文化遗产」。原文：https://www.chinadaily.com.cn/a/202612/01/WS6b0e138ce4b03ebf8519f86f.html"
     }
    }
   ]
