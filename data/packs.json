@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 奋力建设新时代“记者之家”（2026-12-01）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 前三季度4.6%，这个增速怎么看？（2026-12-01）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 3.0版将生效 中国与东盟经贸合作向规则协同跃升（2026-12-01）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 2026中国企业500强揭晓 创新驱动发展更显著（2026-12-01）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 习近平：弘扬社会主义法治精神 努力形成全社会尊法学法守法用法的良好氛围（2026-12-01）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 《求是》发表习近平总书记重要文章《使互联网成为思想引领、道德培育、文化传承的重要阵地》（2026-12-01）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：green（绿色的）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：green（绿色的）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：education（教育）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 2027年度“国考”开考 270.4万人参加考试（2026-11-30）"
    },
    {
@@ -37,23 +81,11 @@
    },
    {
     "subject": "英语",
-    "text": "新闻词义：green（绿色的）"
-   },
-   {
-    "subject": "英语",
     "text": "新闻词义：heritage（文化遗产）"
    },
    {
     "subject": "英语",
     "text": "新闻词义：economy（经济）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    }
   ],
   "items": [
@@ -669,6 +701,312 @@
       "11.94"
      ],
      "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=12-\\dfrac{1^{2}}{7+9}\\)。"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据求是网 2026-12-01 报道：奋力建设新时代“记者之家”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-01 由求是网公开发布。原文：http://www.qstheory.cn/20261201/c09f7054289244978a0444c4109ccf4e/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据人民网 2026-12-01 报道：前三季度4.6%，这个增速怎么看？。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-01 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261201/62041ded63ae4c90b06052ccbca184f3/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据求是网 2026-12-01 报道：3.0版将生效 中国与东盟经贸合作向规则协同跃升。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-01 由求是网公开发布。原文：http://www.qstheory.cn/20261201/103307ed592a421badd0e33011529b9a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据中国政府网 2026-12-01 报道：2026中国企业500强揭晓 创新驱动发展更显著。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-01 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261201/154397519e5b44c8b964fe72ffc5c8d9/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据中国共产党新闻网 2026-12-01 报道：习近平：弘扬社会主义法治精神 努力形成全社会尊法学法守法用法的良好氛围。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-01 由中国共产党新闻网公开发布。原文：https://cpc.people.com.cn/n1/2026/1201/c64094-40843527.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据人民网 2026-12-01 报道：《求是》发表习近平总书记重要文章《使互联网成为思想引领、道德培育、文化传承的重要阵地》。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-01 由中国共产党新闻网公开发布，题干误标为人民网。原文：https://cpc.people.com.cn/n1/2026/1201/c64094-40843528.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据人民网 2026-12-01 报道：提高党内民主质量。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-01 由人民网公开发布。原文：http://opinion.people.com.cn/n1/2026/1201/c461530-40843299.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据求是网 2026-12-01 报道：朝鲜劳动党总书记、国务委员长金正恩抵达北京。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-01 由人民网公开发布，题干误标为求是网。原文：http://world.people.com.cn/n1/2026/1201/c1002-40843775.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据人民网 2026-12-01 报道：加快构建安全可控的人工智能发展体系。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-01 由人民网公开发布。原文：http://opinion.people.com.cn/n1/2026/1201/c461530-40843300.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据人民网 2026-12-01 报道：同心致远,共赴中国—东盟\"3.0之约\"。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-01 由人民网公开发布。原文：http://opinion.people.com.cn/n1/2026/1201/c461529-40843279.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据新华网 2026-12-01 报道：中国—东盟自贸区3.0版升级议定书生效 释放区域经贸合作新动能。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-01 由新华网公开发布。原文：https://www.news.cn/world/20261201/c66a65c466e543cb98f39b54d9d19ac4/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据求是网 2026-12-01 报道：隔着屏幕都香 期待“中餐”申遗成功。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-01 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/politics/20261201/f9107e3e9dc6419a82d321949800db3f/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据新华网 2026-12-01 报道：我国成功发射天罡系统01组卫星。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-01 由新华网公开发布。原文：https://www.news.cn/photo/20261201/503b83f529a242caae99adea6a065006/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据人民网 2026-12-01 报道：“十五五”一线新实践丨发展智能经济新形态，有何新趋势？。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-01 由新华网公开发布，题干误标为人民网。原文：https://www.news.cn/sikepro/20261201/232edd1547f84f4f9ce51210c9240373/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-01 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "奋力建设新时代“记者之家”",
+      "前三季度4.6%，这个增速怎么看？",
+      "3.0版将生效 中国与东盟经贸合作向规则协同跃升",
+      "2026中国企业500强揭晓 创新驱动发展更显著"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-01 的报道：http://www.qstheory.cn/20261201/c09f7054289244978a0444c4109ccf4e/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-01 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "2026中国企业500强揭晓 创新驱动发展更显著",
+      "习近平：弘扬社会主义法治精神 努力形成全社会尊法学法守法用法的良好氛围",
+      "《求是》发表习近平总书记重要文章《使互联网成为思想引领、道德培育、文化传承的重要阵地》",
+      "提高党内民主质量"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-01 的报道：http://opinion.people.com.cn/n1/2026/1201/c461530-40843299.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-01 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "提高党内民主质量",
+      "朝鲜劳动党总书记、国务委员长金正恩抵达北京",
+      "加快构建安全可控的人工智能发展体系",
+      "同心致远,共赴中国—东盟\"3.0之约\""
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 人民网 2026-12-01 的报道：http://opinion.people.com.cn/n1/2026/1201/c461530-40843300.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-01 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "同心致远,共赴中国—东盟\"3.0之约\"",
+      "中国—东盟自贸区3.0版升级议定书生效 释放区域经贸合作新动能",
+      "隔着屏幕都香 期待“中餐”申遗成功",
+      "我国成功发射天罡系统01组卫星"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 新华网 2026-12-01 的报道：https://www.news.cn/world/20261201/c66a65c466e543cb98f39b54d9d19ac4/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Shanghai promotes green credentials** 其中的 “green” 最接近的意思是（　）",
+     "options": [
+      "绿色的",
+      "经济的",
+      "投资",
+      "体育"
+     ],
+     "answer": 0,
+     "analysis": "“green” 在新闻中意为「绿色的」。原文：https://www.chinadaily.com.cn/a/202612/01/WS6b0e1d58e4b03ebf8519f89b.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Green sector growth spurs natl economy** 其中的 “green” 最接近的意思是（　）",
+     "options": [
+      "半导体",
+      "合作",
+      "经济的",
+      "绿色的"
+     ],
+     "answer": 3,
+     "analysis": "“green” 在新闻中意为「绿色的」。原文：https://www.chinadaily.com.cn/a/202612/01/WS6b0e249de4b03ebf8519f948.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**AI education in schools streamlined** 其中的 “education” 最接近的意思是（　）",
+     "options": [
+      "改革",
+      "半导体",
+      "电影",
+      "教育"
+     ],
+     "answer": 3,
+     "analysis": "“education” 在新闻中意为「教育」。原文：https://www.chinadaily.com.cn/a/202612/01/WS6b0e1be0e4b03ebf8519f87d.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China-US trade progress eases tensions** 其中的 “trade” 最接近的意思是（　）",
+     "options": [
+      "革命的",
+      "贸易",
+      "绿色的",
+      "电影"
+     ],
+     "answer": 1,
+     "analysis": "“trade” 在新闻中意为「贸易」。原文：https://www.chinadaily.com.cn/a/202612/01/WS6b0e2b44e4b03ebf8519f9b6.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Moves to stabilize capital market** 其中的 “market” 最接近的意思是（　）",
+     "options": [
+      "购物",
+      "汽车",
+      "市场",
+      "改革"
+     ],
+     "answer": 2,
+     "analysis": "“market” 在新闻中意为「市场」。原文：https://www.chinadaily.com.cn/a/202612/01/WS6b0e20d8e4b03ebf8519f8f4.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**The enduring legacy of Zhu De, a principal founder of PLA** 其中的 “legacy” 最接近的意思是（　）",
+     "options": [
+      "合作",
+      "环境",
+      "人才",
+      "遗产"
+     ],
+     "answer": 3,
+     "analysis": "“legacy” 在新闻中意为「遗产」。原文：https://www.chinadaily.com.cn/a/202612/01/WS6b0e1f5ce4b03ebf8519f8c6.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Developed countries should shoulder climate responsibility** 其中的 “climate” 最接近的意思是（　）",
+     "options": [
+      "技术",
+      "种子",
+      "气候",
+      "航空"
+     ],
+     "answer": 2,
+     "analysis": "“climate” 在新闻中意为「气候」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0d70b8e4b03ebf8519f7c6.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**AI agent offers digital parking solutions** 其中的 “digital” 最接近的意思是（　）",
+     "options": [
+      "关税",
+      "丰收",
+      "航运",
+      "数字的"
+     ],
+     "answer": 3,
+     "analysis": "“digital” 在新闻中意为「数字的」。原文：https://www.chinadaily.com.cn/a/202612/01/WS6b0e22f5e4b03ebf8519f92d.html"
     }
    }
   ]
