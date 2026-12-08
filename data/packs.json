@@ -1,5 +1,712 @@
 [
  {
+  "id": "d20261208",
+  "date": "2026-12-08",
+  "title": "每日全科新题 · 12 月 8 日",
+  "tags": [
+   "全科",
+   "时政",
+   "词汇",
+   "计算",
+   "电路"
+  ],
+  "highlights": [
+   {
+    "subject": "政治",
+    "text": "[中国政府网] 中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见（2026-12-02）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 中共中央政治局召开会议 分析研究2027年经济工作 研究部署党风廉政建设和反腐败工作 中共中央总书记习近平主持会议（2026-12-07）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 征求对经济工作的意见和建议 中共中央召开党外人士座谈会 习近平主持并发表重要讲话（2026-12-07）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平和彭丽媛同金正恩夫妇茶叙（2026-12-02）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平复信“读懂中国之友”（2026-12-02）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 习近平和彭丽媛同金正恩夫妇茶叙（2026-12-02）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：heritage（文化遗产）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：economy（经济）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：green（绿色的）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   }
+  ],
+  "items": [
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 2 日）据中国政府网 2026-12-02 报道：中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-02 由中国政府网公开发布。原文：https://www.gov.cn/zhengce/202612/content_7087837.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 7 日）据人民网 2026-12-07 报道：中共中央政治局召开会议 分析研究2027年经济工作 研究部署党风廉政建设和反腐败工作 中共中央总书记习近平主持会议。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-07 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261207/d897f833952445a5848740d108f1f82d/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 7 日）据求是网 2026-12-07 报道：征求对经济工作的意见和建议 中共中央召开党外人士座谈会 习近平主持并发表重要讲话。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-07 由求是网公开发布。原文：http://www.qstheory.cn/20261207/ddfc9c87cdab48e89f5aab9b8f78ce65/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 2 日）据中国政府网 2026-12-02 报道：习近平和彭丽媛同金正恩夫妇茶叙。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-02 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261202/6609f950978e48038b9998ebec74ed7f/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 2 日）据求是网 2026-12-02 报道：习近平复信“读懂中国之友”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-02 由求是网公开发布。原文：http://www.qstheory.cn/20261202/8d5cb315d6b24577a48a57dd2dc21eca/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 2 日）据人民网 2026-12-02 报道：习近平和彭丽媛同金正恩夫妇茶叙。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-02 由中国共产党新闻网公开发布，题干误标为人民网。原文：https://cpc.people.com.cn/n1/2026/1202/c435113-40844614.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 8 日）据人民网 2026-12-08 报道：中共中央政治局召开会议 中共中央总书记习近平主持会议。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-08 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1208/c1024-40847277.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 8 日）据求是网 2026-12-08 报道：习近平文化思想引领新时代文艺事业繁荣发展。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-08 由人民网公开发布，题干误标为求是网。原文：http://politics.people.com.cn/n1/2026/1208/c461001-40847357.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 8 日）据人民网 2026-12-08 报道：金社评:​百年变局中,\"稳\"是一种\"硬通货\"。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-08 由人民网公开发布。原文：http://opinion.people.com.cn/n1/2026/1208/c461529-40847281.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 8 日）据人民网 2026-12-08 报道：推进作风建设常态化长效化。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-08 由人民网公开发布。原文：http://opinion.people.com.cn/n1/2026/1208/c461530-40847288.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 7 日）据新华网 2026-12-07 报道：唱响时代和人民的颂歌。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-07 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261207/80bcb2bb2e594b17a49b11acd5594e05/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 7 日）据求是网 2026-12-07 报道：人民是创作的源头活水。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-07 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/politics/leaders/20261207/7a8e9ff55e384a17bcb2c7ec883be49c/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 7 日）据新华网 2026-12-07 报道：坚持把发展经济的着力点放在实体经济上。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-07 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261207/2ba33e849ed34796bc5e23bd1768dfc2/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 7 日）据人民网 2026-12-07 报道：中国航展飞行表演精彩纷呈。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-07 由新华网公开发布，题干误标为人民网。原文：https://www.news.cn/photo/20261207/72703a2bdb8444fe9f7845546658d675/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-02 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+      "中共中央政治局召开会议 分析研究2027年经济工作 研究部署党风廉政建设和反腐败工作 中共中央总书记习近平主持会议",
+      "征求对经济工作的意见和建议 中共中央召开党外人士座谈会 习近平主持并发表重要讲话",
+      "习近平和彭丽媛同金正恩夫妇茶叙"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 中国政府网 2026-12-02 的报道：https://www.gov.cn/zhengce/202612/content_7087837.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-02 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平和彭丽媛同金正恩夫妇茶叙",
+      "习近平复信“读懂中国之友”",
+      "习近平和彭丽媛同金正恩夫妇茶叙",
+      "中共中央政治局召开会议 中共中央总书记习近平主持会议"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-08 的报道：http://politics.people.com.cn/n1/2026/1208/c1024-40847277.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-08 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中共中央政治局召开会议 中共中央总书记习近平主持会议",
+      "习近平文化思想引领新时代文艺事业繁荣发展",
+      "金社评:​百年变局中,\"稳\"是一种\"硬通货\"",
+      "推进作风建设常态化长效化"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 人民网 2026-12-08 的报道：http://opinion.people.com.cn/n1/2026/1208/c461529-40847281.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-08 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "推进作风建设常态化长效化",
+      "唱响时代和人民的颂歌",
+      "人民是创作的源头活水",
+      "坚持把发展经济的着力点放在实体经济上"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 新华网 2026-12-07 的报道：https://www.news.cn/politics/leaders/20261207/80bcb2bb2e594b17a49b11acd5594e05/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**UNESCO Intangible Cultural Heritage session wraps up in Xiamen** 其中的 “heritage” 最接近的意思是（　）",
+     "options": [
+      "金融",
+      "文化遗产",
+      "改革",
+      "经济"
+     ],
+     "answer": 1,
+     "analysis": "“heritage” 在新闻中意为「文化遗产」。原文：https://www.chinadaily.com.cn/a/202612/07/WS6b1617f0e4b03ebf851a0ae5.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China's economy spurs growth beyond borders** 其中的 “economy” 最接近的意思是（　）",
+     "options": [
+      "半导体",
+      "经济",
+      "基础设施",
+      "航天器"
+     ],
+     "answer": 1,
+     "analysis": "“economy” 在新闻中意为「经济」。原文：https://www.chinadaily.com.cn/a/202612/08/WS6b16d820e4b03ebf851a0ca3.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**SPC eyes green model in bankruptcy cases** 其中的 “green” 最接近的意思是（　）",
+     "options": [
+      "铁路",
+      "经济",
+      "公民的",
+      "绿色的"
+     ],
+     "answer": 3,
+     "analysis": "“green” 在新闻中意为「绿色的」。原文：https://www.chinadaily.com.cn/a/202612/07/WS6b160bcbe4b03ebf851a0a20.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Jiangxi facilitates trade growth through education** 其中的 “trade” 最接近的意思是（　）",
+     "options": [
+      "航天器",
+      "市场",
+      "贸易",
+      "立法"
+     ],
+     "answer": 2,
+     "analysis": "“trade” 在新闻中意为「贸易」。原文：https://www.chinadaily.com.cn/a/202612/07/WS6b1608c7e4b03ebf851a09ea.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Breathing new life into intangible cultural heritage** 其中的 “heritage” 最接近的意思是（　）",
+     "options": [
+      "铁路",
+      "文化遗产",
+      "医疗保健",
+      "回收利用的"
+     ],
+     "answer": 1,
+     "analysis": "“heritage” 在新闻中意为「文化遗产」。原文：https://www.chinadaily.com.cn/a/202612/07/WS6b1611a0e4b03ebf851a0a72.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Xi chairs CPC leadership meeting on 2027 economic work, Party conduct** 其中的 “economic” 最接近的意思是（　）",
+     "options": [
+      "数字的",
+      "教育",
+      "经济的",
+      "革命的"
+     ],
+     "answer": 2,
+     "analysis": "“economic” 在新闻中意为「经济的」。原文：https://www.chinadaily.com.cn/a/202612/07/WS6b164e2ce4b03ebf851a0b98.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China's innovation-driven growth expands economic and trade pie for the benefit of all: China Daily editorial** 其中的 “economic” 最接近的意思是（　）",
+     "options": [
+      "污染",
+      "国防",
+      "港口",
+      "经济的"
+     ],
+     "answer": 3,
+     "analysis": "“economic” 在新闻中意为「经济的」。原文：https://www.chinadaily.com.cn/a/202612/07/WS6b16a82de4b03ebf851a0c57.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Glass dome strikes up an urban sonata** 其中的 “urban” 最接近的意思是（　）",
+     "options": [
+      "粮食",
+      "环境",
+      "城市的",
+      "气候"
+     ],
+     "answer": 2,
+     "analysis": "“urban” 在新闻中意为「城市的」。原文：https://www.chinadaily.com.cn/a/202612/05/WS6b13843de4b03ebf851a0758.html"
+    }
+   },
+   {
+    "path": "math/math1/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求极限 \\(\\lim\\limits_{x\\to0}\\dfrac{\\sin 6x}{7x}\\)。",
+     "answer": "6/7",
+     "accept": [
+      "6/7",
+      "0.86",
+      "0.86"
+     ],
+     "analysis": "\\(x\\to0\\) 时 \\(\\sin 6x\\sim 6x\\)，原式 \\(=\\dfrac{6}{7}\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "设 \\(f(x)=x^{3}+4x^{2}-1x\\)，求 \\(f'(2)\\)。",
+     "answer": "27",
+     "accept": [
+      "27"
+     ],
+     "analysis": "\\(f'(x)=3x^{2}+8x-1\\)，代入 \\(x=2\\) 得 \\(27\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求定积分 \\(\\int_{0}^{3}(2x+2)\\,\\mathrm{d}x\\)。",
+     "answer": "15",
+     "accept": [
+      "15",
+      "15.00"
+     ],
+     "analysis": "\\(\\left[\\dfrac{2}{2}x^{2}+2x\\right]_{0}^{3}=15\\)。"
+    }
+   },
+   {
+    "path": "math/math2/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求极限 \\(\\lim\\limits_{x\\to0}\\dfrac{\\sin 7x}{6x}\\)。",
+     "answer": "7/6",
+     "accept": [
+      "7/6",
+      "1.17",
+      "1.17"
+     ],
+     "analysis": "\\(x\\to0\\) 时 \\(\\sin 7x\\sim 7x\\)，原式 \\(=\\dfrac{7}{6}\\)。"
+    }
+   },
+   {
+    "path": "math/math2/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "设 \\(f(x)=x^{3}-2x^{2}+0x\\)，求 \\(f'(1)\\)。",
+     "answer": "-1",
+     "accept": [
+      "-1"
+     ],
+     "analysis": "\\(f'(x)=3x^{2}-4x+0\\)，代入 \\(x=1\\) 得 \\(-1\\)。"
+    }
+   },
+   {
+    "path": "math/math2/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求定积分 \\(\\int_{0}^{2}(5x+6)\\,\\mathrm{d}x\\)。",
+     "answer": "22",
+     "accept": [
+      "22",
+      "22.00"
+     ],
+     "analysis": "\\(\\left[\\dfrac{5}{2}x^{2}+6x\\right]_{0}^{2}=22\\)。"
+    }
+   },
+   {
+    "path": "math/math1/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "计算二阶行列式 \\(\\begin{vmatrix}2&4\\\\5&2\\end{vmatrix}\\)。",
+     "answer": "-16",
+     "accept": [
+      "-16"
+     ],
+     "analysis": "二阶行列式 \\(=ad-bc=2\\times2-4\\times5=-16\\)。"
+    }
+   },
+   {
+    "path": "math/math1/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "矩阵 \\(A=\\begin{bmatrix}3&4\\\\0&4\\end{bmatrix}\\) 的两个特征值之和为多少？",
+     "answer": "7",
+     "accept": [
+      "7"
+     ],
+     "analysis": "上三角矩阵的特征值就是对角元 \\(3,4\\)，其和为迹 \\(7\\)。"
+    }
+   },
+   {
+    "path": "math/math2/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "计算二阶行列式 \\(\\begin{vmatrix}6&6\\\\2&2\\end{vmatrix}\\)。",
+     "answer": "0",
+     "accept": [
+      "0"
+     ],
+     "analysis": "二阶行列式 \\(=ad-bc=6\\times2-6\\times2=0\\)。"
+    }
+   },
+   {
+    "path": "math/math2/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "矩阵 \\(A=\\begin{bmatrix}2&2\\\\0&2\\end{bmatrix}\\) 的两个特征值之和为多少？",
+     "answer": "4",
+     "accept": [
+      "4"
+     ],
+     "analysis": "上三角矩阵的特征值就是对角元 \\(2,2\\)，其和为迹 \\(4\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gailv",
+    "q": {
+     "type": "calc",
+     "stem": "袋中有 4 个白球、3 个黑球，随机取出一球，取到白球的概率是（　）。",
+     "answer": "4/7",
+     "accept": [
+      "4/7",
+      "4/7",
+      "0.57"
+     ],
+     "analysis": "古典概型，\\(P=\\dfrac{4}{4+3}=4/7\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gailv",
+    "q": {
+     "type": "calc",
+     "stem": "已知 \\(P(A)=1/5,\\ P(B)=1/2,\\ P(AB)=1/5\\)，求 \\(P(A\\cup B)\\)。",
+     "answer": "1/2",
+     "accept": [
+      "1/2",
+      "0.50"
+     ],
+     "analysis": "\\(P(A\\cup B)=P(A)+P(B)-P(AB)=1/2\\)。"
+    }
+   },
+   {
+    "path": "circuit/laws",
+    "q": {
+     "type": "calc",
+     "stem": "三个电阻 \\(R_1=11\\,\\Omega,R_2=2\\,\\Omega,R_3=6\\,\\Omega\\) 串联接在 \\(34\\,\\text{V}\\) 电压源上，求电流 \\(I\\)（A）。",
+     "answer": "34/19",
+     "accept": [
+      "34/19",
+      "1.79"
+     ],
+     "analysis": "\\(I=\\dfrac{U}{R_1+R_2+R_3}=\\dfrac{34}{19}\\)。"
+    }
+   },
+   {
+    "path": "circuit/laws",
+    "q": {
+     "type": "calc",
+     "stem": "\\(R=11\\,\\Omega\\) 的电阻流过 \\(I=2\\,\\text{A}\\) 的电流，求它吸收的功率（W）。",
+     "answer": "44",
+     "accept": [
+      "44"
+     ],
+     "analysis": "\\(P=RI^{2}=11\\times2^{2}\\)。"
+    }
+   },
+   {
+    "path": "circuit/equiv",
+    "q": {
+     "type": "calc",
+     "stem": "\\(R_1=11\\,\\Omega\\) 与 \\(R_2=2\\,\\Omega\\) 并联，求等效电阻（\\(\\Omega\\)）。",
+     "answer": "22/13",
+     "accept": [
+      "22/13",
+      "1.69"
+     ],
+     "analysis": "\\(R_{eq}=\\dfrac{R_1R_2}{R_1+R_2}=\\dfrac{22}{13}\\)。"
+    }
+   },
+   {
+    "path": "circuit/analysis",
+    "q": {
+     "type": "calc",
+     "stem": "节点电路中，\\(4\\,\\text{A}\\) 电流源全部注入某节点，该节点经 \\(R_1=11\\,\\Omega\\) 与 \\(R_2=2\\,\\Omega\\) 接地，求节点电压（V）。",
+     "answer": "88/13",
+     "accept": [
+      "88/13",
+      "6.77"
+     ],
+     "analysis": "节点方程 \\(\\left(\\dfrac1{11}+\\dfrac1{2}\\right)U=4\\)，解得 \\(U=88/13\\)。"
+    }
+   },
+   {
+    "path": "circuit/theorems",
+    "q": {
+     "type": "calc",
+     "stem": "戴维南等效电路中 \\(U_{oc}=17\\,\\text{V}\\)，\\(R_{eq}=\\dfrac{11\\times2}{11+2}\\,\\Omega\\)，求负载可获得的最大功率（W）。",
+     "answer": "3757/88",
+     "accept": [
+      "3757/88",
+      "42.69"
+     ],
+     "analysis": "最大功率 \\(P_{max}=\\dfrac{U_{oc}^{2}}{4R_{eq}}=3757/88\\)。"
+    }
+   },
+   {
+    "path": "circuit/opamp",
+    "q": {
+     "type": "calc",
+     "stem": "反相放大电路中 \\(R_f=10\\,\\text{k}\\Omega\\)，\\(R_1=3\\,\\text{k}\\Omega\\)，\\(u_i=5\\,\\text{mV}\\)，求 \\(u_o\\)（mV）。",
+     "answer": "-50/3",
+     "accept": [
+      "-50/3",
+      "-16.67"
+     ],
+     "analysis": "\\(u_o=-\\dfrac{R_f}{R_1}u_i=-\\dfrac{10}{3}\\times5\\)。"
+    }
+   },
+   {
+    "path": "circuit/energystore",
+    "q": {
+     "type": "calc",
+     "stem": "\\(C=2\\,\\mu\\text{F}\\) 的电容两端电压为 \\(15\\,\\text{V}\\)，求储存的电场能量（mJ）。",
+     "answer": "9/40",
+     "accept": [
+      "9/40",
+      "0.23"
+     ],
+     "analysis": "\\(W=\\dfrac12CU^{2}=\\dfrac12\\times2\\,\\mu\\text{F}\\times(15\\,\\text{V})^{2}\\)。"
+    }
+   },
+   {
+    "path": "circuit/dynamic",
+    "q": {
+     "type": "calc",
+     "stem": "\\(R=11\\,\\text{k}\\Omega\\) 与 \\(C=2\\,\\mu\\text{F}\\) 构成一阶 RC 电路，求时间常数 \\(\\tau\\)（ms）。",
+     "answer": "11/500",
+     "accept": [
+      "11/500",
+      "0.02"
+     ],
+     "analysis": "\\(\\tau=RC=11\\,\\text{k}\\Omega\\times2\\,\\mu\\text{F}\\)。"
+    }
+   },
+   {
+    "path": "circuit/sinusoid",
+    "q": {
+     "type": "calc",
+     "stem": "阻抗 \\(Z=7+j23\\,\\Omega\\)，求其模 \\(|Z|\\)（\\(\\Omega\\)，保留两位小数）。",
+     "answer": "24.04",
+     "accept": [
+      "24.04"
+     ],
+     "analysis": "\\(|Z|=\\sqrt{R^{2}+X^{2}}=\\sqrt{7^{2}+23^{2}}\\)。"
+    }
+   },
+   {
+    "path": "circuit/frequency",
+    "q": {
+     "type": "calc",
+     "stem": "RLC 串联电路中 \\(L=9\\,\\text{mH}\\)，\\(C=51\\,\\mu\\text{F}\\)，求谐振频率 \\(f_0\\)（Hz，保留一位小数）。",
+     "answer": "234.9",
+     "accept": [
+      "234.9"
+     ],
+     "analysis": "\\(f_0=\\dfrac1{2\\pi\\sqrt{LC}}\\)，代入 \\(L=9\\,\\text{mH},C=51\\,\\mu\\text{F}\\)。"
+    }
+   },
+   {
+    "path": "circuit/coupling",
+    "q": {
+     "type": "calc",
+     "stem": "两线圈 \\(L_1=13\\,\\text{mH}\\)，\\(L_2=3\\,\\text{mH}\\)，耦合系数 \\(k=0.8\\)，求互感 \\(M\\)（mH）。",
+     "answer": "5.0",
+     "accept": [
+      "5.0"
+     ],
+     "analysis": "\\(M=k\\sqrt{L_1L_2}=0.8\\times\\sqrt{13\\times3}\\)。"
+    }
+   },
+   {
+    "path": "circuit/threephase",
+    "q": {
+     "type": "calc",
+     "stem": "三相电源线电压为 \\(415\\,\\text{V}\\)，对称星形负载的相电压是多少 V（保留一位小数）？",
+     "answer": "239.6",
+     "accept": [
+      "239.6"
+     ],
+     "analysis": "星形连接 \\(U_l=\\sqrt3 U_p\\)，故 \\(U_p=\\dfrac{415}{\\sqrt3}\\)。"
+    }
+   },
+   {
+    "path": "circuit/nonsinusoid",
+    "q": {
+     "type": "calc",
+     "stem": "非正弦电流 \\(i(t)=5+9\\sin\\omega t\\,\\text{A}\\)，求其有效值（A，保留两位小数）。",
+     "answer": "8.09",
+     "accept": [
+      "8.09"
+     ],
+     "analysis": "\\(I=\\sqrt{5^{2}+\\left(\\dfrac{9}{\\sqrt2}\\right)^{2}}\\)。"
+    }
+   },
+   {
+    "path": "circuit/laplace",
+    "q": {
+     "type": "calc",
+     "stem": "已知 \\(F(s)=\\dfrac1{s+7}\\)，求初值 \\(f(0_+)\\)。",
+     "answer": "1",
+     "accept": [
+      "1"
+     ],
+     "analysis": "初值定理 \\(f(0_+)=\\lim\\limits_{s\\to\\infty}sF(s)=\\lim\\limits_{s\\to\\infty}\\dfrac{s}{s+7}=1\\)。"
+    }
+   },
+   {
+    "path": "circuit/twoport",
+    "q": {
+     "type": "calc",
+     "stem": "二端口 \\(Z_{11}=10\\,\\Omega,Z_{12}=Z_{21}=1\\,\\Omega,Z_{22}=11\\,\\Omega\\)，负载 \\(Z_L=5\\,\\Omega\\)，求输入阻抗（\\(\\Omega\\)）。",
+     "answer": "159/16",
+     "accept": [
+      "159/16",
+      "9.94"
+     ],
+     "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=10-\\dfrac{1^{2}}{11+5}\\)。"
+    }
+   }
+  ]
+ },
+ {
   "id": "d20261201",
   "date": "2026-12-01",
   "title": "每日全科新题 · 12 月 1 日",
