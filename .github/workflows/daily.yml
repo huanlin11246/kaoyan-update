@@ -40,8 +40,8 @@ jobs:
           echo "退出码 $code"
           exit 0
 
-      - name: 回写已抓链接
-        if: steps.run.outputs.code == '0'
+      - name: 回写已抓链接与新包
+        if: steps.run.outputs.code == '0' || steps.run.outputs.code == '2'
         shell: bash
         run: |
           if [ -n "$(git status --porcelain data)" ]; then
