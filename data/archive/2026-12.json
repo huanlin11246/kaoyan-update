@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 普京高度评价对华合作（2026-12-11）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 731部队从日企大量采购细菌战设备档案首次公开（2026-12-11）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 中央财政安排5.23亿元助力畜牧业生产平稳越冬（2026-12-11）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 体育总局：到2035年实现优势项目、基础大项和“三大球”全面均衡发展（2026-12-11）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 中央定调! 明年经济工作这么干（2026-12-11）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 增强新时代廉洁文化建设针对性有效性（2026-12-11）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：economic（经济的）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：culture（文化）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：culture（文化）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 习近平：在中国文联十二大、中国作协十一大开幕式上的讲话（2026-12-08）"
    },
    {
@@ -37,23 +81,7 @@
    },
    {
     "subject": "英语",
-    "text": "新闻词义：economic（经济的）"
-   },
-   {
-    "subject": "英语",
     "text": "新闻词义：cooperation（合作）"
-   },
-   {
-    "subject": "英语",
-    "text": "新闻词义：cooperation（合作）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    },
    {
     "subject": "政治",
@@ -1018,6 +1046,279 @@
      ],
      "answer": 0,
      "analysis": "“technology” 在新闻中意为「技术」。原文：https://www.chinadaily.com.cn/a/202612/11/WS6b1b397de4b03ebf851a1869.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 11 日）据求是网 2026-12-11 报道：普京高度评价对华合作。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-11 由求是网公开发布。原文：http://www.qstheory.cn/20261211/b3d682496ee4407888d21318bd6c80f4/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 11 日）据人民网 2026-12-11 报道：731部队从日企大量采购细菌战设备档案首次公开。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-11 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261211/2a76b59890c24e7eb5cb39291a3cbbb3/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 11 日）据求是网 2026-12-11 报道：中央财政安排5.23亿元助力畜牧业生产平稳越冬。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-11 由求是网公开发布。原文：http://www.qstheory.cn/20261211/f628b98c739945b58bf04cbed1fa0525/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 11 日）据中国政府网 2026-12-11 报道：体育总局：到2035年实现优势项目、基础大项和“三大球”全面均衡发展。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-11 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261211/db9952e972b44c2684a5c9570e3c58d1/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 11 日）据人民网 2026-12-11 报道：中央定调! 明年经济工作这么干。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-11 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1211/c461001-40849871.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 11 日）据新华网 2026-12-11 报道：增强新时代廉洁文化建设针对性有效性。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-11 由人民网公开发布，题干误标为新华网。原文：http://opinion.people.com.cn/n1/2026/1211/c461530-40849287.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 11 日）据人民网 2026-12-11 报道：壹时评:医保改革持续释放便民红利。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-11 由人民网公开发布。原文：http://opinion.people.com.cn/n1/2026/1211/c223228-40849783.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 11 日）据求是网 2026-12-11 报道：从治水到兴水惠民 母亲河越来越美。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-11 由人民网公开发布，题干误标为求是网。原文：https://finance.people.com.cn/n1/2026/1211/c1004-40849740.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 11 日）据新华网 2026-12-11 报道：第十六届中国航展迎来首个公众开放日。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-11 由新华网公开发布。原文：https://www.news.cn/photo/20261211/7dc7d461f84e418ea8e75b7bdc93fc32/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 11 日）据新华网 2026-12-11 报道：太空“3D相机”上新 我国成功发射高分七号02星。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-11 由新华网公开发布。原文：https://www.news.cn/tech/20261211/2572a3a4b5de402995f0c047ac54a37e/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 11 日）据新华网 2026-12-11 报道：我国首个海上注碳增气技术示范应用工程中心平台起运。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-11 由新华网公开发布。原文：https://www.news.cn/photo/20261211/63302581db2141bab97ed9d72dbdff53/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 11 日）据求是网 2026-12-11 报道：15岁中国小将周苡竹谈世界杯首秀夺冠：这是我从小的梦想。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-11 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/sports/20261211/ffd6a4643c6c40178bd17d4e713e5fa0/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-11 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "普京高度评价对华合作",
+      "731部队从日企大量采购细菌战设备档案首次公开",
+      "中央财政安排5.23亿元助力畜牧业生产平稳越冬",
+      "体育总局：到2035年实现优势项目、基础大项和“三大球”全面均衡发展"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-11 的报道：http://www.qstheory.cn/20261211/b3d682496ee4407888d21318bd6c80f4/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-11 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "体育总局：到2035年实现优势项目、基础大项和“三大球”全面均衡发展",
+      "中央定调! 明年经济工作这么干",
+      "增强新时代廉洁文化建设针对性有效性",
+      "壹时评:医保改革持续释放便民红利"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-11 的报道：http://opinion.people.com.cn/n1/2026/1211/c223228-40849783.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-11 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "壹时评:医保改革持续释放便民红利",
+      "从治水到兴水惠民 母亲河越来越美",
+      "第十六届中国航展迎来首个公众开放日",
+      "太空“3D相机”上新 我国成功发射高分七号02星"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-12-11 的报道：https://www.news.cn/photo/20261211/7dc7d461f84e418ea8e75b7bdc93fc32/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China's economic work: Major issues to be addressed in 2027** 其中的 “economic” 最接近的意思是（　）",
+     "options": [
+      "人才",
+      "经济的",
+      "航天员",
+      "贫困"
+     ],
+     "answer": 1,
+     "analysis": "“economic” 在新闻中意为「经济的」。原文：https://www.chinadaily.com.cn/a/202612/11/WS6b1bf7c4e4b03ebf851a1bad.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Foreign students bring culture to life on stage** 其中的 “culture” 最接近的意思是（　）",
+     "options": [
+      "公民的",
+      "人口",
+      "法院",
+      "文化"
+     ],
+     "answer": 3,
+     "analysis": "“culture” 在新闻中意为「文化」。原文：https://www.chinadaily.com.cn/a/202612/11/WS6b1bb68ee4b03ebf851a1ae2.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Culture without borders: a dialogue between Uzbekistan and Oman** 其中的 “culture” 最接近的意思是（　）",
+     "options": [
+      "文化",
+      "体育",
+      "国防",
+      "合作"
+     ],
+     "answer": 0,
+     "analysis": "“culture” 在新闻中意为「文化」。原文：https://www.chinadaily.com.cn/a/202611/18/WS6afea2f4e4b03ebf8519d760.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Pakistan, China launches digital marketing training for youth** 其中的 “digital” 最接近的意思是（　）",
+     "options": [
+      "奥运的",
+      "数字的",
+      "可再生的",
+      "半导体"
+     ],
+     "answer": 1,
+     "analysis": "“digital” 在新闻中意为「数字的」。原文：https://www.chinadaily.com.cn/a/202611/17/WS6afea269e4b03ebf8519d75e.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Policy adviser suggests tax relief for middle-income earners to boost consumption** 其中的 “policy” 最接近的意思是（　）",
+     "options": [
+      "农业",
+      "政策",
+      "粮食",
+      "铁路"
+     ],
+     "answer": 1,
+     "analysis": "“policy” 在新闻中意为「政策」。原文：https://www.chinadaily.com.cn/a/202612/08/WS6b16d9aee4b03ebf851a0cae.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Hong Kong's economy on firm footing amid upbeat business sentiments: HKSAR financial chief** 其中的 “economy” 最接近的意思是（　）",
+     "options": [
+      "奖牌",
+      "经济",
+      "种子",
+      "遗产"
+     ],
+     "answer": 1,
+     "analysis": "“economy” 在新闻中意为「经济」。原文：https://www.chinadaily.com.cn/a/202612/06/WS6b1567dce4b03ebf851a092d.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China launches high resolution Earth observation satellite to enhance geospatial data capabilities** 其中的 “satellite” 最接近的意思是（　）",
+     "options": [
+      "革命的",
+      "卫星",
+      "教练",
+      "消费者"
+     ],
+     "answer": 1,
+     "analysis": "“satellite” 在新闻中意为「卫星」。原文：https://www.chinadaily.com.cn/a/202612/11/WS6b1bb000e4b03ebf851a1a9e.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Eisenkot sworn in as Israeli prime minister after winning vote in parliament** 其中的 “parliament” 最接近的意思是（　）",
+     "options": [
+      "经济的",
+      "港口",
+      "现代化",
+      "议会"
+     ],
+     "answer": 3,
+     "analysis": "“parliament” 在新闻中意为「议会」。原文：https://www.chinadaily.com.cn/a/202612/11/WS6b1b0abbe4b03ebf851a17ff.html"
     }
    }
   ]
