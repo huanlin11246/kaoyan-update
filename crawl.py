@@ -31,6 +31,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data")
 SEEN = os.path.join(DATA, "seen.json")
 PACKS = os.path.join(DATA, "packs.json")
+ARCH = os.path.join(DATA, "archive")
+META = os.path.join(DATA, "meta.json")
 NTFY = os.environ.get("NTFY", "https://ntfy.sh/kaoyan_site_updates_v1").rstrip("/")
 MAX_PER_SOURCE = int(os.environ.get("MAX_PER_SOURCE", "4"))
 DAYS = int(os.environ.get("DAYS", "30"))
@@ -67,6 +69,34 @@ def save(path, obj):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         json.dump(obj, f, ensure_ascii=False, indent=1)
+
+
+def save_archive(pack):
+    """按月归档，永不删除：packs.json 只留最近 60 天给客户端快速同步，
+    更早的包全在 data/archive/YYYY-MM.json 里，客户端检测到断档时可回补。"""
+    os.makedirs(ARCH, exist_ok=True)
+    month = (pack.get("date") or time.strftime("%Y-%m-%d"))[:7]
+    path = os.path.join(ARCH, month + ".json")
+    packs = [p for p in load(path, []) if p.get("id") != pack.get("id")]
+    packs.append(pack)
+    packs.sort(key=lambda p: p.get("date", ""), reverse=True)
+    save(path, packs)
+    return path, len(packs)
+
+
+def save_meta(packs):
+    months = sorted(f[:-5] for f in os.listdir(ARCH) if f.endswith(".json")) if os.path.isdir(ARCH) else []
+    total = sum(len(load(os.path.join(ARCH, m + ".json"), [])) for m in months)
+    meta = {
+        "generated": time.strftime("%Y-%m-%d"),
+        "latest": packs[0].get("id", "") if packs else "",
+        "latestDate": packs[0].get("date", "") if packs else "",
+        "count": len(packs),
+        "total": total,
+        "months": months,
+    }
+    save(META, meta)
+    return meta
 
 
 def clean(t):
@@ -648,7 +678,7 @@ def main():
                 have.add(k)
         pack["items"] = base + merged
         old = [p for p in old if p.get("id") != pack["id"]]
-    packs = ([pack] + old)[:12]
+    packs = ([pack] + old)[:60]
     print("生成 %s：%d 条要点 / %d 道题" % (pack["title"], len(pack["highlights"]), len(pack["items"])))
     if dry:
         print(json.dumps(pack, ensure_ascii=False, indent=1)[:1600])
@@ -656,7 +686,11 @@ def main():
     # 先落盘再推送：ntfy 免费频道会 429/限流，推不上去也必须让仓库拿到今天的包
     save(PACKS, packs)
     save(SEEN, sorted(seen)[-6000:])
-    print("已写入 data/packs.json：%d 个包，最新 %s" % (len(packs), packs[0]["id"]))
+    apath, an = save_archive(pack)
+    meta = save_meta(packs)
+    print("已写入 data/packs.json：最近 %d 个包，最新 %s" % (len(packs), packs[0]["id"]))
+    print("归档 %s：当月 %d 个包；全库共 %d 个包（%d 个月）" %
+          (os.path.basename(apath), an, meta["total"], len(meta["months"])))
     try:
         n, size = publish(packs)
         print("已推送到更新频道：%d 片，共 %d 字节" % (n, size))
