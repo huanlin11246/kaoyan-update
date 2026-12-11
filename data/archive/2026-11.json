@@ -1,0 +1,5543 @@
+[
+ {
+  "id": "d20261130",
+  "date": "2026-11-30",
+  "title": "每日全科新题 · 11 月 30 日",
+  "tags": [
+   "全科",
+   "时政",
+   "词汇",
+   "计算",
+   "电路"
+  ],
+  "highlights": [
+   {
+    "subject": "政治",
+    "text": "[中国政府网] 跨境赌博防治条例（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平对法治宣传教育工作作出重要指示（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 《习近平法治思想学习纲要（2025年版）》英文版出版发行（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 神舟二十三号载人飞船返回舱成功着陆 首次中外航天员联合飞行顺利完成（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 12月新规，一起来看（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 习近平：弘扬社会主义法治精神 努力形成全社会尊法学法守法用法的良好氛围（2026-11-30）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：education（教育）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：cooperation（合作）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：port（港口）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平向联合国教科文组织第21届非遗大会致贺信（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 《习近平的文化情缘》（土耳其语版）在土耳其主流媒体播出（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 进一步发挥有效投资的关键作用（2026-11-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 更加坚决有力地贯彻落实党中央重大决策部署（2026-11-11）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 深刻领会持之以恒推进全面从严治党的指导思想和原则（2026-11-26）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 10年来累计清理河湖库\"四乱\"问题31.5万个（2026-11-30）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：heritage（文化遗产）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：revolutionary（革命的）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：innovation（创新）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 文化走出去的最终指向是什么？（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 文化如何更好走出去？（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 文化走出去，拿什么走？（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 全方位夯实国家粮食安全根基（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 更多资金资源投资于人（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 坚持和加强党中央集中统一领导（2026-11-30）"
+   },
+   {
+    "subject": "英语",
+    "text": "每日一词：All-China Federation of Trade Unions = 中华全国总工会"
+   },
+   {
+    "subject": "英语",
+    "text": "每日一词：Space Day of China = 中国航天日"
+   },
+   {
+    "subject": "英语",
+    "text": "每日一词：services industry's opening-up = 服务业扩大开放"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：capsule（太空舱）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：shopping（购物）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 我国扩大有效投资潜力巨大（2026-11-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 投资是驱动经济增长的重要引擎（2026-11-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 以习近平法治思想为指导推动法治理论创新（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 用高水平法治护航新质生产力发展（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 《习近平的文化情缘》在土耳其主流媒体播出（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 人民日报头版关注:从三张表看开放新图景（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[新华网] 神舟二十三号载人飞行任务取得圆满成功（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[新华网] 中国航展丨珠海籍飞行员郭晓军驾驶歼-10C“回家”（2026-11-29）"
+   }
+  ],
+  "items": [
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据求是网 2026-11-29 报道：我国扩大有效投资潜力巨大。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由求是网公开发布。原文：http://www.qstheory.cn/20261129/9d242661553f4f5787f0425549d0384a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据人民网 2026-11-28 报道：投资是驱动经济增长的重要引擎。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-28 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261128/3ee0057a16ab477ea7e46036db9da1c7/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据人民网 2026-11-30 报道：以习近平法治思想为指导推动法治理论创新。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由人民网公开发布。原文：http://opinion.people.com.cn/n1/2026/1130/c461530-40842489.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据中国共产党新闻网 2026-11-30 报道：用高水平法治护航新质生产力发展。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-30 由人民网公开发布，题干误标为中国共产党新闻网。原文：http://opinion.people.com.cn/n1/2026/1130/c461530-40842490.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据人民网 2026-11-30 报道：《习近平的文化情缘》在土耳其主流媒体播出。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1130/c461001-40842460.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据新华网 2026-11-30 报道：人民日报头版关注:从三张表看开放新图景。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-30 由人民网公开发布，题干误标为新华网。原文：https://finance.people.com.cn/n1/2026/1130/c1004-40842462.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据新华网 2026-11-30 报道：神舟二十三号载人飞行任务取得圆满成功。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由新华网公开发布。原文：https://www.news.cn/photo/20261130/5b691778109f414b9b3d244b57bf94ed/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据中国共产党新闻网 2026-11-29 报道：中国航展丨珠海籍飞行员郭晓军驾驶歼-10C“回家”。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-29 由新华网公开发布，题干误标为中国共产党新闻网。原文：https://www.news.cn/politics/20261129/4dae7032f9a445f08dd21ce2b63c1a5a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据新华网 2026-11-30 报道：联合国教科文组织保护非物质文化遗产政府间委员会第21届常会即将开幕。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由新华网公开发布。原文：https://www.news.cn/photo/20261130/f52906514b024d15beb39cd1a85a0ea1/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据新华网 2026-11-29 报道：粤桂协作助力苗乡农文旅融合发展。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由新华网公开发布。原文：https://www.news.cn/photo/20261129/7c0e5f4122ec4153b2738b0502347ad7/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-29 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "我国扩大有效投资潜力巨大",
+      "投资是驱动经济增长的重要引擎",
+      "以习近平法治思想为指导推动法治理论创新",
+      "用高水平法治护航新质生产力发展"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-11-29 的报道：http://www.qstheory.cn/20261129/9d242661553f4f5787f0425549d0384a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-30 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "用高水平法治护航新质生产力发展",
+      "《习近平的文化情缘》在土耳其主流媒体播出",
+      "人民日报头版关注:从三张表看开放新图景",
+      "神舟二十三号载人飞行任务取得圆满成功"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 新华网 2026-11-30 的报道：https://www.news.cn/photo/20261130/5b691778109f414b9b3d244b57bf94ed/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-30 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "神舟二十三号载人飞行任务取得圆满成功",
+      "中国航展丨珠海籍飞行员郭晓军驾驶歼-10C“回家”",
+      "联合国教科文组织保护非物质文化遗产政府间委员会第21届常会即将开幕",
+      "粤桂协作助力苗乡农文旅融合发展"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-11-30 的报道：https://www.news.cn/photo/20261130/f52906514b024d15beb39cd1a85a0ea1/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据求是网 2026-11-30 报道：文化走出去的最终指向是什么？。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由求是网公开发布。原文：http://www.qstheory.cn/20261130/8871ce13fb9b4d669a41e6abd420b028/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据人民网 2026-11-30 报道：文化如何更好走出去？。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-30 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261130/d8d715c4d9fa4fadaa2089b13f2f3352/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据求是网 2026-11-30 报道：文化走出去，拿什么走？。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由求是网公开发布。原文：http://www.qstheory.cn/20261130/32547493ef9c43f2b960d4d528b6c9df/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据中国共产党新闻网 2026-11-30 报道：全方位夯实国家粮食安全根基。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-30 由人民网公开发布，题干误标为中国共产党新闻网。原文：http://politics.people.com.cn/n1/2026/1130/c461001-40842483.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据人民网 2026-11-30 报道：更多资金资源投资于人。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由人民网公开发布。原文：https://finance.people.com.cn/n1/2026/1130/c1004-40842471.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据新华网 2026-11-30 报道：坚持和加强党中央集中统一领导。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-30 由人民网公开发布，题干误标为新华网。原文：http://opinion.people.com.cn/n1/2026/1130/c461530-40842488.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据人民网 2026-11-30 报道：中国共产党如何引领中国创造发展奇迹。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由人民网公开发布。原文：https://world.people.com.cn/n1/2026/1130/c1002-40842476.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据中国共产党新闻网 2026-11-30 报道：深刻理解讲信修睦、亲仁善邻的交往之道。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-30 由新华网公开发布，题干误标为中国共产党新闻网。原文：https://www.news.cn/politics/leaders/20261130/4a0dc2faa2934572bd7555c1c85640c0/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据新华网 2026-11-29 报道：蓄势聚能阔步行——11月全国各地经济社会发展观察。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由新华网公开发布。原文：https://www.news.cn/fortune/20261129/f8aed46c7740480192b96ca220d6fc49/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据新华网 2026-11-29 报道：9000万次播放的独腿篮球青年，后来怎么样了。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由新华网公开发布。原文：https://www.news.cn/sports/20261129/a0931034a24b45c4a320eae1e8e31b9b/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据新华网 2026-11-27 报道：11·29 为你而i。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-27 由新华网公开发布。原文：https://www.news.cn/enterprise/20261127/ee409809fc224a48a27ae60deab13386/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-30 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "文化走出去的最终指向是什么？",
+      "文化如何更好走出去？",
+      "文化走出去，拿什么走？",
+      "全方位夯实国家粮食安全根基"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-11-30 的报道：http://www.qstheory.cn/20261130/8871ce13fb9b4d669a41e6abd420b028/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-30 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "全方位夯实国家粮食安全根基",
+      "更多资金资源投资于人",
+      "坚持和加强党中央集中统一领导",
+      "中国共产党如何引领中国创造发展奇迹"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-11-30 的报道：https://world.people.com.cn/n1/2026/1130/c1002-40842476.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-30 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中国共产党如何引领中国创造发展奇迹",
+      "深刻理解讲信修睦、亲仁善邻的交往之道",
+      "蓄势聚能阔步行——11月全国各地经济社会发展观察",
+      "9000万次播放的独腿篮球青年，后来怎么样了"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-11-29 的报道：https://www.news.cn/fortune/20261129/f8aed46c7740480192b96ca220d6fc49/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/cloze",
+    "q": {
+     "type": "choice",
+     "stem": "《中国日报》每日一词收录 **All-China Federation of Trade Unions**，它的汉语意思是（　）",
+     "options": [
+      "AI+医疗",
+      "中越人文交流年",
+      "中华全国总工会",
+      "中老铁路"
+     ],
+     "answer": 2,
+     "analysis": "“All-China Federation of Trade Unions” 对应汉语「中华全国总工会」。原文：https://language.chinadaily.com.cn/a/202505/07/WS681b18fba310a04af22bdeef.html"
+    }
+   },
+   {
+    "path": "english/eng2/cloze",
+    "q": {
+     "type": "choice",
+     "stem": "《中国日报》每日一词收录 **Space Day of China**，它的汉语意思是（　）",
+     "options": [
+      "中国航天日",
+      "中华全国总工会",
+      "自由贸易试验区",
+      "服务业扩大开放"
+     ],
+     "answer": 0,
+     "analysis": "“Space Day of China” 对应汉语「中国航天日」。原文：https://language.chinadaily.com.cn/a/202504/25/WS680b541ca3104d9fd3821a51.html"
+    }
+   },
+   {
+    "path": "english/eng1/cloze",
+    "q": {
+     "type": "choice",
+     "stem": "《中国日报》每日一词收录 **services industry's opening-up**，它的汉语意思是（　）",
+     "options": [
+      "家政服务消费",
+      "服务业扩大开放",
+      "中老铁路",
+      "自由贸易试验区"
+     ],
+     "answer": 1,
+     "analysis": "“services industry's opening-up” 对应汉语「服务业扩大开放」。原文：https://language.chinadaily.com.cn/a/202504/25/WS680afa0fa3104d9fd38218cf.html"
+    }
+   },
+   {
+    "path": "english/eng2/cloze",
+    "q": {
+     "type": "choice",
+     "stem": "《中国日报》每日一词收录 **pilot free trade zones**，它的汉语意思是（　）",
+     "options": [
+      "AI+医疗",
+      "中越人文交流年",
+      "自由贸易试验区",
+      "服务业扩大开放"
+     ],
+     "answer": 2,
+     "analysis": "“pilot free trade zones” 对应汉语「自由贸易试验区」。原文：https://language.chinadaily.com.cn/a/202504/24/WS68099ec7a3104d9fd382140a.html"
+    }
+   },
+   {
+    "path": "english/eng1/cloze",
+    "q": {
+     "type": "choice",
+     "stem": "《中国日报》每日一词收录 **AI-powered healthcare**，它的汉语意思是（　）",
+     "options": [
+      "中华全国总工会",
+      "服务业扩大开放",
+      "中老铁路",
+      "AI+医疗"
+     ],
+     "answer": 3,
+     "analysis": "“AI-powered healthcare” 对应汉语「AI+医疗」。原文：https://language.chinadaily.com.cn/a/202504/23/WS6808358ea3104d9fd3820ee3.html"
+    }
+   },
+   {
+    "path": "english/eng2/cloze",
+    "q": {
+     "type": "choice",
+     "stem": "《中国日报》每日一词收录 **domestic services consumption**，它的汉语意思是（　）",
+     "options": [
+      "中老铁路",
+      "服务业扩大开放",
+      "家政服务消费",
+      "中华全国总工会"
+     ],
+     "answer": 2,
+     "analysis": "“domestic services consumption” 对应汉语「家政服务消费」。原文：https://language.chinadaily.com.cn/a/202504/22/WS6806e57aa3104d9fd3820b99.html"
+    }
+   },
+   {
+    "path": "english/eng1/cloze",
+    "q": {
+     "type": "choice",
+     "stem": "《中国日报》每日一词收录 **multilateral trading system**，它的汉语意思是（　）",
+     "options": [
+      "自由贸易试验区",
+      "中华全国总工会",
+      "AI+医疗",
+      "多边贸易体制"
+     ],
+     "answer": 3,
+     "analysis": "“multilateral trading system” 对应汉语「多边贸易体制」。原文：https://language.chinadaily.com.cn/a/202504/17/WS6800c13ca3104d9fd3820082.html"
+    }
+   },
+   {
+    "path": "english/eng2/cloze",
+    "q": {
+     "type": "choice",
+     "stem": "《中国日报》每日一词收录 **China-Laos Railway**，它的汉语意思是（　）",
+     "options": [
+      "中老铁路",
+      "中国航天日",
+      "多边贸易体制",
+      "中华全国总工会"
+     ],
+     "answer": 0,
+     "analysis": "“China-Laos Railway” 对应汉语「中老铁路」。原文：https://language.chinadaily.com.cn/a/202504/16/WS67ff75c7a3104d9fd381fb87.html"
+    }
+   },
+   {
+    "path": "english/eng1/cloze",
+    "q": {
+     "type": "choice",
+     "stem": "《中国日报》每日一词收录 **China-Vietnam Year of People-to-People Exchanges**，它的汉语意思是（　）",
+     "options": [
+      "中越人文交流年",
+      "AI+医疗",
+      "服务业扩大开放",
+      "中华全国总工会"
+     ],
+     "answer": 0,
+     "analysis": "“China-Vietnam Year of People-to-People Exchanges” 对应汉语「中越人文交流年」。原文：https://language.chinadaily.com.cn/a/202504/15/WS67fe2469a3104d9fd381f719.html"
+    }
+   },
+   {
+    "path": "english/eng1/cloze",
+    "q": {
+     "type": "judge",
+     "stem": "《中国日报》每日一词中，**All-China Federation of Trade Unions** 的汉语表述是「中国航天日」。（　）",
+     "answer": true,
+     "analysis": "All-China Federation of Trade Unions 对应「中华全国总工会」。原文：https://language.chinadaily.com.cn/a/202505/07/WS681b18fba310a04af22bdeef.html"
+    }
+   },
+   {
+    "path": "english/eng1/cloze",
+    "q": {
+     "type": "judge",
+     "stem": "《中国日报》每日一词中，**services industry's opening-up** 的汉语表述是「服务业扩大开放」。（　）",
+     "answer": false,
+     "analysis": "services industry's opening-up 对应「服务业扩大开放」，不是「自由贸易试验区」。原文：https://language.chinadaily.com.cn/a/202504/25/WS680afa0fa3104d9fd38218cf.html"
+    }
+   },
+   {
+    "path": "english/eng1/cloze",
+    "q": {
+     "type": "judge",
+     "stem": "《中国日报》每日一词中，**AI-powered healthcare** 的汉语表述是「家政服务消费」。（　）",
+     "answer": true,
+     "analysis": "AI-powered healthcare 对应「AI+医疗」。原文：https://language.chinadaily.com.cn/a/202504/23/WS6808358ea3104d9fd3820ee3.html"
+    }
+   },
+   {
+    "path": "english/eng1/cloze",
+    "q": {
+     "type": "judge",
+     "stem": "《中国日报》每日一词中，**multilateral trading system** 的汉语表述是「多边贸易体制」。（　）",
+     "answer": false,
+     "analysis": "multilateral trading system 对应「多边贸易体制」，不是「中老铁路」。原文：https://language.chinadaily.com.cn/a/202504/17/WS6800c13ca3104d9fd3820082.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China's Shenzhou XXIII return capsule touches down on Earth** 其中的 “capsule” 最接近的意思是（　）",
+     "options": [
+      "太空舱",
+      "法院",
+      "进口",
+      "碳"
+     ],
+     "answer": 0,
+     "analysis": "“capsule” 在新闻中意为「太空舱」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0c97ede4b03ebf8519f435.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Shanghai's luxury shopping image built brick by brick** 其中的 “shopping” 最接近的意思是（　）",
+     "options": [
+      "购物",
+      "关税",
+      "航运",
+      "粮食"
+     ],
+     "answer": 0,
+     "analysis": "“shopping” 在新闻中意为「购物」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0cb9c4e4b03ebf8519f471.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Dutch FM: Optimistic on Netherlands-China cooperation** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "城市的",
+      "人口",
+      "经济",
+      "合作"
+     ],
+     "answer": 3,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202611/29/WS6b0b7cafe4b03ebf8519f39e.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Pakistani PM lauds astronaut's mission** 其中的 “astronaut” 最接近的意思是（　）",
+     "options": [
+      "改革",
+      "市场",
+      "绿色的",
+      "航天员"
+     ],
+     "answer": 3,
+     "analysis": "“astronaut” 在新闻中意为「航天员」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0cad83e4b03ebf8519f449.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**UNEP official hails China's climate role, experience** 其中的 “climate” 最接近的意思是（　）",
+     "options": [
+      "可再生的",
+      "教练",
+      "气候",
+      "就业"
+     ],
+     "answer": 2,
+     "analysis": "“climate” 在新闻中意为「气候」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0cb101e4b03ebf8519f457.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Seed of hope blossoms into thriving operation** 其中的 “seed” 最接近的意思是（　）",
+     "options": [
+      "冠军",
+      "就业",
+      "卫星",
+      "种子"
+     ],
+     "answer": 3,
+     "analysis": "“seed” 在新闻中意为「种子」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0cc76ae4b03ebf8519f4dd.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Free stopover tours boost traveler experiences** 其中的 “traveler” 最接近的意思是（　）",
+     "options": [
+      "绿色的",
+      "博物馆",
+      "旅客",
+      "投资"
+     ],
+     "answer": 2,
+     "analysis": "“traveler” 在新闻中意为「旅客」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0cc8b1e4b03ebf8519f4e6.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Recycled waste heat utilized for warmth in Inner Mongolia** 其中的 “recycled” 最接近的意思是（　）",
+     "options": [
+      "艺术",
+      "市场",
+      "投资",
+      "回收利用的"
+     ],
+     "answer": 3,
+     "analysis": "“recycled” 在新闻中意为「回收利用的」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0ccb21e4b03ebf8519f501.html"
+    }
+   },
+   {
+    "path": "math/math1/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求极限 \\(\\lim\\limits_{x\\to0}\\dfrac{\\sin 7x}{2x}\\)。",
+     "answer": "7/2",
+     "accept": [
+      "7/2",
+      "3.50",
+      "3.50"
+     ],
+     "analysis": "\\(x\\to0\\) 时 \\(\\sin 7x\\sim 7x\\)，原式 \\(=\\dfrac{7}{2}\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "设 \\(f(x)=x^{3}+2x^{2}-2x\\)，求 \\(f'(1)\\)。",
+     "answer": "5",
+     "accept": [
+      "5"
+     ],
+     "analysis": "\\(f'(x)=3x^{2}+4x-2\\)，代入 \\(x=1\\) 得 \\(5\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求定积分 \\(\\int_{0}^{1}(x+4)\\,\\mathrm{d}x\\)。",
+     "answer": "9/2",
+     "accept": [
+      "9/2",
+      "4.50",
+      "4.50"
+     ],
+     "analysis": "\\(\\left[\\dfrac{1}{2}x^{2}+4x\\right]_{0}^{1}=9/2\\)。"
+    }
+   },
+   {
+    "path": "math/math2/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求极限 \\(\\lim\\limits_{x\\to0}\\dfrac{\\sin 6x}{5x}\\)。",
+     "answer": "6/5",
+     "accept": [
+      "6/5",
+      "1.20",
+      "1.20"
+     ],
+     "analysis": "\\(x\\to0\\) 时 \\(\\sin 6x\\sim 6x\\)，原式 \\(=\\dfrac{6}{5}\\)。"
+    }
+   },
+   {
+    "path": "math/math2/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "设 \\(f(x)=x^{3}+2x^{2}-1x\\)，求 \\(f'(1)\\)。",
+     "answer": "6",
+     "accept": [
+      "6"
+     ],
+     "analysis": "\\(f'(x)=3x^{2}+4x-1\\)，代入 \\(x=1\\) 得 \\(6\\)。"
+    }
+   },
+   {
+    "path": "math/math2/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求定积分 \\(\\int_{0}^{3}(2x+4)\\,\\mathrm{d}x\\)。",
+     "answer": "21",
+     "accept": [
+      "21",
+      "21.00"
+     ],
+     "analysis": "\\(\\left[\\dfrac{2}{2}x^{2}+4x\\right]_{0}^{3}=21\\)。"
+    }
+   },
+   {
+    "path": "math/math1/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "计算二阶行列式 \\(\\begin{vmatrix}2&3\\\\4&6\\end{vmatrix}\\)。",
+     "answer": "0",
+     "accept": [
+      "0"
+     ],
+     "analysis": "二阶行列式 \\(=ad-bc=2\\times6-3\\times4=0\\)。"
+    }
+   },
+   {
+    "path": "math/math1/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "矩阵 \\(A=\\begin{bmatrix}4&2\\\\0&2\\end{bmatrix}\\) 的两个特征值之和为多少？",
+     "answer": "6",
+     "accept": [
+      "6"
+     ],
+     "analysis": "上三角矩阵的特征值就是对角元 \\(4,2\\)，其和为迹 \\(6\\)。"
+    }
+   },
+   {
+    "path": "math/math2/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "计算二阶行列式 \\(\\begin{vmatrix}3&6\\\\5&3\\end{vmatrix}\\)。",
+     "answer": "-21",
+     "accept": [
+      "-21"
+     ],
+     "analysis": "二阶行列式 \\(=ad-bc=3\\times3-6\\times5=-21\\)。"
+    }
+   },
+   {
+    "path": "math/math2/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "矩阵 \\(A=\\begin{bmatrix}1&3\\\\0&3\\end{bmatrix}\\) 的两个特征值之和为多少？",
+     "answer": "4",
+     "accept": [
+      "4"
+     ],
+     "analysis": "上三角矩阵的特征值就是对角元 \\(1,3\\)，其和为迹 \\(4\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gailv",
+    "q": {
+     "type": "calc",
+     "stem": "袋中有 6 个白球、5 个黑球，随机取出一球，取到白球的概率是（　）。",
+     "answer": "6/11",
+     "accept": [
+      "6/11",
+      "6/11",
+      "0.55"
+     ],
+     "analysis": "古典概型，\\(P=\\dfrac{6}{6+5}=6/11\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gailv",
+    "q": {
+     "type": "calc",
+     "stem": "已知 \\(P(A)=3/10,\\ P(B)=2/5,\\ P(AB)=1/10\\)，求 \\(P(A\\cup B)\\)。",
+     "answer": "3/5",
+     "accept": [
+      "3/5",
+      "0.60"
+     ],
+     "analysis": "\\(P(A\\cup B)=P(A)+P(B)-P(AB)=3/5\\)。"
+    }
+   },
+   {
+    "path": "circuit/laws",
+    "q": {
+     "type": "calc",
+     "stem": "三个电阻 \\(R_1=2\\,\\Omega,R_2=9\\,\\Omega,R_3=2\\,\\Omega\\) 串联接在 \\(28\\,\\text{V}\\) 电压源上，求电流 \\(I\\)（A）。",
+     "answer": "28/13",
+     "accept": [
+      "28/13",
+      "2.15"
+     ],
+     "analysis": "\\(I=\\dfrac{U}{R_1+R_2+R_3}=\\dfrac{28}{13}\\)。"
+    }
+   },
+   {
+    "path": "circuit/laws",
+    "q": {
+     "type": "calc",
+     "stem": "\\(R=2\\,\\Omega\\) 的电阻流过 \\(I=9\\,\\text{A}\\) 的电流，求它吸收的功率（W）。",
+     "answer": "162",
+     "accept": [
+      "162"
+     ],
+     "analysis": "\\(P=RI^{2}=2\\times9^{2}\\)。"
+    }
+   },
+   {
+    "path": "circuit/equiv",
+    "q": {
+     "type": "calc",
+     "stem": "\\(R_1=2\\,\\Omega\\) 与 \\(R_2=9\\,\\Omega\\) 并联，求等效电阻（\\(\\Omega\\)）。",
+     "answer": "18/11",
+     "accept": [
+      "18/11",
+      "1.64"
+     ],
+     "analysis": "\\(R_{eq}=\\dfrac{R_1R_2}{R_1+R_2}=\\dfrac{18}{11}\\)。"
+    }
+   },
+   {
+    "path": "circuit/analysis",
+    "q": {
+     "type": "calc",
+     "stem": "节点电路中，\\(5\\,\\text{A}\\) 电流源全部注入某节点，该节点经 \\(R_1=2\\,\\Omega\\) 与 \\(R_2=9\\,\\Omega\\) 接地，求节点电压（V）。",
+     "answer": "90/11",
+     "accept": [
+      "90/11",
+      "8.18"
+     ],
+     "analysis": "节点方程 \\(\\left(\\dfrac1{2}+\\dfrac1{9}\\right)U=5\\)，解得 \\(U=90/11\\)。"
+    }
+   },
+   {
+    "path": "circuit/theorems",
+    "q": {
+     "type": "calc",
+     "stem": "戴维南等效电路中 \\(U_{oc}=13\\,\\text{V}\\)，\\(R_{eq}=\\dfrac{2\\times9}{2+9}\\,\\Omega\\)，求负载可获得的最大功率（W）。",
+     "answer": "1859/72",
+     "accept": [
+      "1859/72",
+      "25.82"
+     ],
+     "analysis": "最大功率 \\(P_{max}=\\dfrac{U_{oc}^{2}}{4R_{eq}}=1859/72\\)。"
+    }
+   },
+   {
+    "path": "circuit/opamp",
+    "q": {
+     "type": "calc",
+     "stem": "反相放大电路中 \\(R_f=54\\,\\text{k}\\Omega\\)，\\(R_1=6\\,\\text{k}\\Omega\\)，\\(u_i=4\\,\\text{mV}\\)，求 \\(u_o\\)（mV）。",
+     "answer": "-36",
+     "accept": [
+      "-36"
+     ],
+     "analysis": "\\(u_o=-\\dfrac{R_f}{R_1}u_i=-\\dfrac{54}{6}\\times4\\)。"
+    }
+   },
+   {
+    "path": "circuit/energystore",
+    "q": {
+     "type": "calc",
+     "stem": "\\(C=11\\,\\mu\\text{F}\\) 的电容两端电压为 \\(5\\,\\text{V}\\)，求储存的电场能量（mJ）。",
+     "answer": "11/80",
+     "accept": [
+      "11/80",
+      "0.14"
+     ],
+     "analysis": "\\(W=\\dfrac12CU^{2}=\\dfrac12\\times11\\,\\mu\\text{F}\\times(5\\,\\text{V})^{2}\\)。"
+    }
+   },
+   {
+    "path": "circuit/dynamic",
+    "q": {
+     "type": "calc",
+     "stem": "\\(R=2\\,\\text{k}\\Omega\\) 与 \\(C=11\\,\\mu\\text{F}\\) 构成一阶 RC 电路，求时间常数 \\(\\tau\\)（ms）。",
+     "answer": "11/500",
+     "accept": [
+      "11/500",
+      "0.02"
+     ],
+     "analysis": "\\(\\tau=RC=2\\,\\text{k}\\Omega\\times11\\,\\mu\\text{F}\\)。"
+    }
+   },
+   {
+    "path": "circuit/sinusoid",
+    "q": {
+     "type": "calc",
+     "stem": "阻抗 \\(Z=4+j3\\,\\Omega\\)，求其模 \\(|Z|\\)（\\(\\Omega\\)，保留两位小数）。",
+     "answer": "5.0",
+     "accept": [
+      "5.0"
+     ],
+     "analysis": "\\(|Z|=\\sqrt{R^{2}+X^{2}}=\\sqrt{4^{2}+3^{2}}\\)。"
+    }
+   },
+   {
+    "path": "circuit/frequency",
+    "q": {
+     "type": "calc",
+     "stem": "RLC 串联电路中 \\(L=18\\,\\text{mH}\\)，\\(C=28\\,\\mu\\text{F}\\)，求谐振频率 \\(f_0\\)（Hz，保留一位小数）。",
+     "answer": "224.2",
+     "accept": [
+      "224.2"
+     ],
+     "analysis": "\\(f_0=\\dfrac1{2\\pi\\sqrt{LC}}\\)，代入 \\(L=18\\,\\text{mH},C=28\\,\\mu\\text{F}\\)。"
+    }
+   },
+   {
+    "path": "circuit/coupling",
+    "q": {
+     "type": "calc",
+     "stem": "两线圈 \\(L_1=19\\,\\text{mH}\\)，\\(L_2=9\\,\\text{mH}\\)，耦合系数 \\(k=0.4\\)，求互感 \\(M\\)（mH）。",
+     "answer": "5.23",
+     "accept": [
+      "5.23"
+     ],
+     "analysis": "\\(M=k\\sqrt{L_1L_2}=0.4\\times\\sqrt{19\\times9}\\)。"
+    }
+   },
+   {
+    "path": "circuit/threephase",
+    "q": {
+     "type": "calc",
+     "stem": "三相电源线电压为 \\(415\\,\\text{V}\\)，对称星形负载的相电压是多少 V（保留一位小数）？",
+     "answer": "239.6",
+     "accept": [
+      "239.6"
+     ],
+     "analysis": "星形连接 \\(U_l=\\sqrt3 U_p\\)，故 \\(U_p=\\dfrac{415}{\\sqrt3}\\)。"
+    }
+   },
+   {
+    "path": "circuit/nonsinusoid",
+    "q": {
+     "type": "calc",
+     "stem": "非正弦电流 \\(i(t)=8+10\\sin\\omega t\\,\\text{A}\\)，求其有效值（A，保留两位小数）。",
+     "answer": "10.68",
+     "accept": [
+      "10.68"
+     ],
+     "analysis": "\\(I=\\sqrt{8^{2}+\\left(\\dfrac{10}{\\sqrt2}\\right)^{2}}\\)。"
+    }
+   },
+   {
+    "path": "circuit/laplace",
+    "q": {
+     "type": "calc",
+     "stem": "已知 \\(F(s)=\\dfrac1{s+4}\\)，求初值 \\(f(0_+)\\)。",
+     "answer": "1",
+     "accept": [
+      "1"
+     ],
+     "analysis": "初值定理 \\(f(0_+)=\\lim\\limits_{s\\to\\infty}sF(s)=\\lim\\limits_{s\\to\\infty}\\dfrac{s}{s+4}=1\\)。"
+    }
+   },
+   {
+    "path": "circuit/twoport",
+    "q": {
+     "type": "calc",
+     "stem": "二端口 \\(Z_{11}=16\\,\\Omega,Z_{12}=Z_{21}=3\\,\\Omega,Z_{22}=20\\,\\Omega\\)，负载 \\(Z_L=8\\,\\Omega\\)，求输入阻抗（\\(\\Omega\\)）。",
+     "answer": "439/28",
+     "accept": [
+      "439/28",
+      "15.68"
+     ],
+     "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=16-\\dfrac{3^{2}}{20+8}\\)。"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据求是网 2026-11-30 报道：习近平向联合国教科文组织第21届非遗大会致贺信。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由求是网公开发布。原文：http://www.qstheory.cn/20261130/bd62268376ee49658eb84aa86b516266/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据人民网 2026-11-30 报道：《习近平的文化情缘》（土耳其语版）在土耳其主流媒体播出。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-30 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261130/d4c4cb017e1e4a249f0f619eea08ca3e/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据求是网 2026-11-29 报道：进一步发挥有效投资的关键作用。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由求是网公开发布。原文：http://www.qstheory.cn/20261129/70a2f5ee7816491396be2af53f74f708/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 11 日）据中国共产党新闻网 2026-11-11 报道：更加坚决有力地贯彻落实党中央重大决策部署。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-11 由人民网公开发布，题干误标为中国共产党新闻网。原文：http://opinion.people.com.cn/n1/2026/1111/c461530-40831578.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据人民网 2026-11-26 报道：深刻领会持之以恒推进全面从严治党的指导思想和原则。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-26 由人民网公开发布。原文：http://opinion.people.com.cn/n1/2026/1126/c461530-40840551.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据新华网 2026-11-30 报道：10年来累计清理河湖库\"四乱\"问题31.5万个。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-30 由人民网公开发布，题干误标为新华网。原文：http://env.people.com.cn/n1/2026/1130/c1010-40842923.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据人民网 2026-11-30 报道：高质量发展故事汇|书写亚太共同体建设新篇章。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由人民网公开发布。原文：https://finance.people.com.cn/n1/2026/1130/c1004-40842491.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据中国共产党新闻网 2026-11-29 报道：遗产保护传承谱写新篇章。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-29 由新华网公开发布，题干误标为中国共产党新闻网。原文：https://www.news.cn/politics/leaders/20261129/f52d475960ec41e996a62a28b6830fef/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据新华网 2026-11-30 报道：在场丨五日往返：“太空出差”的12个瞬间。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由新华网公开发布。原文：https://www.news.cn/politics/20261130/81654ce8e9c34dfeaab3ca82b205d8b3/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据新华网 2026-11-30 报道：雄忻高铁河北段开始联调联试。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由新华网公开发布。原文：https://www.news.cn/photo/20261130/ae745e51f4524712bd55d7a76a82018d/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据新华网 2026-11-30 报道：深圳蛇口：“国际会客厅”的开放“接力”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由新华网公开发布。原文：https://www.news.cn/world/20261130/daeb386287df40698e789c8e697bd5c3/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-30 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平向联合国教科文组织第21届非遗大会致贺信",
+      "《习近平的文化情缘》（土耳其语版）在土耳其主流媒体播出",
+      "进一步发挥有效投资的关键作用",
+      "更加坚决有力地贯彻落实党中央重大决策部署"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-11-30 的报道：http://www.qstheory.cn/20261130/bd62268376ee49658eb84aa86b516266/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-11 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "更加坚决有力地贯彻落实党中央重大决策部署",
+      "深刻领会持之以恒推进全面从严治党的指导思想和原则",
+      "10年来累计清理河湖库\"四乱\"问题31.5万个",
+      "高质量发展故事汇|书写亚太共同体建设新篇章"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-11-30 的报道：https://finance.people.com.cn/n1/2026/1130/c1004-40842491.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-30 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "高质量发展故事汇|书写亚太共同体建设新篇章",
+      "遗产保护传承谱写新篇章",
+      "在场丨五日往返：“太空出差”的12个瞬间",
+      "雄忻高铁河北段开始联调联试"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-11-30 的报道：https://www.news.cn/politics/20261130/81654ce8e9c34dfeaab3ca82b205d8b3/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Xi sends congratulatory letter to UNESCO meeting on intangible cultural heritage** 其中的 “heritage” 最接近的意思是（　）",
+     "options": [
+      "改革",
+      "公民的",
+      "人口",
+      "文化遗产"
+     ],
+     "answer": 3,
+     "analysis": "“heritage” 在新闻中意为「文化遗产」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0cd702e4b03ebf8519f5d6.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Tianjin preserves martyr's rich revolutionary legacy** 其中的 “revolutionary” 最接近的意思是（　）",
+     "options": [
+      "革命的",
+      "选举",
+      "博物馆",
+      "半导体"
+     ],
+     "answer": 0,
+     "analysis": "“revolutionary” 在新闻中意为「革命的」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0cc869e4b03ebf8519f4e2.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Innovation redraws biz map across Asia-Pacific** 其中的 “innovation” 最接近的意思是（　）",
+     "options": [
+      "投资",
+      "创新",
+      "艺术",
+      "经济"
+     ],
+     "answer": 1,
+     "analysis": "“innovation” 在新闻中意为「创新」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0ccfbce4b03ebf8519f56e.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China's economic evolution creating fresh opportunities** 其中的 “economic” 最接近的意思是（　）",
+     "options": [
+      "合作",
+      "现代化",
+      "航空",
+      "经济的"
+     ],
+     "answer": 3,
+     "analysis": "“economic” 在新闻中意为「经济的」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0cccd1e4b03ebf8519f530.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Clarins confident in skincare market** 其中的 “market” 最接近的意思是（　）",
+     "options": [
+      "市场",
+      "立法",
+      "议会",
+      "政策"
+     ],
+     "answer": 0,
+     "analysis": "“market” 在新闻中意为「市场」。原文：https://www.chinadaily.com.cn/a/202611/28/WS6b0a18ade4b03ebf8519f25b.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Millions take national civil service exam** 其中的 “civil” 最接近的意思是（　）",
+     "options": [
+      "购物",
+      "医疗保健",
+      "体育",
+      "公民的"
+     ],
+     "answer": 3,
+     "analysis": "“civil” 在新闻中意为「公民的」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0cbc1de4b03ebf8519f49a.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**New AI platform to bolster Earth science research** 其中的 “research” 最接近的意思是（　）",
+     "options": [
+      "住房",
+      "研究",
+      "政策",
+      "遗产"
+     ],
+     "answer": 1,
+     "analysis": "“research” 在新闻中意为「研究」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0ccc49e4b03ebf8519f523.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Reporters and influencers uncover BRICS cooperation in Hangzhou** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "合作",
+      "就业",
+      "绿色的",
+      "人口"
+     ],
+     "answer": 0,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202611/27/WS6b0982dfe4b03ebf8519f1c1.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据中国政府网 2026-11-30 报道：跨境赌博防治条例。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由中国政府网公开发布。原文：https://www.gov.cn/zhengce/content/202611/content_7087643.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据人民网 2026-11-30 报道：习近平对法治宣传教育工作作出重要指示。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-30 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261130/eb81debe8eef424cb6a5bbc46d09bc50/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据求是网 2026-11-30 报道：《习近平法治思想学习纲要（2025年版）》英文版出版发行。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由求是网公开发布。原文：http://www.qstheory.cn/20261130/0008766a434b451fb75ae5cca924f3af/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据中国政府网 2026-11-30 报道：神舟二十三号载人飞船返回舱成功着陆 首次中外航天员联合飞行顺利完成。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-30 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261130/f310d9425fda400d8125742ae9173b07/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据求是网 2026-11-30 报道：12月新规，一起来看。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由求是网公开发布。原文：http://www.qstheory.cn/20261130/7609a2ac06404f61b0b0ed86ed13c2d2/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据人民网 2026-11-30 报道：习近平：弘扬社会主义法治精神 努力形成全社会尊法学法守法用法的良好氛围。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-30 由中国共产党新闻网公开发布，题干误标为人民网。原文：https://cpc.people.com.cn/n1/2026/1130/c64094-40843194.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据中国共产党新闻网 2026-11-30 报道：《求是》发表习近平总书记重要文章《使互联网成为思想引领、道德培育、文化传承的重要阵地》。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由中国共产党新闻网公开发布。原文：https://cpc.people.com.cn/n1/2026/1130/c64094-40843072.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据求是网 2026-11-30 报道：网络生态治理是网络强国建设的重要任务，事关国家发展和安全，事关人民群众切身利益。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-30 由人民网公开发布，题干误标为求是网。原文：http://politics.people.com.cn/n1/2026/1130/c1024-40843060.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据人民网 2026-11-30 报道：习近平文化思想引领非物质文化遗产保护传承谱写新篇章。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1130/c461001-40843211.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据人民网 2026-11-30 报道：李强签署国务院令。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1130/c1024-40843209.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据人民网 2026-11-30 报道：《跨境赌博防治条例》。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由人民网公开发布。原文：http://society.people.com.cn/n1/2026/1130/c1008-40843210.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据求是网 2026-11-30 报道：神舟二十三号：凌月归来。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-30 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/photo/20261130/cddd6b28258942a8b66a94b9f27a7c2a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据新华网 2026-11-30 报道：空军八一飞行表演队飞抵广东珠海 将亮相中国航展。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由新华网公开发布。原文：https://www.news.cn/photo/20261130/a95d6db7d3d94410ad45d44289de6dd3/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据人民网 2026-11-30 报道：中国海警位中国台湾岛以东海域依法开展常态化执法巡查。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-30 由新华网公开发布，题干误标为人民网。原文：https://www.news.cn/politics/20261130/d06099fceb5948c4acff3b1be87678e5/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据新华网 2026-11-30 报道：联合国教科文组织第21届非遗大会在福建厦门开幕。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由新华网公开发布。原文：https://www.news.cn/photo/20261130/3da71429f63149c4a176233a3f0defd1/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-30 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "跨境赌博防治条例",
+      "习近平对法治宣传教育工作作出重要指示",
+      "《习近平法治思想学习纲要（2025年版）》英文版出版发行",
+      "神舟二十三号载人飞船返回舱成功着陆 首次中外航天员联合飞行顺利完成"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 中国政府网 2026-11-30 的报道：https://www.gov.cn/zhengce/content/202611/content_7087643.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-30 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "神舟二十三号载人飞船返回舱成功着陆 首次中外航天员联合飞行顺利完成",
+      "12月新规，一起来看",
+      "习近平：弘扬社会主义法治精神 努力形成全社会尊法学法守法用法的良好氛围",
+      "《求是》发表习近平总书记重要文章《使互联网成为思想引领、道德培育、文化传承的重要阵地》"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 中国共产党新闻网 2026-11-30 的报道：https://cpc.people.com.cn/n1/2026/1130/c64094-40843072.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-30 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "《求是》发表习近平总书记重要文章《使互联网成为思想引领、道德培育、文化传承的重要阵地》",
+      "网络生态治理是网络强国建设的重要任务，事关国家发展和安全，事关人民群众切身利益",
+      "习近平文化思想引领非物质文化遗产保护传承谱写新篇章",
+      "李强签署国务院令"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 人民网 2026-11-30 的报道：http://politics.people.com.cn/n1/2026/1130/c461001-40843211.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-30 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "李强签署国务院令",
+      "《跨境赌博防治条例》",
+      "神舟二十三号：凌月归来",
+      "空军八一飞行表演队飞抵广东珠海 将亮相中国航展"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 人民网 2026-11-30 的报道：http://society.people.com.cn/n1/2026/1130/c1008-40843210.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China incorporates students' AI literacy into education quality assessment** 其中的 “education” 最接近的意思是（　）",
+     "options": [
+      "购物",
+      "教育",
+      "种子",
+      "城市的"
+     ],
+     "answer": 1,
+     "analysis": "“education” 在新闻中意为「教育」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0d2fc8e4b03ebf8519f6f4.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Zhoushan's modern fisheries model inspires global cooperation** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "合作",
+      "就业",
+      "公民的",
+      "政策"
+     ],
+     "answer": 0,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0d230de4b03ebf8519f6ca.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Saudi coalition calls for port evacuation** 其中的 “port” 最接近的意思是（　）",
+     "options": [
+      "研究",
+      "铁路",
+      "对外开放",
+      "港口"
+     ],
+     "answer": 3,
+     "analysis": "“port” 在新闻中意为「港口」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0ccfbce4b03ebf8519f56f.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**UNESCO intangible cultural heritage committee opens session in Xiamen** 其中的 “heritage” 最接近的意思是（　）",
+     "options": [
+      "消费",
+      "文化遗产",
+      "公民的",
+      "污染"
+     ],
+     "answer": 1,
+     "analysis": "“heritage” 在新闻中意为「文化遗产」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0d1838e4b03ebf8519f67f.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Shanxi culture dazzles visitors at Barcelona event** 其中的 “culture” 最接近的意思是（　）",
+     "options": [
+      "数字的",
+      "文化",
+      "改革",
+      "农村的"
+     ],
+     "answer": 1,
+     "analysis": "“culture” 在新闻中意为「文化」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0cc449e4b03ebf8519f4ce.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Silk Road Tourism Cities Alliance carnival wraps up in Fuzhou** 其中的 “tourism” 最接近的意思是（　）",
+     "options": [
+      "城市的",
+      "法院",
+      "旅游业",
+      "技术"
+     ],
+     "answer": 2,
+     "analysis": "“tourism” 在新闻中意为「旅游业」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0d2813e4b03ebf8519f6dd.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Global Olympic museum community convenes in Beijing** 其中的 “olympic” 最接近的意思是（　）",
+     "options": [
+      "奥运的",
+      "种子",
+      "铁路",
+      "监管"
+     ],
+     "answer": 0,
+     "analysis": "“olympic” 在新闻中意为「奥运的」。原文：https://www.chinadaily.com.cn/a/202611/28/WS6b0a659de4b03ebf8519f325.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**New airport boosts Inner Mongolia's aviation capacity** 其中的 “aviation” 最接近的意思是（　）",
+     "options": [
+      "丰收",
+      "航空",
+      "现代化",
+      "就业"
+     ],
+     "answer": 1,
+     "analysis": "“aviation” 在新闻中意为「航空」。原文：https://www.chinadaily.com.cn/a/202611/30/WS6b0d3f92e4b03ebf8519f741.html"
+    }
+   }
+  ]
+ },
+ {
+  "id": "d20261129",
+  "date": "2026-11-29",
+  "title": "每日考情 · 11 月 29 日",
+  "tags": [
+   "政治",
+   "时政"
+  ],
+  "highlights": [
+   {
+    "subject": "政治",
+    "text": "[求是网] 我国探索全生命周期城市更新规划设计新路径（2026-11-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 2027国考今日开考：345万人报名过审，报录比97：1（2026-11-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 我国首次发现南方猛犸象完整头骨化石（2026-11-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 我国大部持续偏暖江南多地或暖到破纪录 新疆北部仍多降雪（2026-11-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 巡河日记里的绿水青山（2026-11-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 从河长制看河长治（2026-11-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 流域治理成效如何落到红火日子里？（2026-11-05）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 让法治精神春风化雨深入人心（2026-11-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 三部门部署开展2026年全国“宪法宣传周”活动（2026-11-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 第二十八届高交会意向成交金额突破1750亿元（2026-11-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] “南客北上”，“冰雪+”释放消费热动能（2026-11-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 神舟二十三号和神舟二十四号航天员完成在轨交接（2026-11-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 一见·看中国，三座APEC之城的时间印记（2026-11-24）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 一条APEC围巾中的故事（2026-11-25）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] “创新是深圳的活力所在”（2026-11-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 人民日报头版关注:海南打造新时代对外开放重要门户（2026-11-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 持续高质量推进党内法规制度建设（2026-11-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 中老铁路：中老人民的发展路、幸福路、友谊路（2026-11-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 【新闻联播】《求是》杂志发表习近平总书记重要文章《携手共建亚太命运共同体》（2026-11-16）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 2026年第22期《求是》杂志发表习近平总书记重要文章（2026-11-15）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 匠心护非遗 文脉续新篇（2026-11-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 扎实推进文化遗产法治建设（2026-11-08）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 广东奋力构筑文化创新高地（2026-11-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] \"合作是深圳的力量之源\"（2026-11-29）"
+   }
+  ],
+  "items": [
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据求是网 2026-11-28 报道：持续高质量推进党内法规制度建设。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-28 由求是网公开发布。原文：http://www.qstheory.cn/20261128/11588e7f1d6a4b8080472a602fc2506b/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据人民网 2026-11-28 报道：中老铁路：中老人民的发展路、幸福路、友谊路。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-28 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261128/5a86a63e3630486087fdedcc7ba4685f/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 16 日）据求是网 2026-11-16 报道：【新闻联播】《求是》杂志发表习近平总书记重要文章《携手共建亚太命运共同体》。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-16 由求是网公开发布。原文：http://www.qstheory.cn/20261116/8bd911ef0ee2485984c9ae0b3118aa8e/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 15 日）据中国政府网 2026-11-15 报道：2026年第22期《求是》杂志发表习近平总书记重要文章。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-15 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261115/0ba6e3b6a09d4de682db3a4b947ff530/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据人民网 2026-11-29 报道：匠心护非遗 文脉续新篇。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由人民网公开发布。原文：http://ent.people.com.cn/n1/2026/1129/c1012-40842179.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 8 日）据新华网 2026-11-08 报道：扎实推进文化遗产法治建设。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-08 由人民网公开发布，题干误标为新华网。原文：http://ent.people.com.cn/n1/2026/1108/c1012-40829779.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据人民网 2026-11-29 报道：广东奋力构筑文化创新高地。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由人民网公开发布。原文：http://finance.people.com.cn/n1/2026/1129/c1004-40842181.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据求是网 2026-11-29 报道：\"合作是深圳的力量之源\"。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-29 由人民网公开发布，题干误标为求是网。原文：http://finance.people.com.cn/n1/2026/1129/c1004-40842185.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据新华网 2026-11-28 报道：新疆铸牢中华民族共同体意识实践观察。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-28 由新华网公开发布。原文：https://www.news.cn/politics/20261128/196b75ca3ae2499ea13f74ddfc9a3ba6/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据新华网 2026-11-28 报道：雪地龙舟划进“中国雪乡”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-28 由新华网公开发布。原文：https://www.news.cn/photo/20261128/27ad90f3193f4360819eb6fa0894286b/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据新华网 2026-11-28 报道：傣族传统土布：经纬之间蓝纹生。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-28 由新华网公开发布。原文：https://www.news.cn/photo/20261128/23ce1fd7bfae4d38b1e751b7170aef26/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据求是网 2026-11-28 报道：重庆武隆：入境游火爆 境外客源覆盖超120个国家和地区。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-28 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/photo/20261128/4f1a6c818b334d0eb7817ee628192717/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-28 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "持续高质量推进党内法规制度建设",
+      "中老铁路：中老人民的发展路、幸福路、友谊路",
+      "【新闻联播】《求是》杂志发表习近平总书记重要文章《携手共建亚太命运共同体》",
+      "2026年第22期《求是》杂志发表习近平总书记重要文章"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-11-28 的报道：http://www.qstheory.cn/20261128/11588e7f1d6a4b8080472a602fc2506b/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-15 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "2026年第22期《求是》杂志发表习近平总书记重要文章",
+      "匠心护非遗 文脉续新篇",
+      "扎实推进文化遗产法治建设",
+      "广东奋力构筑文化创新高地"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-11-29 的报道：http://finance.people.com.cn/n1/2026/1129/c1004-40842181.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-29 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "广东奋力构筑文化创新高地",
+      "\"合作是深圳的力量之源\"",
+      "新疆铸牢中华民族共同体意识实践观察",
+      "雪地龙舟划进“中国雪乡”"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-11-28 的报道：https://www.news.cn/politics/20261128/196b75ca3ae2499ea13f74ddfc9a3ba6/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据求是网 2026-11-29 报道：三部门部署开展2026年全国“宪法宣传周”活动。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由求是网公开发布。原文：http://www.qstheory.cn/20261129/09f28b27e9024fba9753a5dae8d5df1a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据人民网 2026-11-29 报道：第二十八届高交会意向成交金额突破1750亿元。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-29 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261129/a1fd87d85b424278a74b99ffb0166026/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据求是网 2026-11-29 报道：“南客北上”，“冰雪+”释放消费热动能。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由求是网公开发布。原文：http://www.qstheory.cn/20261129/6b2acfaf9a2c473a9da449ad10b3a70f/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据中国政府网 2026-11-29 报道：神舟二十三号和神舟二十四号航天员完成在轨交接。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-29 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261129/32c04d1b9f584c798ea4ad137c5106f5/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 24 日）据人民网 2026-11-24 报道：一见·看中国，三座APEC之城的时间印记。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-24 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1124/c461001-40839732.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据新华网 2026-11-25 报道：一条APEC围巾中的故事。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-25 由人民网公开发布，题干误标为新华网。原文：http://world.people.com.cn/n1/2026/1125/c1002-40839842.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据人民网 2026-11-28 报道：“创新是深圳的活力所在”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-28 由人民网公开发布。原文：https://finance.people.com.cn/n1/2026/1128/c1004-40841978.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据求是网 2026-11-29 报道：人民日报头版关注:海南打造新时代对外开放重要门户。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-29 由人民网公开发布，题干误标为求是网。原文：http://finance.people.com.cn/n1/2026/1129/c1004-40842182.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据新华网 2026-11-28 报道：更高标准推进改革开放。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-28 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261128/c5b885bff15d4edbb46e2193d78b3de4/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据新华网 2026-11-29 报道：中国经济面面观丨赛事经济下一程：从“万亿蓝海”到“山花烂漫”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由新华网公开发布。原文：https://www.news.cn/fortune/20261129/36d5669874c84feaa1b74a56ad8fb7aa/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据新华网 2026-11-29 报道：美丽中国丨雾凇连绵造就冬日“十里画廊”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由新华网公开发布。原文：https://www.news.cn/photo/20261129/ee06469a1d9042ed9c161eb5a62a541a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据求是网 2026-11-29 报道：从保安到文物“医生” 他用爱守护石刻。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-29 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/local/20261129/074b8982c79d4949a6bcde2252466ecd/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-29 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "三部门部署开展2026年全国“宪法宣传周”活动",
+      "第二十八届高交会意向成交金额突破1750亿元",
+      "“南客北上”，“冰雪+”释放消费热动能",
+      "神舟二十三号和神舟二十四号航天员完成在轨交接"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-11-29 的报道：http://www.qstheory.cn/20261129/09f28b27e9024fba9753a5dae8d5df1a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-29 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "神舟二十三号和神舟二十四号航天员完成在轨交接",
+      "一见·看中国，三座APEC之城的时间印记",
+      "一条APEC围巾中的故事",
+      "“创新是深圳的活力所在”"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-11-28 的报道：https://finance.people.com.cn/n1/2026/1128/c1004-40841978.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-28 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "“创新是深圳的活力所在”",
+      "人民日报头版关注:海南打造新时代对外开放重要门户",
+      "更高标准推进改革开放",
+      "中国经济面面观丨赛事经济下一程：从“万亿蓝海”到“山花烂漫”"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-11-28 的报道：https://www.news.cn/politics/leaders/20261128/c5b885bff15d4edbb46e2193d78b3de4/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据求是网 2026-11-29 报道：我国探索全生命周期城市更新规划设计新路径。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由求是网公开发布。原文：http://www.qstheory.cn/20261129/6ea64a6f040b4a0d9ffdfcbe5d02bc04/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据人民网 2026-11-29 报道：2027国考今日开考：345万人报名过审，报录比97：1。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-29 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261129/5c6a5bce083445aa95142e6aa7fc3139/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据求是网 2026-11-29 报道：我国首次发现南方猛犸象完整头骨化石。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由求是网公开发布。原文：http://www.qstheory.cn/20261129/319f2a7a54314b3e9498dd6d1355d446/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据中国政府网 2026-11-29 报道：我国大部持续偏暖江南多地或暖到破纪录 新疆北部仍多降雪。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-29 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261129/49e4320570a34ce9b2472ceec394545c/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据人民网 2026-11-29 报道：巡河日记里的绿水青山。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由人民网公开发布。原文：http://society.people.com.cn/n1/2026/1129/c1008-40842199.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据新华网 2026-11-28 报道：从河长制看河长治。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-28 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1128/c1001-40841976.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 5 日）据人民网 2026-11-05 报道：流域治理成效如何落到红火日子里？。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-05 由人民网公开发布。原文：http://society.people.com.cn/n1/2026/1105/c1008-40827889.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据求是网 2026-11-29 报道：让法治精神春风化雨深入人心。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-29 由人民网公开发布，题干误标为求是网。原文：http://society.people.com.cn/n1/2026/1129/c1008-40842386.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据新华网 2026-11-29 报道：2027年度“国考”开考。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由新华网公开发布。原文：https://www.news.cn/photo/20261129/9df17151d21246cc83d130675e791558/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据新华网 2026-11-29 报道：一箭四星 长征六号丙遥三运载火箭发射成功。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由新华网公开发布。原文：https://www.news.cn/tech/20261129/607dbce17bf640bab3823dee8deb9d37/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据新华网 2026-11-29 报道：守望长城，从山到海。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-29 由新华网公开发布。原文：https://www.news.cn/politics/20261129/ed5526003d864b45917c8986116d969a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 29 日）据求是网 2026-11-29 报道：泉州蟳埔：非遗火爆出圈 古村焕发新生。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-29 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/photo/20261129/bf36b9d1edca43768460d9a289ed4f72/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-29 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "我国探索全生命周期城市更新规划设计新路径",
+      "2027国考今日开考：345万人报名过审，报录比97：1",
+      "我国首次发现南方猛犸象完整头骨化石",
+      "我国大部持续偏暖江南多地或暖到破纪录 新疆北部仍多降雪"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-11-29 的报道：http://www.qstheory.cn/20261129/6ea64a6f040b4a0d9ffdfcbe5d02bc04/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-29 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "我国大部持续偏暖江南多地或暖到破纪录 新疆北部仍多降雪",
+      "巡河日记里的绿水青山",
+      "从河长制看河长治",
+      "流域治理成效如何落到红火日子里？"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-11-05 的报道：http://society.people.com.cn/n1/2026/1105/c1008-40827889.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-05 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "流域治理成效如何落到红火日子里？",
+      "让法治精神春风化雨深入人心",
+      "2027年度“国考”开考",
+      "一箭四星 长征六号丙遥三运载火箭发射成功"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-11-29 的报道：https://www.news.cn/photo/20261129/9df17151d21246cc83d130675e791558/c.html"
+    }
+   }
+  ]
+ },
+ {
+  "id": "d20261128",
+  "date": "2026-11-28",
+  "title": "每日考情 · 11 月 28 日",
+  "tags": [
+   "政治",
+   "时政"
+  ],
+  "highlights": [
+   {
+    "subject": "政治",
+    "text": "[求是网] 我国发布地球大模型引擎SUICE V0.1版（2026-11-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 中国工商界呼吁美方撤回拟议加税措施（2026-11-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 生态环境部已公布190个美丽河湖优秀案例（2026-11-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 国常会新部署释放明确稳市信号（2026-11-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 以全面从严治党新成效护航高质量发展（2026-11-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 以全面从严治党护航新的长征（2026-11-23）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 以更高标准、更实举措把全面从严治党持之以恒抓下去（2026-10-31）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 正己力行 锤炼党性（2026-11-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 《习近平的文化情缘》在斯里兰卡主流媒体播出（2026-11-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 大额存单个人认购起点下调至10万元（2026-11-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 市场监管总局集中约谈15家电动自行车企业（2026-11-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 11个部门联合公布应用规定 支持不同数字身份间互通互认（2026-11-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 从“安澜”到“通衢”（2026-11-03）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] “赣小橙”的兴农路（2026-11-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 赣鄱绘蓝图 自然启新程（2026-11-21）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 习近平:大国良性互动不是选择题,而是必答题（2026-11-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 高举和平利用外层空间旗帜（2026-11-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 全球人工智能治理体系存在哪些短板（2026-11-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 携手构建公正合理的全球人工智能治理体系（2026-11-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 文化走出去，是谁在走？（2026-11-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 从“安澜”到“通衢”（2026-11-03）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 李强主持召开国务院常务会议（2026-11-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] \"创新是深圳的活力所在\"（2026-11-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 人民日报头版关注:\"赣小橙\"的兴农路（2026-11-28）"
+   }
+  ],
+  "items": [
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据求是网 2026-11-27 报道：高举和平利用外层空间旗帜。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-27 由求是网公开发布。原文：http://www.qstheory.cn/20261127/cee0e0a073cc4ee8b14604822763a648/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据人民网 2026-11-27 报道：全球人工智能治理体系存在哪些短板。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-27 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261127/ff4ecedfd0914dc7849b5186da238f53/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据求是网 2026-11-27 报道：携手构建公正合理的全球人工智能治理体系。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-27 由求是网公开发布。原文：http://www.qstheory.cn/20261127/347e0de0635145899d157e5b9d6e91db/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据中国政府网 2026-11-27 报道：文化走出去，是谁在走？。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-27 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261127/70cf0213754b4d8e912f565452ca4242/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 3 日）据人民网 2026-11-03 报道：从“安澜”到“通衢”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-03 由人民网公开发布。原文：http://opinion.people.com.cn/n1/2026/1103/c461529-40826343.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据新华网 2026-11-28 报道：李强主持召开国务院常务会议。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-28 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1128/c1024-40841982.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据人民网 2026-11-28 报道：\"创新是深圳的活力所在\"。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-28 由人民网公开发布。原文：http://finance.people.com.cn/n1/2026/1128/c1004-40841978.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据求是网 2026-11-28 报道：人民日报头版关注:\"赣小橙\"的兴农路。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-28 由人民网公开发布，题干误标为求是网。原文：http://finance.people.com.cn/n1/2026/1128/c1004-40841979.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据新华网 2026-11-27 报道：从都江堰读懂江河治理的中国智慧。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-27 由新华网公开发布。原文：https://www.news.cn/politics/20261127/4594f67246d94319a4d8bef8e006d47b/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据新华网 2026-11-27 报道：我国成功发射遥感五十号04星。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-27 由新华网公开发布。原文：https://www.news.cn/tech/20261127/40ede3a652f1429fa3fbfaee70a2e416/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据新华网 2026-11-27 报道：武汉：智能制造激活汽车产业新动能。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-27 由新华网公开发布。原文：https://www.news.cn/photo/20261127/9235ac385fe546e6b972c7e8825314e8/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据求是网 2026-11-27 报道：甘肃敦煌首个电网侧独立储能电站建成投用。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-27 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/photo/20261127/a5732e94d67243b59af3b83ec0307ef4/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-27 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "高举和平利用外层空间旗帜",
+      "全球人工智能治理体系存在哪些短板",
+      "携手构建公正合理的全球人工智能治理体系",
+      "文化走出去，是谁在走？"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-11-27 的报道：http://www.qstheory.cn/20261127/cee0e0a073cc4ee8b14604822763a648/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-27 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "文化走出去，是谁在走？",
+      "从“安澜”到“通衢”",
+      "李强主持召开国务院常务会议",
+      "\"创新是深圳的活力所在\""
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-11-28 的报道：http://finance.people.com.cn/n1/2026/1128/c1004-40841978.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-28 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "\"创新是深圳的活力所在\"",
+      "人民日报头版关注:\"赣小橙\"的兴农路",
+      "从都江堰读懂江河治理的中国智慧",
+      "我国成功发射遥感五十号04星"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-11-27 的报道：https://www.news.cn/politics/20261127/4594f67246d94319a4d8bef8e006d47b/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据求是网 2026-11-28 报道：《习近平的文化情缘》在斯里兰卡主流媒体播出。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-28 由求是网公开发布。原文：http://www.qstheory.cn/20261128/de7213b08a7343b8b9c05be56745f083/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据人民网 2026-11-28 报道：大额存单个人认购起点下调至10万元。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-28 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261128/9d5fda0253c84f5791331cad50834fbf/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据求是网 2026-11-28 报道：市场监管总局集中约谈15家电动自行车企业。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-28 由求是网公开发布。原文：http://www.qstheory.cn/20261128/ea497ec8c3f248cb9fdbee599a20d374/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据中国政府网 2026-11-28 报道：11个部门联合公布应用规定 支持不同数字身份间互通互认。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-28 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261128/45b75dc341784d3d9ec847c8b8d0ac50/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 3 日）据中国共产党新闻网 2026-11-03 报道：从“安澜”到“通衢”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-03 由中国共产党新闻网公开发布。原文：https://cpc.people.com.cn/n1/2026/1103/c64387-40826646.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据新华网 2026-11-28 报道：“赣小橙”的兴农路。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-28 由人民网公开发布，题干误标为新华网。原文：https://finance.people.com.cn/n1/2026/1128/c1004-40841979.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 21 日）据人民网 2026-11-21 报道：赣鄱绘蓝图 自然启新程。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-21 由人民网公开发布。原文：http://jx.people.com.cn/n2/2026/1121/c186330-41756820.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据求是网 2026-11-28 报道：习近平:大国良性互动不是选择题,而是必答题。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-28 由人民网公开发布，题干误标为求是网。原文：http://politics.people.com.cn/n1/2026/1128/c461001-40842059.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据人民网 2026-11-28 报道：全国一盘棋里的巨大潜能。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-28 由人民网公开发布。原文：http://finance.people.com.cn/n1/2026/1128/c1004-40841990.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据新华网 2026-11-27 报道：这所大学，古树总量居全国高校第一。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-27 由新华网公开发布。原文：https://www.news.cn/local/20261127/d7f61978bd0d43e18e271243a346d98a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据新华网 2026-11-28 报道：乐享幸福银龄生活。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-28 由新华网公开发布。原文：https://www.news.cn/photo/20261128/930b734e42f6440882449e24a11a4555/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据求是网 2026-11-28 报道：初冬银杏 金黄如画。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-28 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/photo/20261128/acfe3a64d1254133a00181621bfd735d/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据新华网 2026-11-28 报道：屋没挪，村未空，讲法变了——“千年古村”流坑三十年的变与不变。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-28 由新华网公开发布。原文：http://jx.news.cn/20261128/23561d32f64043c1bcb9c466dd0d2001/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-28 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "《习近平的文化情缘》在斯里兰卡主流媒体播出",
+      "大额存单个人认购起点下调至10万元",
+      "市场监管总局集中约谈15家电动自行车企业",
+      "11个部门联合公布应用规定 支持不同数字身份间互通互认"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-11-28 的报道：http://www.qstheory.cn/20261128/de7213b08a7343b8b9c05be56745f083/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-28 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "11个部门联合公布应用规定 支持不同数字身份间互通互认",
+      "从“安澜”到“通衢”",
+      "“赣小橙”的兴农路",
+      "赣鄱绘蓝图 自然启新程"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-11-21 的报道：http://jx.people.com.cn/n2/2026/1121/c186330-41756820.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-21 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "赣鄱绘蓝图 自然启新程",
+      "习近平:大国良性互动不是选择题,而是必答题",
+      "全国一盘棋里的巨大潜能",
+      "这所大学，古树总量居全国高校第一"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 人民网 2026-11-28 的报道：http://finance.people.com.cn/n1/2026/1128/c1004-40841990.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-27 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "这所大学，古树总量居全国高校第一",
+      "乐享幸福银龄生活",
+      "初冬银杏 金黄如画",
+      "屋没挪，村未空，讲法变了——“千年古村”流坑三十年的变与不变"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 新华网 2026-11-28 的报道：https://www.news.cn/photo/20261128/930b734e42f6440882449e24a11a4555/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据求是网 2026-11-28 报道：我国发布地球大模型引擎SUICE V0.1版。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-28 由求是网公开发布。原文：http://www.qstheory.cn/20261128/f461202aee0d4b1385bc5c741c5da94c/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据人民网 2026-11-28 报道：中国工商界呼吁美方撤回拟议加税措施。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-28 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261128/ff3664f448b04e41b57541ea50a4eac8/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据求是网 2026-11-28 报道：生态环境部已公布190个美丽河湖优秀案例。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-28 由求是网公开发布。原文：http://www.qstheory.cn/20261128/2fdb6a65dde0432d94dd0a63a38b98ec/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据中国政府网 2026-11-28 报道：国常会新部署释放明确稳市信号。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-28 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261128/e698a781dca84663bd2859565bd35a1a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据人民网 2026-11-28 报道：以全面从严治党新成效护航高质量发展。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-28 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1128/c461001-40841997.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 23 日）据新华网 2026-11-23 报道：以全面从严治党护航新的长征。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-23 由人民网公开发布，题干误标为新华网。原文：http://opinion.people.com.cn/n1/2026/1123/c461529-40838455.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·10 月 31 日）据人民网 2026-10-31 报道：以更高标准、更实举措把全面从严治党持之以恒抓下去。（　）",
+     "answer": true,
+     "analysis": "该条 2026-10-31 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1031/c1001-40824947.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据求是网 2026-11-27 报道：正己力行 锤炼党性。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-27 由人民网公开发布，题干误标为求是网。原文：http://opinion.people.com.cn/n1/2026/1127/c461529-40841244.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据新华网 2026-11-28 报道：美丽中国丨初冬调色盘。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-28 由新华网公开发布。原文：https://www.news.cn/local/20261128/0c40e370845d4cf791a544c23945a2fc/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据新华网 2026-11-28 报道：青海门源：冬日雪峰迎客来。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-28 由新华网公开发布。原文：https://www.news.cn/photo/20261128/8ae5043bcab74eb29c5aaa2a1745cbfb/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据新华网 2026-11-28 报道：甘肃安南坝：野骆驼驰骋戈壁。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-28 由新华网公开发布。原文：https://www.news.cn/photo/20261128/e4dd56f9943b438090e4672d094d5660/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 28 日）据求是网 2026-11-28 报道：镜观中国·新华社国内新闻照片一周精选。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-28 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/photo/20261128/54e13c1edcca478dad051249a8804515/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-28 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "我国发布地球大模型引擎SUICE V0.1版",
+      "中国工商界呼吁美方撤回拟议加税措施",
+      "生态环境部已公布190个美丽河湖优秀案例",
+      "国常会新部署释放明确稳市信号"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-11-28 的报道：http://www.qstheory.cn/20261128/f461202aee0d4b1385bc5c741c5da94c/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-28 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "国常会新部署释放明确稳市信号",
+      "以全面从严治党新成效护航高质量发展",
+      "以全面从严治党护航新的长征",
+      "以更高标准、更实举措把全面从严治党持之以恒抓下去"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-10-31 的报道：http://politics.people.com.cn/n1/2026/1031/c1001-40824947.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-10-31 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "以更高标准、更实举措把全面从严治党持之以恒抓下去",
+      "正己力行 锤炼党性",
+      "美丽中国丨初冬调色盘",
+      "青海门源：冬日雪峰迎客来"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-11-28 的报道：https://www.news.cn/local/20261128/0c40e370845d4cf791a544c23945a2fc/c.html"
+    }
+   }
+  ]
+ },
+ {
+  "id": "d20261127",
+  "date": "2026-11-27",
+  "title": "每日考情 · 11 月 27 日",
+  "tags": [
+   "政治",
+   "时政"
+  ],
+  "highlights": [
+   {
+    "subject": "政治",
+    "text": "[求是网] 市场监管总局回应食品保质期标注问题（2026-11-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 硬科技前沿成果集中亮相高交会 展现中国“向新力”（2026-11-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 东风着陆场完成最后一次全系统演练 准备就绪迎神二十三飞船天外归来（2026-11-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 人工智能全球治理面临哪些现实挑战（2026-11-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] “外企用脚投票中国”的市场逻辑（2026-11-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 一见·外国政要访华,\"看创新\"成热潮（2026-11-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 《习近平的文化情缘》在斯里兰卡主流媒体播出（2026-11-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 依规治党,永远在路上（2026-11-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 《习近平关于尊重和保障人权论述摘编》学术研讨会在泰国曼谷举行（2026-11-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 《服务贸易发展“十五五”规划》印发（2026-11-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 商务部解读《服务贸易发展“十五五”规划》亮点（2026-11-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 持续推进水库大坝现代化建设运行管理——水利部相关负责人就《关于推进安全大坝、生态大坝、智能大坝建设的指导意见》答记者问（2026-11-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 坚持用党的优良传统和中华优秀传统文化涵养党性（2026-11-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 李强主持召开国务院常务会议（2026-11-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 坚持用党的优良传统和中华优秀传统文化涵养党性（2026-11-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 和音|一张\"太空船票\",见证中国科技的开放与担当（2026-11-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 深入实施积极应对人口老龄化国家战略（2026-11-20）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 答好大国良性互动这道必答题（2026-11-20）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 推动服务业优质高效发展，关键在“融合”（2026-11-26）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 数智时代，如何以科技之力有效应对人口老龄化（2026-11-25）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 牢固树立大抓基层的鲜明导向 着力夯实中国式现代化的基层基础（2026-11-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 以新型能源体系建设筑牢能源安全根基（2026-11-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 李强会见亚洲开发银行行长神田真人（2026-11-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 任平:从四座城看\"两个结合\"的新时代实践（2026-11-27）"
+   }
+  ],
+  "items": [
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据求是网 2026-11-20 报道：深入实施积极应对人口老龄化国家战略。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-20 由求是网公开发布。原文：http://www.qstheory.cn/20261120/5585acc291754106aad8ac1c8bd246de/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据人民网 2026-11-20 报道：答好大国良性互动这道必答题。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-20 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261120/e9054c2351ce4cbfbc07976bb0f387c9/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据求是网 2026-11-26 报道：推动服务业优质高效发展，关键在“融合”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-26 由求是网公开发布。原文：http://www.qstheory.cn/20261126/bd79b33adc184d5e8678686049985b76/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据中国政府网 2026-11-25 报道：数智时代，如何以科技之力有效应对人口老龄化。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-25 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261125/5e02fe9cf17d41689dac766c20256897/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据人民网 2026-11-27 报道：牢固树立大抓基层的鲜明导向 着力夯实中国式现代化的基层基础。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-27 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1127/c1001-40841222.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据新华网 2026-11-27 报道：以新型能源体系建设筑牢能源安全根基。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-27 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1127/c1001-40841249.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据人民网 2026-11-27 报道：李强会见亚洲开发银行行长神田真人。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-27 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1127/c1024-40841224.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据求是网 2026-11-27 报道：任平:从四座城看\"两个结合\"的新时代实践。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-27 由人民网公开发布，题干误标为求是网。原文：http://opinion.people.com.cn/n1/2026/1127/c461529-40841226.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据新华网 2026-11-26 报道：第十六届中国航展首批境外参展物资通关抵达展馆。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-26 由新华网公开发布。原文：https://www.news.cn/20261126/3ac542fda4264d4b9b69698fff0ae364/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据新华网 2026-11-26 报道：雄安卫星AIT中心正式投入运行。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-26 由新华网公开发布。原文：https://www.news.cn/photo/20261126/1babd8b9844e446fa5ed26b65218b29a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据新华网 2026-11-26 报道：“华龙一号”漳州核电4号机组内穹顶吊装就位。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-26 由新华网公开发布。原文：https://www.news.cn/local/20261126/a9f3600536734a15be85566586855e1e/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 17 日）据求是网 2026-11-17 报道：2026企业家博鳌论坛欢迎您。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-17 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/enterprise/20261117/db00cfcbc89347c98b471e3574b30ddc/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-20 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "深入实施积极应对人口老龄化国家战略",
+      "答好大国良性互动这道必答题",
+      "推动服务业优质高效发展，关键在“融合”",
+      "数智时代，如何以科技之力有效应对人口老龄化"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-11-20 的报道：http://www.qstheory.cn/20261120/5585acc291754106aad8ac1c8bd246de/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-25 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "数智时代，如何以科技之力有效应对人口老龄化",
+      "牢固树立大抓基层的鲜明导向 着力夯实中国式现代化的基层基础",
+      "以新型能源体系建设筑牢能源安全根基",
+      "李强会见亚洲开发银行行长神田真人"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-11-27 的报道：http://politics.people.com.cn/n1/2026/1127/c1024-40841224.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-27 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "李强会见亚洲开发银行行长神田真人",
+      "任平:从四座城看\"两个结合\"的新时代实践",
+      "第十六届中国航展首批境外参展物资通关抵达展馆",
+      "雄安卫星AIT中心正式投入运行"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-11-26 的报道：https://www.news.cn/20261126/3ac542fda4264d4b9b69698fff0ae364/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据求是网 2026-11-27 报道：《习近平关于尊重和保障人权论述摘编》学术研讨会在泰国曼谷举行。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-27 由求是网公开发布。原文：http://www.qstheory.cn/20261127/5336a29c3f964429b4d2bc8a64e24d42/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据人民网 2026-11-27 报道：《服务贸易发展“十五五”规划》印发。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-27 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261127/f782abf9f64148eab0f1ac088f516546/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据求是网 2026-11-27 报道：商务部解读《服务贸易发展“十五五”规划》亮点。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-27 由求是网公开发布。原文：http://www.qstheory.cn/20261127/05948688f1a84f6d995f68a5a5505f9f/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据中国政府网 2026-11-27 报道：持续推进水库大坝现代化建设运行管理——水利部相关负责人就《关于推进安全大坝、生态大坝、智能大坝建设的指导意见》答记者问。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-27 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261127/2b7179d273f84bf6a39f4978cd469814/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据中国共产党新闻网 2026-11-27 报道：坚持用党的优良传统和中华优秀传统文化涵养党性。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-27 由中国共产党新闻网公开发布。原文：http://theory.people.com.cn/n1/2026/1127/c40531-40841524.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据新华网 2026-11-27 报道：李强主持召开国务院常务会议。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-27 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1127/c1024-40841678.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据人民网 2026-11-27 报道：坚持用党的优良传统和中华优秀传统文化涵养党性。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-27 由人民网公开发布。原文：http://opinion.people.com.cn/n1/2026/1127/c461530-40841258.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据求是网 2026-11-27 报道：和音|一张\"太空船票\",见证中国科技的开放与担当。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-27 由人民网公开发布，题干误标为求是网。原文：http://opinion.people.com.cn/n1/2026/1127/c461529-40841234.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据人民网 2026-11-27 报道：\"外企用脚投票中国\"的市场逻辑。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-27 由人民网公开发布。原文：http://finance.people.com.cn/n1/2026/1127/c1004-40841227.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据新华网 2026-11-27 报道：千里长沙，万里石塘：南海岛礁名称里的千年中国印记。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-27 由新华网公开发布。原文：https://www.news.cn/politics/20261127/c1c11c7624024b9ea46be73970ba5bb5/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据新华网 2026-11-27 报道：从“一座古村”到“全域风景” 透视江西乐安文旅转型样本。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-27 由新华网公开发布。原文：http://jx.news.cn/20261127/d5904ea24afc4d16917327c54622442b/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据求是网 2026-11-27 报道：《科技青年》第二季丨智能启新程。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-27 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/sci-tech/20261127/70c655a65f254b7780f65bb68f1a6d5d/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据新华网 2026-11-26 报道：雨凇、雾凇、冰泡、冰馕、雪蘑菇……冬季冰雪图鉴。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-26 由新华网公开发布。原文：https://www.news.cn/politics/20261126/4894f10dfeb543bb90b05b860943c336/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-27 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "《习近平关于尊重和保障人权论述摘编》学术研讨会在泰国曼谷举行",
+      "《服务贸易发展“十五五”规划》印发",
+      "商务部解读《服务贸易发展“十五五”规划》亮点",
+      "持续推进水库大坝现代化建设运行管理——水利部相关负责人就《关于推进安全大坝、生态大坝、智能大坝建设的指导意见》答记者问"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-11-27 的报道：http://www.qstheory.cn/20261127/5336a29c3f964429b4d2bc8a64e24d42/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-27 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "持续推进水库大坝现代化建设运行管理——水利部相关负责人就《关于推进安全大坝、生态大坝、智能大坝建设的指导意见》答记者问",
+      "坚持用党的优良传统和中华优秀传统文化涵养党性",
+      "李强主持召开国务院常务会议",
+      "坚持用党的优良传统和中华优秀传统文化涵养党性"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 人民网 2026-11-27 的报道：http://opinion.people.com.cn/n1/2026/1127/c461530-40841258.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-27 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "坚持用党的优良传统和中华优秀传统文化涵养党性",
+      "和音|一张\"太空船票\",见证中国科技的开放与担当",
+      "\"外企用脚投票中国\"的市场逻辑",
+      "千里长沙，万里石塘：南海岛礁名称里的千年中国印记"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 人民网 2026-11-27 的报道：http://finance.people.com.cn/n1/2026/1127/c1004-40841227.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-27 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "千里长沙，万里石塘：南海岛礁名称里的千年中国印记",
+      "从“一座古村”到“全域风景” 透视江西乐安文旅转型样本",
+      "《科技青年》第二季丨智能启新程",
+      "雨凇、雾凇、冰泡、冰馕、雪蘑菇……冬季冰雪图鉴"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 新华网 2026-11-27 的报道：http://jx.news.cn/20261127/d5904ea24afc4d16917327c54622442b/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据求是网 2026-11-27 报道：市场监管总局回应食品保质期标注问题。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-27 由求是网公开发布。原文：http://www.qstheory.cn/20261127/a82095153ec14cd7b0fb52aeec4a9487/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据人民网 2026-11-27 报道：硬科技前沿成果集中亮相高交会 展现中国“向新力”。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-27 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261127/cd115dea8c6a47dbb54ee4da32c3b124/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据求是网 2026-11-27 报道：东风着陆场完成最后一次全系统演练 准备就绪迎神二十三飞船天外归来。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-27 由求是网公开发布。原文：http://www.qstheory.cn/20261127/2c0c07f7af8748a19f790c5df1e54d6a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据中国政府网 2026-11-27 报道：人工智能全球治理面临哪些现实挑战。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-27 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261127/c0bcb963b27a46b598c1190ae5e2aa17/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据人民网 2026-11-27 报道：“外企用脚投票中国”的市场逻辑。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-27 由人民网公开发布。原文：https://finance.people.com.cn/n1/2026/1127/c1004-40841227.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据新华网 2026-11-27 报道：一见·外国政要访华,\"看创新\"成热潮。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-27 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1127/c461001-40841943.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据人民网 2026-11-27 报道：《习近平的文化情缘》在斯里兰卡主流媒体播出。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-27 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1127/c461001-40841944.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据求是网 2026-11-27 报道：依规治党,永远在路上。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-27 由人民网公开发布，题干误标为求是网。原文：http://politics.people.com.cn/n1/2026/1127/c461001-40841945.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据新华网 2026-11-27 报道：神舟二十四号发射任务全回顾。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-27 由新华网公开发布。原文：https://www.news.cn/politics/20261127/d668610dcebe41c69d0056110fff3ad8/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据新华网 2026-11-27 报道：安徽三条高铁同日开通 区域发展再添动能。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-27 由新华网公开发布。原文：https://www.news.cn/photo/20261127/6ddfb37d46ae42fcb4216eae4f2942be/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据新华网 2026-11-27 报道：黔中再添新通道 贵州乌长高速建成运营。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-27 由新华网公开发布。原文：https://www.news.cn/politics/20261127/575ae8dd9a09422fb55cd1330c6e58e3/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 27 日）据求是网 2026-11-27 报道：第二十四届广州国际汽车展览会开幕。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-27 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/photo/20261127/9832936c7da649f78302223802988a58/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-27 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "市场监管总局回应食品保质期标注问题",
+      "硬科技前沿成果集中亮相高交会 展现中国“向新力”",
+      "东风着陆场完成最后一次全系统演练 准备就绪迎神二十三飞船天外归来",
+      "人工智能全球治理面临哪些现实挑战"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-11-27 的报道：http://www.qstheory.cn/20261127/a82095153ec14cd7b0fb52aeec4a9487/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-27 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "人工智能全球治理面临哪些现实挑战",
+      "“外企用脚投票中国”的市场逻辑",
+      "一见·外国政要访华,\"看创新\"成热潮",
+      "《习近平的文化情缘》在斯里兰卡主流媒体播出"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-11-27 的报道：http://politics.people.com.cn/n1/2026/1127/c461001-40841944.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-27 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "《习近平的文化情缘》在斯里兰卡主流媒体播出",
+      "依规治党,永远在路上",
+      "神舟二十四号发射任务全回顾",
+      "安徽三条高铁同日开通 区域发展再添动能"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-11-27 的报道：https://www.news.cn/politics/20261127/d668610dcebe41c69d0056110fff3ad8/c.html"
+    }
+   }
+  ]
+ },
+ {
+  "id": "d20261126",
+  "date": "2026-11-26",
+  "title": "每日考情 · 11 月 26 日",
+  "tags": [
+   "政治",
+   "时政"
+  ],
+  "highlights": [
+   {
+    "subject": "政治",
+    "text": "[求是网] 中国算法赛事吸引全球万余支队伍（2026-11-26）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 财政部等五部门印发《常态化帮扶资金绩效评价办法》（2026-11-26）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 提高党员、干部网上群众工作本领（2026-11-26）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 让文化遗产在数字空间焕发勃勃生机（2026-11-26）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 用改革的办法解决发展中的问题（2026-11-26）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 74.8%，内需贡献率怎么看（2026-11-24）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 新动能是一步一步闯出来的（2026-11-25）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 一纸船检证书 激活航运活力（2026-11-26）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 今年“三北”工程建设任务已完成过九成（2026-11-26）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 报道称美国计划对包括中国在内的有关国家加征关税 中方回应（2026-11-26）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 前三季度数字产业收入同比增14.8%（2026-11-26）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 中央宣传部、中央军委国防动员部联合印发《全民国防教育“十五五”规划》（2026-11-26）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 习近平：坚持把依规治党当作管党治党基本方式 持续高质量推进党内法规制度建设（2026-11-26）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 今日谈丨依规治党 砺行致远（2026-11-26）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 《全民国防教育“十五五”规划》印发（2026-11-26）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 神舟二十四号载人飞船发射取得圆满成功（2026-11-26）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 6G创新发展部省协同试点在上海启动（2026-11-25）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 我国牵头制定78项人工智能国际标准（2026-11-25）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 疾控“十五五”规划这样共绘健康蓝图（2026-11-25）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 气候谈判遇挫更需坚守多边主义正道（2026-11-25）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 习近平对党内法规工作作出重要指示（2026-11-26）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 今日谈丨依规治党 砺行致远（2026-11-26）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] \"开放是深圳与生俱来的基因\"（2026-11-26）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] \"中国是维护和平与正义的可靠伙伴\"（2026-11-26）"
+   }
+  ],
+  "items": [
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据求是网 2026-11-25 报道：6G创新发展部省协同试点在上海启动。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-25 由求是网公开发布。原文：http://www.qstheory.cn/20261125/900484a0bad64752885d2480dced2264/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据人民网 2026-11-25 报道：我国牵头制定78项人工智能国际标准。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-25 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261125/e3989a22518740dea7ed4727f4a00057/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据求是网 2026-11-25 报道：疾控“十五五”规划这样共绘健康蓝图。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-25 由求是网公开发布。原文：http://www.qstheory.cn/20261125/c183bdcb3d604df488aff04afe574318/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据中国政府网 2026-11-25 报道：气候谈判遇挫更需坚守多边主义正道。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-25 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261125/440f2094d1e74715b0782db7731d68a8/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据人民网 2026-11-26 报道：习近平对党内法规工作作出重要指示。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-26 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1126/c1024-40840504.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据新华网 2026-11-26 报道：今日谈丨依规治党 砺行致远。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-26 由人民网公开发布，题干误标为新华网。原文：http://opinion.people.com.cn/n1/2026/1126/c461529-40840511.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据人民网 2026-11-26 报道：\"开放是深圳与生俱来的基因\"。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-26 由人民网公开发布。原文：http://finance.people.com.cn/n1/2026/1126/c1004-40840508.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据求是网 2026-11-26 报道：\"中国是维护和平与正义的可靠伙伴\"。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-26 由人民网公开发布，题干误标为求是网。原文：http://world.people.com.cn/n1/2026/1126/c1002-40840514.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据新华网 2026-11-26 报道：扬帆赴星河 同行聚“天宫”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-26 由新华网公开发布。原文：https://www.news.cn/tech/20261126/ca4a54bf92854a09bfaf0ea065867900/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据新华网 2026-11-25 报道：巴基斯坦各界热议：“我们为同胞进入中国空间站而自豪”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-25 由新华网公开发布。原文：https://www.news.cn/world/20261125/869f4804d9454f76981dd84f8f67ff4f/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据新华网 2026-11-25 报道：中柬“金龙-2026”联合演习开始。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-25 由新华网公开发布。原文：https://www.news.cn/world/20261125/e8ca92ad164e4ec0a612a5395d5f0ed3/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据求是网 2026-11-25 报道：全国普速旅客列车和旅游列车车次变更实施。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-25 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/photo/20261125/02a1cb55b2324e0b9a1d76c6fdcb06a9/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-25 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "6G创新发展部省协同试点在上海启动",
+      "我国牵头制定78项人工智能国际标准",
+      "疾控“十五五”规划这样共绘健康蓝图",
+      "气候谈判遇挫更需坚守多边主义正道"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-11-25 的报道：http://www.qstheory.cn/20261125/900484a0bad64752885d2480dced2264/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-25 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "气候谈判遇挫更需坚守多边主义正道",
+      "习近平对党内法规工作作出重要指示",
+      "今日谈丨依规治党 砺行致远",
+      "\"开放是深圳与生俱来的基因\""
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-11-26 的报道：http://finance.people.com.cn/n1/2026/1126/c1004-40840508.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-26 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "\"开放是深圳与生俱来的基因\"",
+      "\"中国是维护和平与正义的可靠伙伴\"",
+      "扬帆赴星河 同行聚“天宫”",
+      "巴基斯坦各界热议：“我们为同胞进入中国空间站而自豪”"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-11-26 的报道：https://www.news.cn/tech/20261126/ca4a54bf92854a09bfaf0ea065867900/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据求是网 2026-11-26 报道：今年“三北”工程建设任务已完成过九成。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-26 由求是网公开发布。原文：http://www.qstheory.cn/20261126/686466d6f3714b3a8ad0a8d893258d1a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据人民网 2026-11-26 报道：报道称美国计划对包括中国在内的有关国家加征关税 中方回应。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-26 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261126/ec4e4f2508d349248c40c46be6fdb52f/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据求是网 2026-11-26 报道：前三季度数字产业收入同比增14.8%。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-26 由求是网公开发布。原文：http://www.qstheory.cn/20261126/f262ee38859d42bfb0f69166557554f0/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据中国政府网 2026-11-26 报道：中央宣传部、中央军委国防动员部联合印发《全民国防教育“十五五”规划》。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-26 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261126/1e310bf7cb674ca595ce43a9c4139594/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据中国共产党新闻网 2026-11-26 报道：习近平：坚持把依规治党当作管党治党基本方式 持续高质量推进党内法规制度建设。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-26 由中国共产党新闻网公开发布。原文：https://cpc.people.com.cn/n1/2026/1126/c64094-40840586.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据人民网 2026-11-26 报道：今日谈丨依规治党 砺行致远。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-26 由中国共产党新闻网公开发布，题干误标为人民网。原文：https://cpc.people.com.cn/n1/2026/1126/c64387-40840592.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据中国共产党新闻网 2026-11-26 报道：《全民国防教育“十五五”规划》印发。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-26 由中国共产党新闻网公开发布。原文：https://cpc.people.com.cn/n1/2026/1126/c64387-40840615.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据中国政府网 2026-11-26 报道：神舟二十四号载人飞船发射取得圆满成功。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-26 由中国共产党新闻网公开发布，题干误标为中国政府网。原文：https://cpc.people.com.cn/n1/2026/1126/c64387-40840593.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据人民网 2026-11-26 报道：习近平经济思想实践调查报告｜推动中国装备制造不断迈上新台阶。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-26 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1126/c1001-40840542.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 23 日）据人民网 2026-11-23 报道：以新质生产力推动高质量发展取得更大突破。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-23 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1123/c1001-40838476.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 24 日）据人民网 2026-11-24 报道：不断做强做优做大数字经济。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-24 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1124/c1001-40839206.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据中国政府网 2026-11-25 报道：推动我国发展动能加快接续转换、向新向优。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-25 由人民网公开发布，题干误标为中国政府网。原文：http://politics.people.com.cn/n1/2026/1125/c1001-40839867.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据新华网 2026-11-26 报道：“中国经济圆桌会”共话高水平对外开放。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-26 由新华网公开发布。原文：https://www.news.cn/fortune/20261126/db6f0d4f9cf84060a39c9a85709b5e64/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据人民网 2026-11-26 报道：这些合影，意义非凡。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-26 由新华网公开发布，题干误标为人民网。原文：https://www.news.cn/politics/20261126/6c309999af1540bf8d422e5b5e21dee7/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据新华网 2026-11-26 报道：你最期待哪款装备亮相中国航展？军事专家这样预测。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-26 由新华网公开发布。原文：https://www.news.cn/talking/20261126/64018f0fdf244b7aaa46eb6e87758716/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据中国政府网 2026-11-26 报道：创造彩云之南新活力 谱写富民强省新篇章。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-26 由新华网公开发布，题干误标为中国政府网。原文：https://www.news.cn/local/20261126/2b0161d2557c47e183964d829e4e9e5a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-26 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "今年“三北”工程建设任务已完成过九成",
+      "报道称美国计划对包括中国在内的有关国家加征关税 中方回应",
+      "前三季度数字产业收入同比增14.8%",
+      "中央宣传部、中央军委国防动员部联合印发《全民国防教育“十五五”规划》"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-11-26 的报道：http://www.qstheory.cn/20261126/686466d6f3714b3a8ad0a8d893258d1a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-26 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中央宣传部、中央军委国防动员部联合印发《全民国防教育“十五五”规划》",
+      "习近平：坚持把依规治党当作管党治党基本方式 持续高质量推进党内法规制度建设",
+      "今日谈丨依规治党 砺行致远",
+      "《全民国防教育“十五五”规划》印发"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 中国共产党新闻网 2026-11-26 的报道：https://cpc.people.com.cn/n1/2026/1126/c64387-40840615.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-26 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "《全民国防教育“十五五”规划》印发",
+      "神舟二十四号载人飞船发射取得圆满成功",
+      "习近平经济思想实践调查报告｜推动中国装备制造不断迈上新台阶",
+      "以新质生产力推动高质量发展取得更大突破"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 人民网 2026-11-26 的报道：http://politics.people.com.cn/n1/2026/1126/c1001-40840542.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-23 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "以新质生产力推动高质量发展取得更大突破",
+      "不断做强做优做大数字经济",
+      "推动我国发展动能加快接续转换、向新向优",
+      "“中国经济圆桌会”共话高水平对外开放"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 人民网 2026-11-24 的报道：http://politics.people.com.cn/n1/2026/1124/c1001-40839206.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-26 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "“中国经济圆桌会”共话高水平对外开放",
+      "这些合影，意义非凡",
+      "你最期待哪款装备亮相中国航展？军事专家这样预测",
+      "创造彩云之南新活力 谱写富民强省新篇章"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 新华网 2026-11-26 的报道：https://www.news.cn/fortune/20261126/db6f0d4f9cf84060a39c9a85709b5e64/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据求是网 2026-11-26 报道：中国算法赛事吸引全球万余支队伍。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-26 由求是网公开发布。原文：http://www.qstheory.cn/20261126/dacf729c8af7478c8e23ca4f8b95220e/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据人民网 2026-11-26 报道：财政部等五部门印发《常态化帮扶资金绩效评价办法》。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-26 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261126/d3a81b0279bd41deadbbca61c7e40710/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据求是网 2026-11-26 报道：提高党员、干部网上群众工作本领。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-26 由求是网公开发布。原文：http://www.qstheory.cn/20261126/b3249f83ac7644cfa7c25740e61dde02/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据中国政府网 2026-11-26 报道：让文化遗产在数字空间焕发勃勃生机。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-26 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261126/3d54873bdeaf4c21843bb5508102c8a1/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据人民网 2026-11-26 报道：用改革的办法解决发展中的问题。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-26 由人民网公开发布。原文：http://finance.people.com.cn/n1/2026/1126/c1004-40840523.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 24 日）据新华网 2026-11-24 报道：74.8%，内需贡献率怎么看。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-24 由人民网公开发布，题干误标为新华网。原文：http://finance.people.com.cn/n1/2026/1124/c1004-40839220.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据人民网 2026-11-25 报道：新动能是一步一步闯出来的。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-25 由人民网公开发布。原文：http://finance.people.com.cn/n1/2026/1125/c1004-40839844.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据求是网 2026-11-26 报道：一纸船检证书 激活航运活力。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-26 由人民网公开发布，题干误标为求是网。原文：http://finance.people.com.cn/n1/2026/1126/c1004-40840524.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据新华网 2026-11-26 报道：“中国科技第一展”在深圳开幕。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-26 由新华网公开发布。原文：https://www.news.cn/photo/20261126/a027b60b076c4029bb7bde23f8319bdd/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据新华网 2026-11-26 报道：“十五五”@你丨老年食堂变身“银发会客厅”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-26 由新华网公开发布。原文：https://www.news.cn/photo/20261126/61863bd7ce4c417ca24bd1a31b0f0199/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据新华网 2026-11-26 报道：寻找照片中的TA丨小云涛，你在哪里？。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-26 由新华网公开发布。原文：https://www.news.cn/politics/20261126/8aceb92746f3445eb305806ae7515941/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 26 日）据求是网 2026-11-26 报道：世界最长高速公路水下盾构隧道首线成功穿越长江。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-26 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/20261126/a702f03ea6bb4f03a199a86791baa92a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-26 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中国算法赛事吸引全球万余支队伍",
+      "财政部等五部门印发《常态化帮扶资金绩效评价办法》",
+      "提高党员、干部网上群众工作本领",
+      "让文化遗产在数字空间焕发勃勃生机"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-11-26 的报道：http://www.qstheory.cn/20261126/dacf729c8af7478c8e23ca4f8b95220e/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-26 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "让文化遗产在数字空间焕发勃勃生机",
+      "用改革的办法解决发展中的问题",
+      "74.8%，内需贡献率怎么看",
+      "新动能是一步一步闯出来的"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-11-25 的报道：http://finance.people.com.cn/n1/2026/1125/c1004-40839844.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-25 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "新动能是一步一步闯出来的",
+      "一纸船检证书 激活航运活力",
+      "“中国科技第一展”在深圳开幕",
+      "“十五五”@你丨老年食堂变身“银发会客厅”"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-11-26 的报道：https://www.news.cn/photo/20261126/a027b60b076c4029bb7bde23f8319bdd/c.html"
+    }
+   }
+  ]
+ },
+ {
+  "id": "d20261125",
+  "date": "2026-11-25",
+  "title": "每日考情 · 11 月 25 日",
+  "tags": [
+   "政治",
+   "时政"
+  ],
+  "highlights": [
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平同巴基斯坦总统扎尔达里就中巴航天员执行联合飞行任务互致贺电（2026-11-25）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平对党内法规工作作出重要指示（2026-11-25）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 商务部新闻发言人就欧盟宣布对混动汽车采取临时保障措施答记者问（2026-11-25）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 铁路12306App新增候补兑现等信息提醒（2026-11-25）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 习近平：坚持把依规治党当作管党治党基本方式，紧扣加强党的领导和党的建设，补短板、强弱项，持续高质量推进党内法规制度建设（2026-11-25）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 习近平对党内法规工作作出重要指示（2026-11-25）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 一见·在改革开放先行地,总书记始终关注创新（2026-11-25）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 习近平总书记深情寄语航天工作者（2026-11-25）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 《习近平关于尊重和保障人权论述摘编》学术研讨会在越南河内举行（2026-11-25）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 日媒：日本政府或删除武器出口文件中“无核三原则”相关表述（2026-11-25）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 美媒：美国中情局及国家情报总监办公室疑遭网络入侵（2026-11-25）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 中方强调应妥善使用和治理新兴科技（2026-11-25）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 以党章为根本持之以恒推进全面从严治党（2026-10-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 锤炼坚强党性 保持政治本色（2026-11-20）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 深刻把握和落实新时代党的建设总要求（2026-11-03）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 新时代全面从严治党体系的鲜明特点和重大意义（2026-10-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] “十五五”非遗传承人研培计划实施方案印发（2026-11-24）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 第四次全国文物普查各项任务总体完成（2026-11-23）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 8000亿元“金融活水”投向了哪些项目（2026-11-23）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 加力！一系列稳定资本市场举措推出（2026-11-23）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 习近平会见澳大利亚总理阿尔巴尼斯（2026-11-20）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 一见·习近平主席发出的合作邀约,关乎全球工商界的新机遇（2026-11-20）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 亚太经合组织贸易数字化合作框架(2027-2030)（2026-11-20）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 亚太目光聚焦深圳 点赞中国发展活力（2026-11-20）"
+   }
+  ],
+  "items": [
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 24 日）据求是网 2026-11-24 报道：“十五五”非遗传承人研培计划实施方案印发。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-24 由求是网公开发布。原文：http://www.qstheory.cn/20261124/d5b30789a5574133a05e61cb55f30a1e/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 23 日）据人民网 2026-11-23 报道：第四次全国文物普查各项任务总体完成。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-23 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261123/21aa487cf7dc482fa2c27278ddb8b235/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 23 日）据求是网 2026-11-23 报道：8000亿元“金融活水”投向了哪些项目。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-23 由求是网公开发布。原文：http://www.qstheory.cn/20261123/391f920173b844518bbf615b2d7c4da2/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 23 日）据中国政府网 2026-11-23 报道：加力！一系列稳定资本市场举措推出。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-23 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261123/a19478383c7048e282e73fd63d3a6f9e/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据人民网 2026-11-20 报道：习近平会见澳大利亚总理阿尔巴尼斯。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-20 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1120/c1024-40837754.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据新华网 2026-11-20 报道：一见·习近平主席发出的合作邀约,关乎全球工商界的新机遇。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-20 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1120/c461001-40837931.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据人民网 2026-11-20 报道：亚太经合组织贸易数字化合作框架(2027-2030)。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-20 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1120/c461001-40837773.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据求是网 2026-11-20 报道：亚太目光聚焦深圳 点赞中国发展活力。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-20 由人民网公开发布，题干误标为求是网。原文：http://sz.people.com.cn/n2/2026/1120/c202846-41756264.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据新华网 2026-11-25 报道：神二十四航天员乘组出征仪式在酒泉卫星发射中心举行。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-25 由新华网公开发布。原文：https://www.news.cn/tech/20261125/b5d9eb7584a640a89921eb739d4b9726/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 24 日）据新华网 2026-11-24 报道：经济活力足 消费市场旺。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-24 由新华网公开发布。原文：https://www.news.cn/photo/20261124/16b6b2c565c7479894b9f6ecbe39877f/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 24 日）据新华网 2026-11-24 报道：星空相册丨“超级月亮”现身天宇。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-24 由新华网公开发布。原文：https://www.news.cn/photo/20261124/04132402ee0042a884119c88fe38ac2a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 24 日）据求是网 2026-11-24 报道：我国最大玉米制种基地良种加工忙。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-24 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/photo/20261124/ff25cc6ddee740fba64d1f34f7f677f0/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-24 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "“十五五”非遗传承人研培计划实施方案印发",
+      "第四次全国文物普查各项任务总体完成",
+      "8000亿元“金融活水”投向了哪些项目",
+      "加力！一系列稳定资本市场举措推出"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-11-24 的报道：http://www.qstheory.cn/20261124/d5b30789a5574133a05e61cb55f30a1e/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-23 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "加力！一系列稳定资本市场举措推出",
+      "习近平会见澳大利亚总理阿尔巴尼斯",
+      "一见·习近平主席发出的合作邀约,关乎全球工商界的新机遇",
+      "亚太经合组织贸易数字化合作框架(2027-2030)"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-11-20 的报道：http://politics.people.com.cn/n1/2026/1120/c461001-40837773.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-20 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "亚太经合组织贸易数字化合作框架(2027-2030)",
+      "亚太目光聚焦深圳 点赞中国发展活力",
+      "神二十四航天员乘组出征仪式在酒泉卫星发射中心举行",
+      "经济活力足 消费市场旺"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-11-25 的报道：https://www.news.cn/tech/20261125/b5d9eb7584a640a89921eb739d4b9726/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据求是网 2026-11-25 报道：《习近平关于尊重和保障人权论述摘编》学术研讨会在越南河内举行。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-25 由求是网公开发布。原文：http://www.qstheory.cn/20261125/7416e06d92d74dd1bcdb34e0c7d02996/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据人民网 2026-11-25 报道：日媒：日本政府或删除武器出口文件中“无核三原则”相关表述。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-25 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261125/432ad0d3c7e74f4199679aa3234e74d4/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据求是网 2026-11-25 报道：美媒：美国中情局及国家情报总监办公室疑遭网络入侵。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-25 由求是网公开发布。原文：http://www.qstheory.cn/20261125/1671ba40b4494946bcadd7a6a6820147/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据中国政府网 2026-11-25 报道：中方强调应妥善使用和治理新兴科技。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-25 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261125/292aedd742c240c4bdcd19c976a37726/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·10 月 30 日）据中国共产党新闻网 2026-10-30 报道：以党章为根本持之以恒推进全面从严治党。（　）",
+     "answer": true,
+     "analysis": "该条 2026-10-30 由中国共产党新闻网公开发布。原文：http://theory.people.com.cn/n1/2026/1030/c40531-40824477.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据人民网 2026-11-20 报道：锤炼坚强党性 保持政治本色。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-20 由中国共产党新闻网公开发布，题干误标为人民网。原文：http://theory.people.com.cn/n1/2026/1120/c40531-40837571.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 3 日）据中国共产党新闻网 2026-11-03 报道：深刻把握和落实新时代党的建设总要求。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-03 由中国共产党新闻网公开发布。原文：http://theory.people.com.cn/n1/2026/1103/c40531-40826683.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·10 月 28 日）据中国政府网 2026-10-28 报道：新时代全面从严治党体系的鲜明特点和重大意义。（　）",
+     "answer": false,
+     "analysis": "该条 2026-10-28 由中国共产党新闻网公开发布，题干误标为中国政府网。原文：http://theory.people.com.cn/n1/2026/1028/c40531-40823069.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据人民网 2026-11-20 报道：APEC记者观察|让技术红利覆盖更多亚太经济体。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-20 由人民网公开发布。原文：http://sz.people.com.cn/n2/2026/1120/c202846-41756272.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 6 日）据人民网 2026-11-06 报道：“十五五”培育壮大新动能看点多。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-06 由人民网公开发布。原文：https://finance.people.com.cn/n1/2026/1106/c1004-40828651.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据人民网 2026-11-25 报道：微观察|\"以党章为根本\"。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-25 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1125/c1001-40839839.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据中国政府网 2026-11-25 报道：人民日报头版关注:广西激活向海图强新动能。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-25 由人民网公开发布，题干误标为中国政府网。原文：http://finance.people.com.cn/n1/2026/1125/c1004-40839841.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据新华网 2026-11-25 报道：神舟二十四号载人飞船发射取得圆满成功。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-25 由新华网公开发布。原文：https://www.news.cn/photo/20261125/077d13a18aa340d994a7d626eeb6f5bf/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据人民网 2026-11-25 报道：神舟二十四号载人飞船与空间站组合体完成自主快速交会对接。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-25 由新华网公开发布，题干误标为人民网。原文：https://www.news.cn/photo/20261125/5ff7c87bc4d74982b4a4d5fb8260df4f/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据新华网 2026-11-25 报道：中蒙俄国际旅客列车在北京首发。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-25 由新华网公开发布。原文：https://www.news.cn/photo/20261125/d8a7601d81bb4012aca176e04512b888/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据中国政府网 2026-11-25 报道：二十年雪域“天路”这样炼成。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-25 由新华网公开发布，题干误标为中国政府网。原文：https://www.news.cn/politics/20261125/9a69d47d0786402e94c0c605279a36d8/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-25 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "《习近平关于尊重和保障人权论述摘编》学术研讨会在越南河内举行",
+      "日媒：日本政府或删除武器出口文件中“无核三原则”相关表述",
+      "美媒：美国中情局及国家情报总监办公室疑遭网络入侵",
+      "中方强调应妥善使用和治理新兴科技"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-11-25 的报道：http://www.qstheory.cn/20261125/7416e06d92d74dd1bcdb34e0c7d02996/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-25 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中方强调应妥善使用和治理新兴科技",
+      "以党章为根本持之以恒推进全面从严治党",
+      "锤炼坚强党性 保持政治本色",
+      "深刻把握和落实新时代党的建设总要求"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 中国共产党新闻网 2026-11-03 的报道：http://theory.people.com.cn/n1/2026/1103/c40531-40826683.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-03 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "深刻把握和落实新时代党的建设总要求",
+      "新时代全面从严治党体系的鲜明特点和重大意义",
+      "APEC记者观察|让技术红利覆盖更多亚太经济体",
+      "“十五五”培育壮大新动能看点多"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 人民网 2026-11-20 的报道：http://sz.people.com.cn/n2/2026/1120/c202846-41756272.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-06 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "“十五五”培育壮大新动能看点多",
+      "微观察|\"以党章为根本\"",
+      "人民日报头版关注:广西激活向海图强新动能",
+      "神舟二十四号载人飞船发射取得圆满成功"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 人民网 2026-11-25 的报道：http://politics.people.com.cn/n1/2026/1125/c1001-40839839.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-25 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "神舟二十四号载人飞船发射取得圆满成功",
+      "神舟二十四号载人飞船与空间站组合体完成自主快速交会对接",
+      "中蒙俄国际旅客列车在北京首发",
+      "二十年雪域“天路”这样炼成"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 新华网 2026-11-25 的报道：https://www.news.cn/photo/20261125/077d13a18aa340d994a7d626eeb6f5bf/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据求是网 2026-11-25 报道：习近平同巴基斯坦总统扎尔达里就中巴航天员执行联合飞行任务互致贺电。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-25 由求是网公开发布。原文：http://www.qstheory.cn/20261125/b8ba4c66c25f4c4c9979f8a43f9a469d/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据人民网 2026-11-25 报道：习近平对党内法规工作作出重要指示。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-25 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261125/61d6487f3bfb46079d8b6d4fc596d323/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据求是网 2026-11-25 报道：商务部新闻发言人就欧盟宣布对混动汽车采取临时保障措施答记者问。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-25 由求是网公开发布。原文：http://www.qstheory.cn/20261125/f486b812e9594a2c9747867d32cc2752/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据中国政府网 2026-11-25 报道：铁路12306App新增候补兑现等信息提醒。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-25 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261125/cdef008889ef45f585c731f19b08c323/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据中国共产党新闻网 2026-11-25 报道：习近平：坚持把依规治党当作管党治党基本方式，紧扣加强党的领导和党的建设，补短板、强弱项，持续高质量推进党内法规制度建设。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-25 由中国共产党新闻网公开发布。原文：https://cpc.people.com.cn/n1/2026/1125/c64094-40840349.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据新华网 2026-11-25 报道：习近平对党内法规工作作出重要指示。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-25 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1125/c1024-40840342.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据人民网 2026-11-25 报道：一见·在改革开放先行地,总书记始终关注创新。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-25 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1125/c461001-40840476.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据求是网 2026-11-25 报道：习近平总书记深情寄语航天工作者。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-25 由人民网公开发布，题干误标为求是网。原文：http://politics.people.com.cn/n1/2026/1125/c461001-40840477.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据人民网 2026-11-25 报道：新时代全面从严治党的伟大成就。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-25 由人民网公开发布。原文：http://opinion.people.com.cn/n1/2026/1125/c461530-40839864.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据新华网 2026-11-25 报道：神二十四乘组进驻“天宫” 中外航天员首次“太空握手”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-25 由新华网公开发布。原文：https://www.news.cn/photo/20261125/403bcd609811456cb85651e125d4349d/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据新华网 2026-11-25 报道：新华社出图丨二十七载，神舟往返的征途印记。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-25 由新华网公开发布。原文：https://www.news.cn/tech/20261125/d46374e7422e4d9a9c04213487f8ef32/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据求是网 2026-11-25 报道：“从都江堰看江河治理的中国智慧”智库报告即将发布。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-25 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/sikepro/20261125/7a38285dc20c4590b5b444eda01e1b08/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 25 日）据新华网 2026-11-25 报道：“十五五”@你丨旧物新生 一台旧冰箱的“重生之旅”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-25 由新华网公开发布。原文：https://www.news.cn/photo/20261125/392cca8286d14e7ea3ae86c1e4374c46/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-25 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平同巴基斯坦总统扎尔达里就中巴航天员执行联合飞行任务互致贺电",
+      "习近平对党内法规工作作出重要指示",
+      "商务部新闻发言人就欧盟宣布对混动汽车采取临时保障措施答记者问",
+      "铁路12306App新增候补兑现等信息提醒"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-11-25 的报道：http://www.qstheory.cn/20261125/b8ba4c66c25f4c4c9979f8a43f9a469d/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-25 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "铁路12306App新增候补兑现等信息提醒",
+      "习近平：坚持把依规治党当作管党治党基本方式，紧扣加强党的领导和党的建设，补短板、强弱项，持续高质量推进党内法规制度建设",
+      "习近平对党内法规工作作出重要指示",
+      "一见·在改革开放先行地,总书记始终关注创新"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-11-25 的报道：http://politics.people.com.cn/n1/2026/1125/c461001-40840476.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-25 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "一见·在改革开放先行地,总书记始终关注创新",
+      "习近平总书记深情寄语航天工作者",
+      "新时代全面从严治党的伟大成就",
+      "神二十四乘组进驻“天宫” 中外航天员首次“太空握手”"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 人民网 2026-11-25 的报道：http://opinion.people.com.cn/n1/2026/1125/c461530-40839864.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-25 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "神二十四乘组进驻“天宫” 中外航天员首次“太空握手”",
+      "新华社出图丨二十七载，神舟往返的征途印记",
+      "“从都江堰看江河治理的中国智慧”智库报告即将发布",
+      "“十五五”@你丨旧物新生 一台旧冰箱的“重生之旅”"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 新华网 2026-11-25 的报道：https://www.news.cn/tech/20261125/d46374e7422e4d9a9c04213487f8ef32/c.html"
+    }
+   }
+  ]
+ },
+ {
+  "id": "d20261124",
+  "date": "2026-11-24",
+  "title": "每日考情 · 11 月 24 日",
+  "tags": [
+   "政治",
+   "时政"
+  ],
+  "highlights": [
+   {
+    "subject": "政治",
+    "text": "[中国政府网] 国家统计局职能配置、内设机构和人员编制规定（2026-11-06）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 2026中国—东盟周在重庆开幕 发布十项合作计划（2026-11-24）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 第十七次中欧财金对话在京举行（2026-11-24）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 《教材管理条例（征求意见稿）》面向社会公开征求意见（2026-11-24）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 守护“养老钱”“保命钱” 社保基金新规征求意见（2026-11-24）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 综合发挥纪律教育约束、保障激励作用（2026-11-24）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 习近平会见印度尼西亚总统普拉博沃（2026-11-20）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 习近平会见马来西亚总理安瓦尔（2026-11-20）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国政府网] 国务院办公厅关于2027年部分节假日安排的通知（2026-11-05）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国政府网] 国务院关于修改和废止部分行政法规的决定（2026-11-05）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国政府网] 中共中央关于持之以恒推进全面从严治党若干重大问题的决定（2026-11-01）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国政府网] 事业单位登记管理条例（2026-10-26）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平会见新加坡总理黄循财（2026-11-20）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平会见澳大利亚总理阿尔巴尼斯（2026-11-20）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平会见印度尼西亚总统普拉博沃（2026-11-20）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平：三国会晤播下的种子必将生根发芽、开花结果（2026-11-19）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国政府网] 中共中央印发《中国共产党地方委员会工作条例》（2026-11-15）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国政府网] 中医药传统知识保护条例（2026-11-09）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国政府网] 中共中央发出通知 部署党的二十一大代表选举工作（2026-11-07）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国政府网] 国务院关于辽宁等9省区国家级自然保护区和国家级风景名胜区整合优化方案的批复（2026-11-05）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平向“声援巴勒斯坦人民国际日”纪念大会致贺电（2026-11-24）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平《在纪念孙中山先生诞辰160周年大会上的讲话》单行本出版（2026-11-23）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平会见马来西亚总理安瓦尔（2026-11-20）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平会见泰国总理阿努廷（2026-11-20）"
+   }
+  ],
+  "items": [
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 15 日）据中国政府网 2026-11-15 报道：中共中央印发《中国共产党地方委员会工作条例》。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-15 由中国政府网公开发布。原文：https://www.gov.cn/zhengce/202611/content_7086080.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 9 日）据中国共产党新闻网 2026-11-09 报道：中医药传统知识保护条例。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-09 由中国政府网公开发布，题干误标为中国共产党新闻网。原文：https://www.gov.cn/zhengce/content/202611/content_7085591.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 7 日）据中国政府网 2026-11-07 报道：中共中央发出通知 部署党的二十一大代表选举工作。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-07 由中国政府网公开发布。原文：https://www.gov.cn/zhengce/202611/content_7085529.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 5 日）据新华网 2026-11-05 报道：国务院关于辽宁等9省区国家级自然保护区和国家级风景名胜区整合优化方案的批复。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-05 由中国政府网公开发布，题干误标为新华网。原文：https://www.gov.cn/zhengce/content/202611/content_7085109.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 24 日）据求是网 2026-11-24 报道：习近平向“声援巴勒斯坦人民国际日”纪念大会致贺电。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-24 由求是网公开发布。原文：http://www.qstheory.cn/20261124/c1563264ddd2431f8f5b05fa1bb1944c/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 23 日）据中国共产党新闻网 2026-11-23 报道：习近平《在纪念孙中山先生诞辰160周年大会上的讲话》单行本出版。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-23 由求是网公开发布，题干误标为中国共产党新闻网。原文：http://www.qstheory.cn/20261123/135ccee6a2df4ea28948d58202408852/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据求是网 2026-11-20 报道：习近平会见马来西亚总理安瓦尔。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-20 由求是网公开发布。原文：http://www.qstheory.cn/20261120/476550ac6d0f450d90d73a264e553647/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据新华网 2026-11-20 报道：习近平会见泰国总理阿努廷。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-20 由求是网公开发布，题干误标为新华网。原文：http://www.qstheory.cn/20261120/e7bf8ae9fb5a4926ad1711e4c071fa4a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 13 日）据中国共产党新闻网 2026-11-13 报道：人工智能时代，技能人才何为。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-13 由中国共产党新闻网公开发布。原文：http://opinion.people.com.cn/n1/2026/1113/c461529-40832973.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据中国共产党新闻网 2026-11-20 报道：习近平会见马来西亚总理安瓦尔。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-20 由中国共产党新闻网公开发布。原文：http://pic.people.com.cn/n1/2026/1120/c426981-40837850.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据中国共产党新闻网 2026-11-20 报道：习近平会见泰国总理阿努廷。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-20 由中国共产党新闻网公开发布。原文：http://pic.people.com.cn/n1/2026/1120/c426981-40837848.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据新华网 2026-11-20 报道：习近平会见新加坡总理黄循财。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-20 由中国共产党新闻网公开发布，题干误标为新华网。原文：https://cpc.people.com.cn/n1/2026/1120/c435113-40837869.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据人民网 2026-11-20 报道：钟声：扛起大国责任，共同为世界和平托底。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-20 由人民网公开发布。原文：http://opinion.people.com.cn/n1/2026/1120/c461529-40837749.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据中国共产党新闻网 2026-11-20 报道：习近平主持中俄美元首会晤。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-20 由人民网公开发布，题干误标为中国共产党新闻网。原文：http://politics.people.com.cn/n1/2026/1120/c1024-40837273.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 19 日）据人民网 2026-11-19 报道：习近平就大国如何正确相处提出4点看法。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-19 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1119/c1024-40837188.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据新华网 2026-11-20 报道：微观察·中俄美元首首次会晤：历史性的一页。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-20 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1120/c461001-40837281.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 23 日）据新华网 2026-11-23 报道：共同建设一个更加美好的世界。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-23 由新华网公开发布。原文：https://www.news.cn/world/20261123/a37a79f67c9041cfb3445d1df91e991d/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 22 日）据中国共产党新闻网 2026-11-22 报道：亚太合作的“深圳印记”。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-22 由新华网公开发布，题干误标为中国共产党新闻网。原文：https://www.news.cn/politics/leaders/20261122/488d71e7dc454d2995c7102d9ce8feb6/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 24 日）据新华网 2026-11-24 报道：我国东部和东北地区持之以恒推进全面从严治党观察。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-24 由新华网公开发布。原文：https://www.news.cn/politics/20261124/55ccdaf07882465a9c109ef94249d463/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 24 日）据新华网 2026-11-24 报道：神舟二十四号载人飞行任务航天员与记者见面。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-24 由新华网公开发布。原文：https://www.news.cn/photo/20261124/fb0f321d5c6c4cb6aea66c90d402a5ba/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-15 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中共中央印发《中国共产党地方委员会工作条例》",
+      "中医药传统知识保护条例",
+      "中共中央发出通知 部署党的二十一大代表选举工作",
+      "国务院关于辽宁等9省区国家级自然保护区和国家级风景名胜区整合优化方案的批复"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 中国政府网 2026-11-15 的报道：https://www.gov.cn/zhengce/202611/content_7086080.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-05 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "国务院关于辽宁等9省区国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+      "习近平向“声援巴勒斯坦人民国际日”纪念大会致贺电",
+      "习近平《在纪念孙中山先生诞辰160周年大会上的讲话》单行本出版",
+      "习近平会见马来西亚总理安瓦尔"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 求是网 2026-11-20 的报道：http://www.qstheory.cn/20261120/476550ac6d0f450d90d73a264e553647/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-20 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平会见马来西亚总理安瓦尔",
+      "习近平会见泰国总理阿努廷",
+      "人工智能时代，技能人才何为",
+      "习近平会见马来西亚总理安瓦尔"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 中国共产党新闻网 2026-11-13 的报道：http://opinion.people.com.cn/n1/2026/1113/c461529-40832973.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-20 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平会见马来西亚总理安瓦尔",
+      "习近平会见泰国总理阿努廷",
+      "习近平会见新加坡总理黄循财",
+      "钟声：扛起大国责任，共同为世界和平托底"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 中国共产党新闻网 2026-11-20 的报道：http://pic.people.com.cn/n1/2026/1120/c426981-40837848.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-20 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "钟声：扛起大国责任，共同为世界和平托底",
+      "习近平主持中俄美元首会晤",
+      "习近平就大国如何正确相处提出4点看法",
+      "微观察·中俄美元首首次会晤：历史性的一页"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 人民网 2026-11-20 的报道：http://opinion.people.com.cn/n1/2026/1120/c461529-40837749.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-20 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "微观察·中俄美元首首次会晤：历史性的一页",
+      "共同建设一个更加美好的世界",
+      "亚太合作的“深圳印记”",
+      "我国东部和东北地区持之以恒推进全面从严治党观察"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 新华网 2026-11-24 的报道：https://www.news.cn/politics/20261124/55ccdaf07882465a9c109ef94249d463/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 5 日）据中国政府网 2026-11-05 报道：国务院办公厅关于2027年部分节假日安排的通知。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-05 由中国政府网公开发布。原文：https://www.gov.cn/zhengce/content/202611/content_7085101.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 5 日）据中国共产党新闻网 2026-11-05 报道：国务院关于修改和废止部分行政法规的决定。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-05 由中国政府网公开发布，题干误标为中国共产党新闻网。原文：https://www.gov.cn/zhengce/content/202611/content_7085098.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 1 日）据中国政府网 2026-11-01 报道：中共中央关于持之以恒推进全面从严治党若干重大问题的决定。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-01 由中国政府网公开发布。原文：https://www.gov.cn/zhengce/202611/content_7084690.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·10 月 26 日）据新华网 2026-10-26 报道：事业单位登记管理条例。（　）",
+     "answer": false,
+     "analysis": "该条 2026-10-26 由中国政府网公开发布，题干误标为新华网。原文：https://www.gov.cn/zhengce/content/202610/content_7084279.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据求是网 2026-11-20 报道：习近平会见新加坡总理黄循财。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-20 由求是网公开发布。原文：http://www.qstheory.cn/20261120/e44ab9b2fd61486b9ee07e788dc333c8/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据中国共产党新闻网 2026-11-20 报道：习近平会见澳大利亚总理阿尔巴尼斯。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-20 由求是网公开发布，题干误标为中国共产党新闻网。原文：http://www.qstheory.cn/20261120/dcb12b31484647468123d36268064233/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据求是网 2026-11-20 报道：习近平会见印度尼西亚总统普拉博沃。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-20 由求是网公开发布。原文：http://www.qstheory.cn/20261120/be91ed8b767047f2aae854907f7586fc/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 19 日）据新华网 2026-11-19 报道：习近平：三国会晤播下的种子必将生根发芽、开花结果。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-19 由求是网公开发布，题干误标为新华网。原文：http://www.qstheory.cn/20261119/1e58861abe314e109d841f06b962b8d3/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据中国共产党新闻网 2026-11-20 报道：习近平会见澳大利亚总理阿尔巴尼斯。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-20 由中国共产党新闻网公开发布。原文：https://cpc.people.com.cn/n1/2026/1120/c435113-40837870.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据中国共产党新闻网 2026-11-20 报道：习近平会见印度尼西亚总统普拉博沃。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-20 由中国共产党新闻网公开发布。原文：https://cpc.people.com.cn/n1/2026/1120/c435113-40837868.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 19 日）据中国共产党新闻网 2026-11-19 报道：习近平主持亚太经合组织第三十三次领导人非正式会议并发表重要讲话。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-19 由中国共产党新闻网公开发布。原文：https://cpc.people.com.cn/n1/2026/1119/c435113-40837090.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据新华网 2026-11-20 报道：习近平主持中俄美元首会晤。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-20 由中国共产党新闻网公开发布，题干误标为新华网。原文：https://cpc.people.com.cn/n1/2026/1120/c435113-40837460.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据人民网 2026-11-20 报道：中俄美元首和平宣言。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-20 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1120/c1024-40837277.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据中国共产党新闻网 2026-11-20 报道：习近平会见印度尼西亚总统普拉博沃。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-20 由人民网公开发布，题干误标为中国共产党新闻网。原文：http://pic.people.com.cn/n1/2026/1120/c426981-40837844.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据人民网 2026-11-20 报道：习近平会见新加坡总理黄循财。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-20 由人民网公开发布。原文：http://pic.people.com.cn/n1/2026/1120/c426981-40837845.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据新华网 2026-11-20 报道：习近平会见澳大利亚总理阿尔巴尼斯。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-20 由人民网公开发布，题干误标为新华网。原文：http://pic.people.com.cn/n1/2026/1120/c426981-40837847.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 24 日）据新华网 2026-11-24 报道：把红树林“国宝”保护好。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-24 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261124/a41552de22ed400da2cf4ba002671a28/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 24 日）据中国共产党新闻网 2026-11-24 报道：“十五五”@你丨“生态秀带”缀江城。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-24 由新华网公开发布，题干误标为中国共产党新闻网。原文：https://www.news.cn/photo/20261124/2a43cd9325114a74ba1f7d1f8edc5fb9/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 24 日）据新华网 2026-11-24 报道：新华访谈丨对话李开复：人工智能时代需要会“管理AI”的人。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-24 由新华网公开发布。原文：https://www.news.cn/talking/20261124/1130636923734119ae3706af1e3ee4ee/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 24 日）据新华网 2026-11-24 报道：横琴：一座向所有人敞开的“桃花源”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-24 由新华网公开发布。原文：https://www.news.cn/fortune/20261124/713544cb52994045bd1263bb5972c44d/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-05 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "国务院办公厅关于2027年部分节假日安排的通知",
+      "国务院关于修改和废止部分行政法规的决定",
+      "中共中央关于持之以恒推进全面从严治党若干重大问题的决定",
+      "事业单位登记管理条例"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 中国政府网 2026-11-05 的报道：https://www.gov.cn/zhengce/content/202611/content_7085101.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-10-26 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "事业单位登记管理条例",
+      "习近平会见新加坡总理黄循财",
+      "习近平会见澳大利亚总理阿尔巴尼斯",
+      "习近平会见印度尼西亚总统普拉博沃"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 求是网 2026-11-20 的报道：http://www.qstheory.cn/20261120/be91ed8b767047f2aae854907f7586fc/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-20 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平会见印度尼西亚总统普拉博沃",
+      "习近平：三国会晤播下的种子必将生根发芽、开花结果",
+      "习近平会见澳大利亚总理阿尔巴尼斯",
+      "习近平会见印度尼西亚总统普拉博沃"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 中国共产党新闻网 2026-11-20 的报道：https://cpc.people.com.cn/n1/2026/1120/c435113-40837870.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-20 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平会见印度尼西亚总统普拉博沃",
+      "习近平主持亚太经合组织第三十三次领导人非正式会议并发表重要讲话",
+      "习近平主持中俄美元首会晤",
+      "中俄美元首和平宣言"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 中国共产党新闻网 2026-11-19 的报道：https://cpc.people.com.cn/n1/2026/1119/c435113-40837090.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-20 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中俄美元首和平宣言",
+      "习近平会见印度尼西亚总统普拉博沃",
+      "习近平会见新加坡总理黄循财",
+      "习近平会见澳大利亚总理阿尔巴尼斯"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 人民网 2026-11-20 的报道：http://politics.people.com.cn/n1/2026/1120/c1024-40837277.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-20 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平会见澳大利亚总理阿尔巴尼斯",
+      "把红树林“国宝”保护好",
+      "“十五五”@你丨“生态秀带”缀江城",
+      "新华访谈丨对话李开复：人工智能时代需要会“管理AI”的人"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 新华网 2026-11-24 的报道：https://www.news.cn/talking/20261124/1130636923734119ae3706af1e3ee4ee/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 6 日）据中国政府网 2026-11-06 报道：国家统计局职能配置、内设机构和人员编制规定。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-06 由中国政府网公开发布。原文：https://www.gov.cn/zhengce/202611/content_7085350.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 24 日）据人民网 2026-11-24 报道：2026中国—东盟周在重庆开幕 发布十项合作计划。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-24 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261124/1e5c9edd07984f2caca566f3ae4df075/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 24 日）据求是网 2026-11-24 报道：第十七次中欧财金对话在京举行。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-24 由求是网公开发布。原文：http://www.qstheory.cn/20261124/d6067e4d752a4391872f183805646eeb/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 24 日）据中国政府网 2026-11-24 报道：《教材管理条例（征求意见稿）》面向社会公开征求意见。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-24 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261124/cbd89d6b862c4f5e9f5a5ef1135deb9b/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 24 日）据求是网 2026-11-24 报道：守护“养老钱”“保命钱” 社保基金新规征求意见。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-24 由求是网公开发布。原文：http://www.qstheory.cn/20261124/04bff0788dca4ca0af01428f0cbd1a26/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 24 日）据人民网 2026-11-24 报道：综合发挥纪律教育约束、保障激励作用。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-24 由中国共产党新闻网公开发布，题干误标为人民网。原文：https://cpc.people.com.cn/n1/2026/1124/c64094-40839384.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据人民网 2026-11-20 报道：习近平会见印度尼西亚总统普拉博沃。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-20 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1120/c1024-40837753.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据求是网 2026-11-20 报道：习近平会见马来西亚总理安瓦尔。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-20 由人民网公开发布，题干误标为求是网。原文：http://politics.people.com.cn/n1/2026/1120/c1024-40837833.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据人民网 2026-11-20 报道：习近平会见泰国总理阿努廷。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-20 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1120/c1024-40837832.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 20 日）据人民网 2026-11-20 报道：习近平会见新加坡总理黄循财。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-20 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1120/c1024-40837772.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 24 日）据新华网 2026-11-24 报道：创意微视频丨鹏程万里。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-24 由新华网公开发布。原文：https://www.news.cn/world/20261124/d0aacb0a80a14e2a99dfd02a2fe94c66/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 24 日）据求是网 2026-11-24 报道：400米大气环境气象梯度观测塔封顶。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-24 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/photo/20261124/a0c4d6e0e6914ab5abd4ce9a3531d956/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 24 日）据新华网 2026-11-24 报道：巴青震后一月：炉灶暖 草料足 牧家安。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-24 由新华网公开发布。原文：https://www.news.cn/local/20261124/008f0d1db8224a19b9f5cbf7f6b7313c/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 24 日）据人民网 2026-11-24 报道：哈尔滨冰雪大世界存冰启用 园区冰建建设即将开工。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-24 由新华网公开发布，题干误标为人民网。原文：https://www.news.cn/photo/20261124/3b93bdfb72c74d818729abeba0189978/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-06 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "国家统计局职能配置、内设机构和人员编制规定",
+      "2026中国—东盟周在重庆开幕 发布十项合作计划",
+      "第十七次中欧财金对话在京举行",
+      "《教材管理条例（征求意见稿）》面向社会公开征求意见"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 中国政府网 2026-11-06 的报道：https://www.gov.cn/zhengce/202611/content_7085350.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-24 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "《教材管理条例（征求意见稿）》面向社会公开征求意见",
+      "守护“养老钱”“保命钱” 社保基金新规征求意见",
+      "综合发挥纪律教育约束、保障激励作用",
+      "习近平会见印度尼西亚总统普拉博沃"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-11-20 的报道：http://politics.people.com.cn/n1/2026/1120/c1024-40837753.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-20 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平会见印度尼西亚总统普拉博沃",
+      "习近平会见马来西亚总理安瓦尔",
+      "习近平会见泰国总理阿努廷",
+      "习近平会见新加坡总理黄循财"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 人民网 2026-11-20 的报道：http://politics.people.com.cn/n1/2026/1120/c1024-40837832.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-11-20 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平会见新加坡总理黄循财",
+      "创意微视频丨鹏程万里",
+      "400米大气环境气象梯度观测塔封顶",
+      "巴青震后一月：炉灶暖 草料足 牧家安"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 新华网 2026-11-24 的报道：https://www.news.cn/world/20261124/d0aacb0a80a14e2a99dfd02a2fe94c66/c.html"
+    }
+   }
+  ]
+ }
+]
