@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 习近平：在中国文联十二大、中国作协十一大开幕式上的讲话（2026-12-08）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平会见波兰总理图斯克（2026-12-08）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平同冰岛总统托马斯多蒂尔就中冰建交55周年互致贺电（2026-12-08）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 商务部新闻发言人就美国会将相关涉华消极法案纳入《2027财年国防授权法案》审议文本答记者问（2026-12-11）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 李强主持召开国务院常务会议（2026-12-11）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 王沪宁出席纪念西安事变90周年座谈会并讲话（2026-12-11）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：economic（经济的）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：cooperation（合作）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：cooperation（合作）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 习近平将赴美国出席二十国集团领导人峰会（2026-12-11）"
    },
    {
@@ -46,14 +90,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：tourism（旅游业）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    }
   ],
   "items": [
@@ -709,6 +745,279 @@
       "6.90"
      ],
      "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=7-\\dfrac{1^{2}}{8+2}\\)。"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 8 日）据求是网 2026-12-08 报道：习近平：在中国文联十二大、中国作协十一大开幕式上的讲话。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-08 由求是网公开发布。原文：http://www.qstheory.cn/20261208/cdd48ad8b67d4697b82a401853a94a22/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 8 日）据人民网 2026-12-08 报道：习近平会见波兰总理图斯克。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-08 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261208/b0c373b08d4a429a844721218af32b3b/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 8 日）据求是网 2026-12-08 报道：习近平同冰岛总统托马斯多蒂尔就中冰建交55周年互致贺电。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-08 由求是网公开发布。原文：http://www.qstheory.cn/20261208/88f4867ab8c14c67b55cc1377c0cef5d/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 11 日）据中国政府网 2026-12-11 报道：商务部新闻发言人就美国会将相关涉华消极法案纳入《2027财年国防授权法案》审议文本答记者问。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-11 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261211/cf880f0067d9418dbccc3656b7d6c95d/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 11 日）据人民网 2026-12-11 报道：李强主持召开国务院常务会议。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-11 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1211/c1024-40849838.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 11 日）据新华网 2026-12-11 报道：王沪宁出席纪念西安事变90周年座谈会并讲话。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-11 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1211/c1024-40849823.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 11 日）据人民网 2026-12-11 报道：蔡奇出席中国文联中国作协全委会会议并讲话。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-11 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1211/c1024-40849857.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 11 日）据求是网 2026-12-11 报道：适应新形势,更好担负职责和使命。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-11 由人民网公开发布，题干误标为求是网。原文：http://opinion.people.com.cn/n1/2026/1211/c461529-40849259.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 11 日）据新华网 2026-12-11 报道：2026年全国粮食单产首次突破400公斤。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-11 由新华网公开发布。原文：https://www.news.cn/fortune/20261211/3540e4588fec4aacaac9445dfa4f1b95/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 11 日）据新华网 2026-12-11 报道：数览中国脉动丨连通山海 触摸开放中国的脉搏。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-11 由新华网公开发布。原文：https://www.news.cn/fortune/20261211/43558468fa1f4e8cbcbfddae96b66f08/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 11 日）据新华网 2026-12-11 报道：特写：公祭日前夕，一堂直抵人心的“实景思政课”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-11 由新华网公开发布。原文：https://www.news.cn/politics/20261211/7d723404c7184aed94c02c0de2f3d105/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 8 日）据求是网 2026-12-08 报道：第十六届中国航展丨登舰！去珠海舰上看一看。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-08 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/video/20261208/6456c3904d414c4fb5518be1c520685f/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-08 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平：在中国文联十二大、中国作协十一大开幕式上的讲话",
+      "习近平会见波兰总理图斯克",
+      "习近平同冰岛总统托马斯多蒂尔就中冰建交55周年互致贺电",
+      "商务部新闻发言人就美国会将相关涉华消极法案纳入《2027财年国防授权法案》审议文本答记者问"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-08 的报道：http://www.qstheory.cn/20261208/cdd48ad8b67d4697b82a401853a94a22/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-11 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "商务部新闻发言人就美国会将相关涉华消极法案纳入《2027财年国防授权法案》审议文本答记者问",
+      "李强主持召开国务院常务会议",
+      "王沪宁出席纪念西安事变90周年座谈会并讲话",
+      "蔡奇出席中国文联中国作协全委会会议并讲话"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-11 的报道：http://politics.people.com.cn/n1/2026/1211/c1024-40849857.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-11 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "蔡奇出席中国文联中国作协全委会会议并讲话",
+      "适应新形势,更好担负职责和使命",
+      "2026年全国粮食单产首次突破400公斤",
+      "数览中国脉动丨连通山海 触摸开放中国的脉搏"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-12-11 的报道：https://www.news.cn/fortune/20261211/3540e4588fec4aacaac9445dfa4f1b95/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Key words highlight Central Economic Work Conference** 其中的 “economic” 最接近的意思是（　）",
+     "options": [
+      "金融",
+      "经济的",
+      "教练",
+      "研究"
+     ],
+     "answer": 1,
+     "analysis": "“economic” 在新闻中意为「经济的」。原文：https://www.chinadaily.com.cn/a/202612/11/WS6b1bdfa5e4b03ebf851a1b77.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**European business leaders highlight dialogue, cooperation ahead of G20** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "立法",
+      "协议",
+      "合作",
+      "奖牌"
+     ],
+     "answer": 2,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/11/WS6b1bc7bfe4b03ebf851a1b3b.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China says cooperation remains mainstream of China-Europe relations** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "文化",
+      "关税",
+      "合作",
+      "人口"
+     ],
+     "answer": 2,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/11/WS6b1bc24ee4b03ebf851a1b29.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Energy shift to drive sharp drop in oil use** 其中的 “energy” 最接近的意思是（　）",
+     "options": [
+      "能源",
+      "购物",
+      "展览",
+      "回收利用的"
+     ],
+     "answer": 0,
+     "analysis": "“energy” 在新闻中意为「能源」。原文：https://www.chinadaily.com.cn/a/202612/11/WS6b1b3200e4b03ebf851a181e.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China reports bumper grain harvest in 2026** 其中的 “grain” 最接近的意思是（　）",
+     "options": [
+      "卫星",
+      "粮食",
+      "消费",
+      "污染"
+     ],
+     "answer": 1,
+     "analysis": "“grain” 在新闻中意为「粮食」。原文：https://www.chinadaily.com.cn/a/202612/11/WS6b1b6023e4b03ebf851a199a.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**South Sudan hunger crisis to hit over half population in 2027: UN report** 其中的 “population” 最接近的意思是（　）",
+     "options": [
+      "人口",
+      "消费者",
+      "农业",
+      "金融"
+     ],
+     "answer": 0,
+     "analysis": "“population” 在新闻中意为「人口」。原文：https://www.chinadaily.com.cn/a/202612/11/WS6b1b4e76e4b03ebf851a18ad.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**US inflation stays elevated in November despite lower energy costs** 其中的 “energy” 最接近的意思是（　）",
+     "options": [
+      "合作",
+      "文化",
+      "创新",
+      "能源"
+     ],
+     "answer": 3,
+     "analysis": "“energy” 在新闻中意为「能源」。原文：https://www.chinadaily.com.cn/a/202612/11/WS6b1b4af7e4b03ebf851a1886.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Technology gives wellness and vitality a new twist** 其中的 “technology” 最接近的意思是（　）",
+     "options": [
+      "技术",
+      "教练",
+      "碳",
+      "监管"
+     ],
+     "answer": 0,
+     "analysis": "“technology” 在新闻中意为「技术」。原文：https://www.chinadaily.com.cn/a/202612/11/WS6b1b397de4b03ebf851a1869.html"
     }
    }
   ]
