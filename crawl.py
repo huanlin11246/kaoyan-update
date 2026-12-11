@@ -599,7 +599,6 @@ def publish(packs):
                 raise RuntimeError("ntfy HTTP %d" % r.status)
     return len(parts), len(payload)
 
-
 def main():
     dry = "--dry" in sys.argv
     old = load(PACKS, [])
@@ -654,10 +653,15 @@ def main():
     if dry:
         print(json.dumps(pack, ensure_ascii=False, indent=1)[:1600])
         return 0
-    n, size = publish(packs)
+    # 先落盘再推送：ntfy 免费频道会 429/限流，推不上去也必须让仓库拿到今天的包
     save(PACKS, packs)
     save(SEEN, sorted(seen)[-6000:])
-    print("已发布 %d 片，共 %d 字节" % (n, size))
+    print("已写入 data/packs.json：%d 个包，最新 %s" % (len(packs), packs[0]["id"]))
+    try:
+        n, size = publish(packs)
+        print("已推送到更新频道：%d 片，共 %d 字节" % (n, size))
+    except Exception as e:  # noqa: BLE001
+        print("[warn] 频道推送失败（仓库已更新，客户端仍能从 GitHub 拉到）：%s" % e)
     return 0
 
 
