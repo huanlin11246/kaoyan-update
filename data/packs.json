@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 14446.9亿斤 “十五五”开局之年我国粮食再获丰收（2026-12-12）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 18部门联合印发《家庭教育发展“十五五”规划》（2026-12-12）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 公安部派工作组赴柬埔寨与柬警方实地踏勘电诈园区（2026-12-12）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 关系肉、盐、奶等 23项食品安全新国标“亮相”（2026-12-12）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 同舟共济 共赴新程（2026-12-12）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 为世界经济增长和全球发展繁荣注入新动力（2026-12-12）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：economy（经济）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：summit（峰会）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：cooperation（合作）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 今年前11个月职工医保个账省内共济超570亿元（2026-12-11）"
    },
    {
@@ -41,19 +85,7 @@
    },
    {
     "subject": "英语",
-    "text": "新闻词义：trade（贸易）"
-   },
-   {
-    "subject": "英语",
     "text": "新闻词义：security（安全）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    }
   ],
   "items": [
@@ -666,6 +698,321 @@
       "8.31"
      ],
      "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=9-\\dfrac{3^{2}}{10+3}\\)。"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据求是网 2026-12-12 报道：14446.9亿斤 “十五五”开局之年我国粮食再获丰收。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-12 由求是网公开发布。原文：http://www.qstheory.cn/20261212/8a9c101325d749179f10e04fda22f576/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据人民网 2026-12-12 报道：18部门联合印发《家庭教育发展“十五五”规划》。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-12 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261212/7d69d4a5b9644de392fb2390dcd43764/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据求是网 2026-12-12 报道：公安部派工作组赴柬埔寨与柬警方实地踏勘电诈园区。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-12 由求是网公开发布。原文：http://www.qstheory.cn/20261212/a241e36542dd4e3482527fc7afe74b60/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据中国政府网 2026-12-12 报道：关系肉、盐、奶等 23项食品安全新国标“亮相”。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-12 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261212/ad83538b8b4d4199a224c2d61adcb2d1/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据中国共产党新闻网 2026-12-12 报道：同舟共济 共赴新程。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-12 由中国共产党新闻网公开发布。原文：http://cpc.people.com.cn/n1/2026/1212/c64387-40849977.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据人民网 2026-12-12 报道：为世界经济增长和全球发展繁荣注入新动力。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-12 由中国共产党新闻网公开发布，题干误标为人民网。原文：http://cpc.people.com.cn/n1/2026/1212/c64387-40849982.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据中国共产党新闻网 2026-12-12 报道：和音：为共同发展汇聚合力 为全球治理注入信心。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-12 由中国共产党新闻网公开发布。原文：http://cpc.people.com.cn/n1/2026/1212/c64387-40849983.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据求是网 2026-12-12 报道：人民日报评论员：培育和激发内需潜力。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-12 由人民网公开发布，题干误标为求是网。原文：http://opinion.people.com.cn/n1/2026/1212/c461529-40849910.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 10 日）据人民网 2026-12-10 报道：习近平总书记引领中国经济实现“十五五”良好开局。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-10 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1210/c461001-40848598.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据人民网 2026-12-12 报道：一见·“两个超大规模”，中国经济里的世界机遇。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-12 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1212/c461001-40850092.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 11 日）据人民网 2026-12-11 报道：人民日报社论：坚定信心、奋发进取，不断续写“两大奇迹”新篇章。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-11 由人民网公开发布。原文：http://opinion.people.com.cn/n1/2026/1211/c461529-40849258.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 11 日）据求是网 2026-12-11 报道：抓好明年经济工作任务落实。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-11 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/politics/20261211/e51b988c96c44f979ef05412e53c7deb/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据新华网 2026-12-12 报道：推进长江中游城市群联动发展。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-12 由新华网公开发布。原文：https://www.news.cn/20261212/58f8ff7e4e824ce48caccadd52253e60/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 11 日）据人民网 2026-12-11 报道：这些“民生热词”，事关你我就业、养老、生育……。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-11 由新华网公开发布，题干误标为人民网。原文：https://www.news.cn/20261211/ad163396def045068718313f184258a1/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 11 日）据新华网 2026-12-11 报道：探访千万吨级LNG接收站。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-11 由新华网公开发布。原文：https://www.news.cn/photo/20261211/282cea6e1fd84ed1bff28fe61e876fba/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-12 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "14446.9亿斤 “十五五”开局之年我国粮食再获丰收",
+      "18部门联合印发《家庭教育发展“十五五”规划》",
+      "公安部派工作组赴柬埔寨与柬警方实地踏勘电诈园区",
+      "关系肉、盐、奶等 23项食品安全新国标“亮相”"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-12 的报道：http://www.qstheory.cn/20261212/8a9c101325d749179f10e04fda22f576/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-12 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "关系肉、盐、奶等 23项食品安全新国标“亮相”",
+      "同舟共济 共赴新程",
+      "为世界经济增长和全球发展繁荣注入新动力",
+      "和音：为共同发展汇聚合力 为全球治理注入信心"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 中国共产党新闻网 2026-12-12 的报道：http://cpc.people.com.cn/n1/2026/1212/c64387-40849983.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-12 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "和音：为共同发展汇聚合力 为全球治理注入信心",
+      "人民日报评论员：培育和激发内需潜力",
+      "习近平总书记引领中国经济实现“十五五”良好开局",
+      "一见·“两个超大规模”，中国经济里的世界机遇"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 人民网 2026-12-10 的报道：http://politics.people.com.cn/n1/2026/1210/c461001-40848598.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-12 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "一见·“两个超大规模”，中国经济里的世界机遇",
+      "人民日报社论：坚定信心、奋发进取，不断续写“两大奇迹”新篇章",
+      "抓好明年经济工作任务落实",
+      "推进长江中游城市群联动发展"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 人民网 2026-12-11 的报道：http://opinion.people.com.cn/n1/2026/1211/c461529-40849258.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Gen Z bets on China's economy, tech edge** 其中的 “economy” 最接近的意思是（　）",
+     "options": [
+      "经济",
+      "进口",
+      "协议",
+      "环境"
+     ],
+     "answer": 0,
+     "analysis": "“economy” 在新闻中意为「经济」。原文：https://www.chinadaily.com.cn/a/202612/11/WS6b1c0f66e4b03ebf851a1bbe.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Xi to attend G20 summit in Miami** 其中的 “summit” 最接近的意思是（　）",
+     "options": [
+      "关税",
+      "峰会",
+      "奖牌",
+      "可再生的"
+     ],
+     "answer": 1,
+     "analysis": "“summit” 在新闻中意为「峰会」。原文：https://www.chinadaily.com.cn/a/202612/12/WS6b1c83d9e4b03ebf851a1be5.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Americans look to stronger US-China cooperation ahead of G20 Summit** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "港口",
+      "对外开放",
+      "博物馆",
+      "合作"
+     ],
+     "answer": 3,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/12/WS6b1c9815e4b03ebf851a1c1c.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China plays leading role in clinical trial market** 其中的 “market” 最接近的意思是（　）",
+     "options": [
+      "文化",
+      "市场",
+      "冠军",
+      "创新"
+     ],
+     "answer": 1,
+     "analysis": "“market” 在新闻中意为「市场」。原文：https://www.chinadaily.com.cn/a/202612/12/WS6b1c962ae4b03ebf851a1c14.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**System integration bolstering green shift** 其中的 “green” 最接近的意思是（　）",
+     "options": [
+      "丰收",
+      "基础设施",
+      "绿色的",
+      "人才"
+     ],
+     "answer": 2,
+     "analysis": "“green” 在新闻中意为「绿色的」。原文：https://www.chinadaily.com.cn/a/202612/12/WS6b1c9687e4b03ebf851a1c18.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Nation's NEV exports move upmarket** 其中的 “exports” 最接近的意思是（　）",
+     "options": [
+      "出口",
+      "航天员",
+      "能源",
+      "外交"
+     ],
+     "answer": 0,
+     "analysis": "“exports” 在新闻中意为「出口」。原文：https://www.chinadaily.com.cn/a/202612/11/WS6b1c07c2e4b03ebf851a1bb8.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Gardens hold lessons for modern urban living** 其中的 “urban” 最接近的意思是（　）",
+     "options": [
+      "碳",
+      "金融",
+      "绿色的",
+      "城市的"
+     ],
+     "answer": 3,
+     "analysis": "“urban” 在新闻中意为「城市的」。原文：https://www.chinadaily.com.cn/a/202612/12/WS6b1cc0d2e4b03ebf851a1cc5.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Four Chinese villages earn global tourism recognition** 其中的 “tourism” 最接近的意思是（　）",
+     "options": [
+      "关税",
+      "旅游业",
+      "消费者",
+      "艺术"
+     ],
+     "answer": 1,
+     "analysis": "“tourism” 在新闻中意为「旅游业」。原文：https://www.chinadaily.com.cn/a/202612/11/WS6b1bd74de4b03ebf851a1b66.html"
     }
    }
   ]
