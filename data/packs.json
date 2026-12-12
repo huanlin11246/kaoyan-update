@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 冷空气频繁 中东部将出现持续低温雨雪冰冻天气（2026-12-12）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 外交部介绍习近平主席出席二十国集团领导人峰会安排（2026-12-12）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 推动经济持续向新向优向好发展（2026-12-12）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 持续深化要素市场化改革（2026-12-10）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 推动筑牢G20合作之“桥”（2026-12-12）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 习近平主席赴美国出席二十国集团领导人峰会前瞻（2026-12-12）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：railway（铁路）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：cooperation（合作）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：technology（技术）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 14446.9亿斤 “十五五”开局之年我国粮食再获丰收（2026-12-12）"
    },
    {
@@ -42,18 +86,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：summit（峰会）"
-   },
-   {
-    "subject": "英语",
-    "text": "新闻词义：cooperation（合作）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    },
    {
     "subject": "政治",
@@ -1013,6 +1045,279 @@
      ],
      "answer": 1,
      "analysis": "“tourism” 在新闻中意为「旅游业」。原文：https://www.chinadaily.com.cn/a/202612/11/WS6b1bd74de4b03ebf851a1b66.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据求是网 2026-12-12 报道：冷空气频繁 中东部将出现持续低温雨雪冰冻天气。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-12 由求是网公开发布。原文：http://www.qstheory.cn/20261212/fc1d74f598384b5699a7f4c486f5a70c/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据人民网 2026-12-12 报道：外交部介绍习近平主席出席二十国集团领导人峰会安排。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-12 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261212/ed216825a30d4ae989d5ba5a14ac7f49/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据求是网 2026-12-12 报道：推动经济持续向新向优向好发展。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-12 由求是网公开发布。原文：http://www.qstheory.cn/20261212/674c28d8f5024574818ac7251e5ad444/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 10 日）据中国政府网 2026-12-10 报道：持续深化要素市场化改革。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-10 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261210/af17aab3372b437da337f7b479869b47/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据人民网 2026-12-12 报道：推动筑牢G20合作之“桥”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-12 由人民网公开发布。原文：https://world.people.com.cn/n1/2026/1212/c1002-40850097.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据新华网 2026-12-12 报道：习近平主席赴美国出席二十国集团领导人峰会前瞻。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-12 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1212/c461001-40850116.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据人民网 2026-12-12 报道：习近平主席为全球经济治理把脉开方。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-12 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1212/c461001-40850072.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据求是网 2026-12-12 报道：我眼中的习主席｜平易近人的领袖。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-12 由人民网公开发布，题干误标为求是网。原文：http://politics.people.com.cn/n1/2026/1212/c461001-40850071.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据新华网 2026-12-12 报道：听，中央经济工作会议释放多重政策信号。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-12 由新华网公开发布。原文：https://www.news.cn/fortune/20261212/d3ad01836f864b639402fb28cc7004d2/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据新华网 2026-12-12 报道：河北曹妃甸港区：40万吨级矿石码头扩建工程建设正酣。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-12 由新华网公开发布。原文：https://www.news.cn/photo/20261212/cbf329893abb4bf28d5ba070ace983b9/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据新华网 2026-12-12 报道：西安事变迎来90周年纪念日。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-12 由新华网公开发布。原文：https://www.news.cn/photo/20261212/74dc7d8b3d4a4ff7ac89930f2e3cda85/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据求是网 2026-12-12 报道：美丽乡村开启冬季旅游徒步活动。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-12 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/photo/20261212/6d47b80012f14499b274d636dfeb945e/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-12 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "冷空气频繁 中东部将出现持续低温雨雪冰冻天气",
+      "外交部介绍习近平主席出席二十国集团领导人峰会安排",
+      "推动经济持续向新向优向好发展",
+      "持续深化要素市场化改革"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-12 的报道：http://www.qstheory.cn/20261212/fc1d74f598384b5699a7f4c486f5a70c/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-10 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "持续深化要素市场化改革",
+      "推动筑牢G20合作之“桥”",
+      "习近平主席赴美国出席二十国集团领导人峰会前瞻",
+      "习近平主席为全球经济治理把脉开方"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-12 的报道：http://politics.people.com.cn/n1/2026/1212/c461001-40850072.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-12 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平主席为全球经济治理把脉开方",
+      "我眼中的习主席｜平易近人的领袖",
+      "听，中央经济工作会议释放多重政策信号",
+      "河北曹妃甸港区：40万吨级矿石码头扩建工程建设正酣"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-12-12 的报道：https://www.news.cn/fortune/20261212/d3ad01836f864b639402fb28cc7004d2/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Construction of high-speed railway linking Macao to national network begins** 其中的 “railway” 最接近的意思是（　）",
+     "options": [
+      "铁路",
+      "关税",
+      "消费",
+      "创新"
+     ],
+     "answer": 0,
+     "analysis": "“railway” 在新闻中意为「铁路」。原文：https://www.chinadaily.com.cn/a/202612/12/WS6b1cd6bae4b03ebf851a1cff.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Manchester forum highlights new opportunities for China-UK business cooperation** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "体育",
+      "贫困",
+      "合作",
+      "法院"
+     ],
+     "answer": 2,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/12/WS6b1cafe3e4b03ebf851a1c67.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Technology transforms China's appeal to international tourists** 其中的 “technology” 最接近的意思是（　）",
+     "options": [
+      "展览",
+      "对外开放",
+      "技术",
+      "航天员"
+     ],
+     "answer": 2,
+     "analysis": "“technology” 在新闻中意为「技术」。原文：https://www.chinadaily.com.cn/a/202612/12/WS6b1cfb0ae4b03ebf851a1d26.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Food tourism conference highlights Hunan's culinary appeal** 其中的 “tourism” 最接近的意思是（　）",
+     "options": [
+      "电影",
+      "贸易",
+      "议会",
+      "旅游业"
+     ],
+     "answer": 3,
+     "analysis": "“tourism” 在新闻中意为「旅游业」。原文：https://www.chinadaily.com.cn/a/202612/12/WS6b1d05d3e4b03ebf851a1d40.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China-Latin American forum spurs cooperation in Hainan** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "城市的",
+      "合作",
+      "遗产",
+      "法院"
+     ],
+     "answer": 1,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/12/WS6b1cb8dee4b03ebf851a1cbe.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Over 1,000 injured in blast at Serbian defense plant** 其中的 “defense” 最接近的意思是（　）",
+     "options": [
+      "经济的",
+      "国防",
+      "关税",
+      "疫苗"
+     ],
+     "answer": 1,
+     "analysis": "“defense” 在新闻中意为「国防」。原文：https://www.chinadaily.com.cn/a/202612/12/WS6b1d0165e4b03ebf851a1d35.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Key railway link serves growing needs in Nigeria** 其中的 “railway” 最接近的意思是（　）",
+     "options": [
+      "旅客",
+      "铁路",
+      "市场",
+      "合作"
+     ],
+     "answer": 1,
+     "analysis": "“railway” 在新闻中意为「铁路」。原文：https://www.chinadaily.com.cn/a/202612/10/WS6b1a0327e4b03ebf851a1556.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**ISO publishes China-led standard for fiat digital currency** 其中的 “digital” 最接近的意思是（　）",
+     "options": [
+      "数字的",
+      "购物",
+      "法院",
+      "立法"
+     ],
+     "answer": 0,
+     "analysis": "“digital” 在新闻中意为「数字的」。原文：https://www.chinadaily.com.cn/a/202612/11/WS6b1c1246e4b03ebf851a1bc3.html"
     }
    }
   ]
