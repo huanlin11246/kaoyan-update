@@ -6,11 +6,42 @@
   "tags": [
    "全科",
    "时政",
-   "词汇",
    "计算",
    "电路"
   ],
   "highlights": [
+   {
+    "subject": "政治",
+    "text": "[求是网] 《家庭教育发展“十五五”规划》印发（2026-12-13）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 我国居民医保个人缴费三年不涨 财政补助三年连涨（2026-12-13）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 促进网络平台健康规范发展五项建议（2026-12-11）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 从“帝”到“天”，一个字背后的思想跃升（2026-12-11）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 从习近平主席G20时间读懂全球发展中的中国担当（2026-12-13）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 一起“秒懂”G20，迈阿密峰会谈什么？（2026-12-13）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
    {
     "subject": "政治",
     "text": "[求是网] 习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会（2026-12-13）"
@@ -46,14 +77,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：exports（出口）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    },
    {
     "subject": "政治",
@@ -978,6 +1001,183 @@
      ],
      "answer": 3,
      "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/07/WS6b160f9fe4b03ebf851a0a57.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 13 日）据求是网 2026-12-13 报道：《家庭教育发展“十五五”规划》印发。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-13 由求是网公开发布。原文：http://www.qstheory.cn/20261213/9cc6dbfd384f4b55992a28f945867fef/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 13 日）据人民网 2026-12-13 报道：我国居民医保个人缴费三年不涨 财政补助三年连涨。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-13 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261213/f2090945116b4558875c4e16772c288a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 11 日）据求是网 2026-12-11 报道：促进网络平台健康规范发展五项建议。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-11 由求是网公开发布。原文：http://www.qstheory.cn/20261211/141edcc19e7f4317bf10267a77f60534/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 11 日）据中国政府网 2026-12-11 报道：从“帝”到“天”，一个字背后的思想跃升。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-11 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261211/d66a8a022be04786b7dd5984f70f1346/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 13 日）据中国共产党新闻网 2026-12-13 报道：从习近平主席G20时间读懂全球发展中的中国担当。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-13 由中国共产党新闻网公开发布。原文：http://politics.people.com.cn/n1/2026/1213/c461001-40850369.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 13 日）据新华网 2026-12-13 报道：一起“秒懂”G20，迈阿密峰会谈什么？。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-13 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1213/c461001-40850368.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据人民网 2026-12-12 报道：\"继续做完善全球治理、推动历史进步的力量\"。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-12 由人民网公开发布。原文：http://cpc.people.com.cn/n1/2026/1212/c164113-40850040.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 13 日）据求是网 2026-12-13 报道：百年变局下高水平对外开放观察。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-13 由人民网公开发布，题干误标为求是网。原文：http://finance.people.com.cn/n1/2026/1213/c1004-40850150.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 13 日）据人民网 2026-12-13 报道：人民日报评论员:更好统筹发展和安全。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-13 由人民网公开发布。原文：http://opinion.people.com.cn/n1/2026/1213/c461529-40850375.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 13 日）据新华网 2026-12-13 报道：G20提出的这项倡议，毛乌素提前交出高分答卷。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-13 由新华网公开发布。原文：https://www.news.cn/world/20261213/a07b86a589af44cd9dfb37fe54073c3a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 13 日）据新华网 2026-12-13 报道：中国人民抗日战争纪念馆举办审判日本战犯专题展。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-13 由新华网公开发布。原文：https://www.news.cn/photo/20261213/0f9051a1aac8450ab494ead8ac29ad01/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 13 日）据求是网 2026-12-13 报道：南京：“烛光祭”寄托哀思祈愿和平。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-13 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/photo/20261213/5e45000094b24928b6dba611d060ec6e/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据新华网 2026-12-12 报道：镜观中国·新华社国内新闻照片一周精选。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-12 由新华网公开发布。原文：https://www.news.cn/photo/20261212/127d280c62d243ba9777773499a280e8/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-13 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "《家庭教育发展“十五五”规划》印发",
+      "我国居民医保个人缴费三年不涨 财政补助三年连涨",
+      "促进网络平台健康规范发展五项建议",
+      "从“帝”到“天”，一个字背后的思想跃升"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-13 的报道：http://www.qstheory.cn/20261213/9cc6dbfd384f4b55992a28f945867fef/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-11 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "从“帝”到“天”，一个字背后的思想跃升",
+      "从习近平主席G20时间读懂全球发展中的中国担当",
+      "一起“秒懂”G20，迈阿密峰会谈什么？",
+      "\"继续做完善全球治理、推动历史进步的力量\""
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-12 的报道：http://cpc.people.com.cn/n1/2026/1212/c164113-40850040.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-12 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "\"继续做完善全球治理、推动历史进步的力量\"",
+      "百年变局下高水平对外开放观察",
+      "人民日报评论员:更好统筹发展和安全",
+      "G20提出的这项倡议，毛乌素提前交出高分答卷"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 人民网 2026-12-13 的报道：http://opinion.people.com.cn/n1/2026/1213/c461529-40850375.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-13 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "G20提出的这项倡议，毛乌素提前交出高分答卷",
+      "中国人民抗日战争纪念馆举办审判日本战犯专题展",
+      "南京：“烛光祭”寄托哀思祈愿和平",
+      "镜观中国·新华社国内新闻照片一周精选"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 新华网 2026-12-13 的报道：https://www.news.cn/photo/20261213/0f9051a1aac8450ab494ead8ac29ad01/c.html"
     }
    }
   ]
