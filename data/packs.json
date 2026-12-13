@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会（2026-12-13）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 我国新增4个“最佳旅游乡村”（2026-12-13）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 商务部回应约谈通用汽车等美国车企（2026-12-13）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 2026中国国际旅游交易会在海南举办（2026-12-13）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 聚焦发展，“G20时间”的中国声音（2026-12-13）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 同舟共济 共赴新程（2026-12-12）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：summit（峰会）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：policy（政策）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：exports（出口）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 切实增强高质量发展的底气和信心（2026-12-12）"
    },
    {
@@ -37,23 +81,11 @@
    },
    {
     "subject": "英语",
-    "text": "新闻词义：summit（峰会）"
-   },
-   {
-    "subject": "英语",
     "text": "新闻词义：opening-up（对外开放）"
    },
    {
     "subject": "英语",
     "text": "新闻词义：trade（贸易）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    }
   ],
   "items": [
@@ -667,6 +699,285 @@
       "16.83"
      ],
      "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=17-\\dfrac{2^{2}}{15+9}\\)。"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 13 日）据求是网 2026-12-13 报道：习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-13 由求是网公开发布。原文：http://www.qstheory.cn/20261213/5606f00bcee74f93aa569c608fb87131/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 13 日）据人民网 2026-12-13 报道：我国新增4个“最佳旅游乡村”。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-13 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261213/24f9a44e13b5485ab59f040c96de4d5b/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 13 日）据求是网 2026-12-13 报道：商务部回应约谈通用汽车等美国车企。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-13 由求是网公开发布。原文：http://www.qstheory.cn/20261213/c71496cd95ee421295d66f0ffce2b947/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 13 日）据中国政府网 2026-12-13 报道：2026中国国际旅游交易会在海南举办。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-13 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261213/f82e39713b66481ca893fc551da64b7a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 13 日）据中国共产党新闻网 2026-12-13 报道：聚焦发展，“G20时间”的中国声音。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-13 由中国共产党新闻网公开发布。原文：http://politics.people.com.cn/n1/2026/1213/c461001-40850283.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据人民网 2026-12-12 报道：同舟共济 共赴新程。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-12 由中国共产党新闻网公开发布，题干误标为人民网。原文：https://cpc.people.com.cn/n1/2026/1212/c64387-40849977.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据中国共产党新闻网 2026-12-12 报道：为世界经济增长和全球发展繁荣注入新动力。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-12 由中国共产党新闻网公开发布。原文：https://cpc.people.com.cn/n1/2026/1212/c64387-40849982.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 13 日）据中国政府网 2026-12-13 报道：寰宇平丨锚定合作初心 笃行多边主义。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-13 由中国共产党新闻网公开发布，题干误标为中国政府网。原文：https://cpc.people.com.cn/n1/2026/1213/c64387-40850231.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 13 日）据人民网 2026-12-13 报道：习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-13 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1213/c1024-40850339.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 13 日）据人民网 2026-12-13 报道：中国驻美国大使:不断推动中美建设性战略稳定关系取得新进展。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-13 由人民网公开发布。原文：https://world.people.com.cn/n1/2026/1213/c1002-40850157.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据人民网 2026-12-12 报道：同舟共济 共赴新程。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-12 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1212/c461001-40849902.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 13 日）据中国政府网 2026-12-13 报道：2026年中央经济工作会议侧记。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-13 由人民网公开发布，题干误标为中国政府网。原文：http://finance.people.com.cn/n1/2026/1213/c1004-40850149.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据新华网 2026-12-12 报道：发展中的中国担当。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-12 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261212/f260853c46ce4a4b827537a955c64dc1/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 13 日）据人民网 2026-12-13 报道：共同发展才是真发展。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-13 由新华网公开发布，题干误标为人民网。原文：https://www.news.cn/politics/leaders/20261213/73d540874d4b41f5a6b3a5c339738f47/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 12 日）据新华网 2026-12-12 报道：国际人士瞩目中央经济工作会议为世界发展注入稳定性。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-12 由新华网公开发布。原文：https://www.news.cn/world/20261212/262b2a2476da44c69909047e3d42f06f/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 13 日）据中国政府网 2026-12-13 报道：南京大屠杀死难者国家公祭仪式在南京举行。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-13 由新华网公开发布，题干误标为中国政府网。原文：https://www.news.cn/photo/20261213/37ee40026d8941b0a6ad92608d4c2e15/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-13 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会",
+      "我国新增4个“最佳旅游乡村”",
+      "商务部回应约谈通用汽车等美国车企",
+      "2026中国国际旅游交易会在海南举办"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-13 的报道：http://www.qstheory.cn/20261213/5606f00bcee74f93aa569c608fb87131/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-13 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "2026中国国际旅游交易会在海南举办",
+      "聚焦发展，“G20时间”的中国声音",
+      "同舟共济 共赴新程",
+      "为世界经济增长和全球发展繁荣注入新动力"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 中国共产党新闻网 2026-12-12 的报道：https://cpc.people.com.cn/n1/2026/1212/c64387-40849982.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-12 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "为世界经济增长和全球发展繁荣注入新动力",
+      "寰宇平丨锚定合作初心 笃行多边主义",
+      "习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会",
+      "中国驻美国大使:不断推动中美建设性战略稳定关系取得新进展"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 人民网 2026-12-13 的报道：http://politics.people.com.cn/n1/2026/1213/c1024-40850339.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-13 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中国驻美国大使:不断推动中美建设性战略稳定关系取得新进展",
+      "同舟共济 共赴新程",
+      "2026年中央经济工作会议侧记",
+      "发展中的中国担当"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 人民网 2026-12-12 的报道：http://politics.people.com.cn/n1/2026/1212/c461001-40849902.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-12 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "发展中的中国担当",
+      "共同发展才是真发展",
+      "国际人士瞩目中央经济工作会议为世界发展注入稳定性",
+      "南京大屠杀死难者国家公祭仪式在南京举行"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 新华网 2026-12-12 的报道：https://www.news.cn/politics/leaders/20261212/f260853c46ce4a4b827537a955c64dc1/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Xi leaves for G20 summit in US** 其中的 “summit” 最接近的意思是（　）",
+     "options": [
+      "农村的",
+      "旅客",
+      "关税",
+      "峰会"
+     ],
+     "answer": 3,
+     "analysis": "“summit” 在新闻中意为「峰会」。原文：https://www.chinadaily.com.cn/a/202612/13/WS6b1e04b7e4b03ebf851a1dff.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China to pursue a more proactive, effective fiscal policy in 2027** 其中的 “policy” 最接近的意思是（　）",
+     "options": [
+      "议会",
+      "政策",
+      "市场",
+      "奥运的"
+     ],
+     "answer": 1,
+     "analysis": "“policy” 在新闻中意为「政策」。原文：https://www.chinadaily.com.cn/a/202612/13/WS6b1e2bc0e4b03ebf851a1e37.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China's annual car exports surpass 10 million for the first time** 其中的 “exports” 最接近的意思是（　）",
+     "options": [
+      "国防",
+      "出口",
+      "关税",
+      "现代化"
+     ],
+     "answer": 1,
+     "analysis": "“exports” 在新闻中意为「出口」。原文：https://www.chinadaily.com.cn/a/202612/10/WS6b1a60f8e4b03ebf851a1708.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Dutch FM: Optimistic on Netherlands-China cooperation** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "种子",
+      "体育",
+      "城市的",
+      "合作"
+     ],
+     "answer": 3,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/07/WS6b160f9fe4b03ebf851a0a57.html"
     }
    }
   ]
