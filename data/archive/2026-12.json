@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 习近平致电祝贺巴罗当选连任冈比亚总统（2026-12-14）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 新华社快讯：习近平会见德国总理默茨（2026-12-14）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 新华社快讯：习近平会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩（2026-12-14）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平抵达迈阿密出席二十国集团领导人第二十一次峰会（2026-12-14）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 各方期待聆听中国方案（2026-12-14）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 习近平主席G20峰会金句（2026-12-14）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：exhibition（展览）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：consumption（消费）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：education（教育）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 习近平同塞浦路斯总统赫里斯托祖利季斯就中塞建交55周年互致贺电（2026-12-14）"
    },
    {
@@ -46,14 +90,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：policy（政策）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    },
    {
     "subject": "政治",
@@ -983,6 +1019,279 @@
      ],
      "answer": 3,
      "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/14/WS6b1f4503e4b03ebf851a200e.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据求是网 2026-12-14 报道：习近平致电祝贺巴罗当选连任冈比亚总统。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-14 由求是网公开发布。原文：http://www.qstheory.cn/20261214/c3dac8e4afa641e89c4953e93baab4ce/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据人民网 2026-12-14 报道：新华社快讯：习近平会见德国总理默茨。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-14 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261214/96e7d221f2ed44c9b3f7a2ee66e3fc2c/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据求是网 2026-12-14 报道：新华社快讯：习近平会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-14 由求是网公开发布。原文：http://www.qstheory.cn/20261214/efb33fc35b4d4e50807c28fa8aeb0f71/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据中国政府网 2026-12-14 报道：习近平抵达迈阿密出席二十国集团领导人第二十一次峰会。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-14 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261214/3a47bbdbfb6744d8884862d89b4770ad/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据人民网 2026-12-14 报道：各方期待聆听中国方案。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-14 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1214/c461001-40850555.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据新华网 2026-12-14 报道：习近平主席G20峰会金句。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-14 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1214/c461001-40850439.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据人民网 2026-12-14 报道：习主席G20时间里,有中国式现代化的密码。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-14 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1214/c461001-40850478.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据求是网 2026-12-14 报道：习近平主席在G20讲述的中国故事。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-14 由人民网公开发布，题干误标为求是网。原文：http://politics.people.com.cn/n1/2026/1214/c461001-40850479.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据新华网 2026-12-14 报道：世界变局中，看见中国经济的确定性力量。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-14 由新华网公开发布。原文：https://www.news.cn/fortune/20261214/65c7b457bae44617975150ee940964e2/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据新华网 2026-12-14 报道：2026中国新媒体技术展在杭州开幕。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-14 由新华网公开发布。原文：https://www.news.cn/photo/20261214/652c0e5533614fc5a7666b64c526a696/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据新华网 2026-12-14 报道：帧藏盛会，回顾第十六届中国航展。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-14 由新华网公开发布。原文：https://www.news.cn/politics/20261214/a95be7948e484aa0a885fb94bef52278/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 13 日）据求是网 2026-12-13 报道：美丽中国丨雾凇映丹霞 赤壁挂琼枝。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-13 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/photo/20261213/71988d9fb7954f2882dcd15422db4bfd/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-14 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平致电祝贺巴罗当选连任冈比亚总统",
+      "新华社快讯：习近平会见德国总理默茨",
+      "新华社快讯：习近平会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩",
+      "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-14 的报道：http://www.qstheory.cn/20261214/c3dac8e4afa641e89c4953e93baab4ce/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-14 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
+      "各方期待聆听中国方案",
+      "习近平主席G20峰会金句",
+      "习主席G20时间里,有中国式现代化的密码"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-14 的报道：http://politics.people.com.cn/n1/2026/1214/c461001-40850478.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-14 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习主席G20时间里,有中国式现代化的密码",
+      "习近平主席在G20讲述的中国故事",
+      "世界变局中，看见中国经济的确定性力量",
+      "2026中国新媒体技术展在杭州开幕"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-12-14 的报道：https://www.news.cn/fortune/20261214/65c7b457bae44617975150ee940964e2/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Exhibition on Japan's invasion of Northeast China opens in Liaoning** 其中的 “exhibition” 最接近的意思是（　）",
+     "options": [
+      "医疗保健",
+      "粮食",
+      "文化遗产",
+      "展览"
+     ],
+     "answer": 3,
+     "analysis": "“exhibition” 在新闻中意为「展览」。原文：https://www.chinadaily.com.cn/a/202612/14/WS6b1f6ec1e4b03ebf851a214f.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China to shift consumption tax collection on some goods to retail stage** 其中的 “consumption” 最接近的意思是（　）",
+     "options": [
+      "航空",
+      "教育",
+      "航运",
+      "消费"
+     ],
+     "answer": 3,
+     "analysis": "“consumption” 在新闻中意为「消费」。原文：https://www.chinadaily.com.cn/a/202612/14/WS6b1faf33e4b03ebf851a225c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China maps out family education development for next five years** 其中的 “education” 最接近的意思是（　）",
+     "options": [
+      "峰会",
+      "体育",
+      "疫苗",
+      "教育"
+     ],
+     "answer": 3,
+     "analysis": "“education” 在新闻中意为「教育」。原文：https://www.chinadaily.com.cn/a/202612/14/WS6b1f49e9e4b03ebf851a2067.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Lushan International Romance Film Week set for Dec 19-25** 其中的 “film” 最接近的意思是（　）",
+     "options": [
+      "消费者",
+      "电影",
+      "人口",
+      "税收"
+     ],
+     "answer": 1,
+     "analysis": "“film” 在新闻中意为「电影」。原文：https://www.chinadaily.com.cn/a/202612/14/WS6b1f9794e4b03ebf851a21cd.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China taps global market for winter tourism** 其中的 “market” 最接近的意思是（　）",
+     "options": [
+      "市场",
+      "气候",
+      "选举",
+      "奖牌"
+     ],
+     "answer": 0,
+     "analysis": "“market” 在新闻中意为「市场」。原文：https://www.chinadaily.com.cn/a/202612/14/WS6b1f5ae2e4b03ebf851a2108.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China-ASEAN trade pact boosts Xiamen trade** 其中的 “trade” 最接近的意思是（　）",
+     "options": [
+      "航天员",
+      "改革",
+      "展览",
+      "贸易"
+     ],
+     "answer": 3,
+     "analysis": "“trade” 在新闻中意为「贸易」。原文：https://www.chinadaily.com.cn/a/202612/14/WS6b1fae28e4b03ebf851a2242.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Wuxi's Jiangyin launches UK shipping route** 其中的 “shipping” 最接近的意思是（　）",
+     "options": [
+      "遗产",
+      "航运",
+      "安全",
+      "回收利用的"
+     ],
+     "answer": 1,
+     "analysis": "“shipping” 在新闻中意为「航运」。原文：https://www.chinadaily.com.cn/a/202612/14/WS6b1fae15e4b03ebf851a223d.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China issues outline on national defense education** 其中的 “defense” 最接近的意思是（　）",
+     "options": [
+      "国防",
+      "可再生的",
+      "监管",
+      "环境"
+     ],
+     "answer": 0,
+     "analysis": "“defense” 在新闻中意为「国防」。原文：https://www.chinadaily.com.cn/a/202612/14/WS6b1fa3f5e4b03ebf851a2218.html"
     }
    }
   ]
