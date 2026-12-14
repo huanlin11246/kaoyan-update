@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 习近平同塞浦路斯总统赫里斯托祖利季斯就中塞建交55周年互致贺电（2026-12-14）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平对甘肃白银市会宁县5.8级地震作出重要指示（2026-12-14）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平会见德国总理默茨（2026-12-14）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩（2026-12-14）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 习近平会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩（2026-12-14）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 习近平会见德国总理默茨（2026-12-14）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：cooperation（合作）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：agriculture（农业）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：policy（政策）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 同质化竞争的生成演化有其内在逻辑与成因（2026-12-10）"
    },
    {
@@ -41,19 +85,7 @@
    },
    {
     "subject": "英语",
-    "text": "新闻词义：summit（峰会）"
-   },
-   {
-    "subject": "英语",
     "text": "新闻词义：energy（能源）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    }
   ],
   "items": [
@@ -636,6 +668,321 @@
       "9.96"
      ],
      "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=10-\\dfrac{1^{2}}{16+7}\\)。"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据求是网 2026-12-14 报道：习近平同塞浦路斯总统赫里斯托祖利季斯就中塞建交55周年互致贺电。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-14 由求是网公开发布。原文：http://www.qstheory.cn/20261214/cbd33ef88ff240b4b20711b07e998c4c/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据人民网 2026-12-14 报道：习近平对甘肃白银市会宁县5.8级地震作出重要指示。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-14 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261214/4fd1e5aa88be42e1a0bc86e9ee908c7a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据求是网 2026-12-14 报道：习近平会见德国总理默茨。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-14 由求是网公开发布。原文：http://www.qstheory.cn/20261214/f83ae6eba5854210a61540881bfff73b/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据中国政府网 2026-12-14 报道：习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-14 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261214/06b12aa5b60a46d9953bbed00f1b7a95/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据中国共产党新闻网 2026-12-14 报道：习近平会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-14 由中国共产党新闻网公开发布。原文：https://cpc.people.com.cn/n1/2026/1214/c435113-40850917.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据人民网 2026-12-14 报道：习近平会见德国总理默茨。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-14 由中国共产党新闻网公开发布，题干误标为人民网。原文：https://cpc.people.com.cn/n1/2026/1214/c435113-40850923.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据中国共产党新闻网 2026-12-14 报道：习近平抵达迈阿密出席二十国集团领导人第二十一次峰会。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-14 由中国共产党新闻网公开发布。原文：https://cpc.people.com.cn/n1/2026/1214/c435113-40850918.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据求是网 2026-12-14 报道：习近平会见德国总理默茨。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-14 由人民网公开发布，题干误标为求是网。原文：http://politics.people.com.cn/n1/2026/1214/c1024-40850849.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据人民网 2026-12-14 报道：习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-14 由人民网公开发布。原文：http://pic.people.com.cn/n1/2026/1214/c426981-40850909.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据人民网 2026-12-14 报道：习近平会见德国总理默茨。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-14 由人民网公开发布。原文：http://pic.people.com.cn/n1/2026/1214/c426981-40850910.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据人民网 2026-12-14 报道：习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-14 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1214/c1024-40850828.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 13 日）据求是网 2026-12-13 报道：“各国共同发展才是真发展”。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-13 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/politics/leaders/20261213/e6dcb6a1ea8d40109b72e4e0d93dbe7e/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据新华网 2026-12-14 报道：习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-14 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261214/057ce8b4304b40f9a45421536d5c7f58/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据人民网 2026-12-14 报道：习近平会见德国总理默茨。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-14 由新华网公开发布，题干误标为人民网。原文：https://www.news.cn/politics/leaders/20261214/8c745aec72a848b0b55df8624c5aa32a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 13 日）据新华网 2026-12-13 报道：昆明：水杉湿地景如画。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-13 由新华网公开发布。原文：https://www.news.cn/photo/20261213/0b238940c85d45638bac8ab6d8422dbd/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-14 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平同塞浦路斯总统赫里斯托祖利季斯就中塞建交55周年互致贺电",
+      "习近平对甘肃白银市会宁县5.8级地震作出重要指示",
+      "习近平会见德国总理默茨",
+      "习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-14 的报道：http://www.qstheory.cn/20261214/cbd33ef88ff240b4b20711b07e998c4c/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-14 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩",
+      "习近平会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩",
+      "习近平会见德国总理默茨",
+      "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 中国共产党新闻网 2026-12-14 的报道：https://cpc.people.com.cn/n1/2026/1214/c435113-40850918.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-14 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
+      "习近平会见德国总理默茨",
+      "习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩",
+      "习近平会见德国总理默茨"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 人民网 2026-12-14 的报道：http://pic.people.com.cn/n1/2026/1214/c426981-40850909.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-14 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平会见德国总理默茨",
+      "习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩",
+      "“各国共同发展才是真发展”",
+      "习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 人民网 2026-12-14 的报道：http://politics.people.com.cn/n1/2026/1214/c1024-40850828.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China and Europe need dialogue for cooperation** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "合作",
+      "农业",
+      "国防",
+      "省"
+     ],
+     "answer": 0,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/14/WS6b1f539ae4b03ebf851a20c4.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China launches campaign to protect agriculture from El Nino impact** 其中的 “agriculture” 最接近的意思是（　）",
+     "options": [
+      "旅客",
+      "电影",
+      "农业",
+      "卫星"
+     ],
+     "answer": 2,
+     "analysis": "“agriculture” 在新闻中意为「农业」。原文：https://www.chinadaily.com.cn/a/202612/14/WS6b1f60f2e4b03ebf851a2125.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Growth pivot to anchor 2027 policy priority** 其中的 “policy” 最接近的意思是（　）",
+     "options": [
+      "奖牌",
+      "气候",
+      "政策",
+      "金融"
+     ],
+     "answer": 2,
+     "analysis": "“policy” 在新闻中意为「政策」。原文：https://www.chinadaily.com.cn/a/202612/14/WS6b1f437fe4b03ebf851a1fed.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Bigger paychecks, stronger demand: China's 2027 economic priority** 其中的 “economic” 最接近的意思是（　）",
+     "options": [
+      "创新",
+      "关税",
+      "经济的",
+      "奖牌"
+     ],
+     "answer": 2,
+     "analysis": "“economic” 在新闻中意为「经济的」。原文：https://www.chinadaily.com.cn/a/202612/14/WS6b1f7019e4b03ebf851a2154.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Chinese companies must invest more wisely in talent** 其中的 “talent” 最接近的意思是（　）",
+     "options": [
+      "废弃物",
+      "航天员",
+      "人才",
+      "外交"
+     ],
+     "answer": 2,
+     "analysis": "“talent” 在新闻中意为「人才」。原文：https://www.chinadaily.com.cn/a/202612/14/WS6b1f4b52e4b03ebf851a2088.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Cooperation essential to Asia-Pacific prosperity** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "议会",
+      "教育",
+      "关税",
+      "合作"
+     ],
+     "answer": 3,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/14/WS6b1f47ace4b03ebf851a204f.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Food security is also about access to a healthy diet** 其中的 “security” 最接近的意思是（　）",
+     "options": [
+      "现代化",
+      "安全",
+      "金融",
+      "航天器"
+     ],
+     "answer": 1,
+     "analysis": "“security” 在新闻中意为「安全」。原文：https://www.chinadaily.com.cn/a/202612/14/WS6b1f3f2de4b03ebf851a1fa6.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Seventeen years on, we have to choose cooperation again** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "选举",
+      "进口",
+      "议会",
+      "合作"
+     ],
+     "answer": 3,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/14/WS6b1f4503e4b03ebf851a200e.html"
     }
    }
   ]
