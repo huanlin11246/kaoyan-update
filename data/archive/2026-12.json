@@ -1,5 +1,679 @@
 [
  {
+  "id": "d20261215",
+  "date": "2026-12-15",
+  "title": "每日全科新题 · 12 月 15 日",
+  "tags": [
+   "全科",
+   "时政",
+   "词汇",
+   "计算",
+   "电路"
+  ],
+  "highlights": [
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平出席二十国集团领导人第二十一次峰会并发表重要讲话（2026-12-15）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文）（2026-12-15）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 新华社快讯：习近平会见法国总统马克龙（2026-12-15）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 新华社快讯：习近平会见英国首相伯纳姆（2026-12-15）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 习近平出席二十国集团领导人第二十一次峰会并发表重要讲话（2026-12-15）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文）（2026-12-15）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：cooperation（合作）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：cooperation（合作）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：digital（数字的）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   }
+  ],
+  "items": [
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 15 日）据求是网 2026-12-15 报道：习近平出席二十国集团领导人第二十一次峰会并发表重要讲话。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-15 由求是网公开发布。原文：http://www.qstheory.cn/20261215/2f26d89f7c834b9880d43852b4df78c5/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 15 日）据人民网 2026-12-15 报道：习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文）。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-15 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261215/315bd16a26044e71aad57c597dc4cfb7/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 15 日）据求是网 2026-12-15 报道：新华社快讯：习近平会见法国总统马克龙。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-15 由求是网公开发布。原文：http://www.qstheory.cn/20261215/bf992f8e8ffa4704a6e74b54bc8ea16d/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 15 日）据中国政府网 2026-12-15 报道：新华社快讯：习近平会见英国首相伯纳姆。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-15 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261215/4e18ef3165144ba9b69de0ca8a0c6d27/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 15 日）据人民网 2026-12-15 报道：习近平出席二十国集团领导人第二十一次峰会并发表重要讲话。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-15 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1215/c1024-40851293.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 15 日）据新华网 2026-12-15 报道：习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文）。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-15 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1215/c1024-40851297.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 15 日）据人民网 2026-12-15 报道：习近平提出这些重要主张。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-15 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1215/c461001-40851394.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 15 日）据求是网 2026-12-15 报道：习近平出席二十国集团领导人第二十一次峰会并发表重要讲话。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-15 由人民网公开发布，题干误标为求是网。原文：http://pic.people.com.cn/n1/2026/1215/c426981-40851290.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 15 日）据新华网 2026-12-15 报道：习近平主席抵达会场 出席二十国集团领导人峰会。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-15 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261215/70ed9444eda141a9b4bfdda6ebb39858/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 15 日）据新华网 2026-12-15 报道：读懂造福世界的中国机遇。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-15 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261215/2f53621010054f2a91c68746328b2fda/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 15 日）据新华网 2026-12-15 报道：习近平出席二十国集团领导人第二十一次峰会并发表重要讲话。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-15 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261215/af2f7dfe0f0c46bb9b9017f11d90a242/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 15 日）据求是网 2026-12-15 报道：习近平会见法国总统马克龙。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-15 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/politics/leaders/20261215/8f7d5f82abc5429e99b120d568a377af/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-15 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
+      "习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文）",
+      "新华社快讯：习近平会见法国总统马克龙",
+      "新华社快讯：习近平会见英国首相伯纳姆"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-15 的报道：http://www.qstheory.cn/20261215/2f26d89f7c834b9880d43852b4df78c5/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-15 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "新华社快讯：习近平会见英国首相伯纳姆",
+      "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
+      "习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文）",
+      "习近平提出这些重要主张"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-15 的报道：http://politics.people.com.cn/n1/2026/1215/c461001-40851394.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-15 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平提出这些重要主张",
+      "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
+      "习近平主席抵达会场 出席二十国集团领导人峰会",
+      "读懂造福世界的中国机遇"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-12-15 的报道：https://www.news.cn/politics/leaders/20261215/70ed9444eda141a9b4bfdda6ebb39858/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Xi highlights cooperation in meetings with European leaders ahead of G20 summit** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "合作",
+      "进口",
+      "基础设施",
+      "城市的"
+     ],
+     "answer": 0,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/15/WS6b208568e4b03ebf851a239d.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Cooperation to help curb trade barriers** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "外交",
+      "能源",
+      "合作",
+      "消费者"
+     ],
+     "answer": 2,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/15/WS6b207e2be4b03ebf851a238b.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Narrowing digital gap requires joint action** 其中的 “digital” 最接近的意思是（　）",
+     "options": [
+      "教练",
+      "监管",
+      "铁路",
+      "数字的"
+     ],
+     "answer": 3,
+     "analysis": "“digital” 在新闻中意为「数字的」。原文：https://www.chinadaily.com.cn/a/202612/15/WS6b208184e4b03ebf851a2397.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Global legacy of Nanjing's iconic pagoda lives on** 其中的 “legacy” 最接近的意思是（　）",
+     "options": [
+      "政策",
+      "城市的",
+      "遗产",
+      "外交"
+     ],
+     "answer": 2,
+     "analysis": "“legacy” 在新闻中意为「遗产」。原文：https://www.chinadaily.com.cn/a/202612/15/WS6b206946e4b03ebf851a2313.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Henan's cultural heritage shines in the new era** 其中的 “heritage” 最接近的意思是（　）",
+     "options": [
+      "文化遗产",
+      "购物",
+      "改革",
+      "冠军"
+     ],
+     "answer": 0,
+     "analysis": "“heritage” 在新闻中意为「文化遗产」。原文：https://www.chinadaily.com.cn/a/202612/15/WS6b207330e4b03ebf851a2352.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**History of Nanjing Massacre must not be erased: A visit to Nagasaki Atomic Bomb Museum** 其中的 “museum” 最接近的意思是（　）",
+     "options": [
+      "创新",
+      "博物馆",
+      "市场",
+      "投资"
+     ],
+     "answer": 1,
+     "analysis": "“museum” 在新闻中意为「博物馆」。原文：https://www.chinadaily.com.cn/a/202612/13/WS6b1e36c9e4b03ebf851a1e3d.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Ten years of vitality by boosting digital intelligence, green transition and inclusive growth** 其中的 “digital” 最接近的意思是（　）",
+     "options": [
+      "丰收",
+      "粮食",
+      "创新",
+      "数字的"
+     ],
+     "answer": 3,
+     "analysis": "“digital” 在新闻中意为「数字的」。原文：https://www.chinadaily.com.cn/a/202612/14/WS6b1f44afe4b03ebf851a2005.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**French gov't survives no-confidence votes over social security budget** 其中的 “security” 最接近的意思是（　）",
+     "options": [
+      "粮食",
+      "电影",
+      "安全",
+      "消费"
+     ],
+     "answer": 2,
+     "analysis": "“security” 在新闻中意为「安全」。原文：https://www.chinadaily.com.cn/a/202612/14/WS6b1fcf76e4b03ebf851a22a6.html"
+    }
+   },
+   {
+    "path": "math/math1/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求极限 \\(\\lim\\limits_{x\\to0}\\dfrac{\\sin 6x}{7x}\\)。",
+     "answer": "6/7",
+     "accept": [
+      "6/7",
+      "0.86",
+      "0.86"
+     ],
+     "analysis": "\\(x\\to0\\) 时 \\(\\sin 6x\\sim 6x\\)，原式 \\(=\\dfrac{6}{7}\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "设 \\(f(x)=x^{3}-4x^{2}-5x\\)，求 \\(f'(1)\\)。",
+     "answer": "-10",
+     "accept": [
+      "-10"
+     ],
+     "analysis": "\\(f'(x)=3x^{2}-8x-5\\)，代入 \\(x=1\\) 得 \\(-10\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求定积分 \\(\\int_{0}^{2}(x+2)\\,\\mathrm{d}x\\)。",
+     "answer": "6",
+     "accept": [
+      "6",
+      "6.00"
+     ],
+     "analysis": "\\(\\left[\\dfrac{1}{2}x^{2}+2x\\right]_{0}^{2}=6\\)。"
+    }
+   },
+   {
+    "path": "math/math2/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求极限 \\(\\lim\\limits_{x\\to0}\\dfrac{\\sin 7x}{4x}\\)。",
+     "answer": "7/4",
+     "accept": [
+      "7/4",
+      "1.75",
+      "1.75"
+     ],
+     "analysis": "\\(x\\to0\\) 时 \\(\\sin 7x\\sim 7x\\)，原式 \\(=\\dfrac{7}{4}\\)。"
+    }
+   },
+   {
+    "path": "math/math2/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "设 \\(f(x)=x^{3}-3x^{2}+5x\\)，求 \\(f'(1)\\)。",
+     "answer": "2",
+     "accept": [
+      "2"
+     ],
+     "analysis": "\\(f'(x)=3x^{2}-6x+5\\)，代入 \\(x=1\\) 得 \\(2\\)。"
+    }
+   },
+   {
+    "path": "math/math2/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求定积分 \\(\\int_{0}^{1}(4x+1)\\,\\mathrm{d}x\\)。",
+     "answer": "3",
+     "accept": [
+      "3",
+      "3.00"
+     ],
+     "analysis": "\\(\\left[\\dfrac{4}{2}x^{2}+1x\\right]_{0}^{1}=3\\)。"
+    }
+   },
+   {
+    "path": "math/math1/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "计算二阶行列式 \\(\\begin{vmatrix}6&3\\\\3&4\\end{vmatrix}\\)。",
+     "answer": "15",
+     "accept": [
+      "15"
+     ],
+     "analysis": "二阶行列式 \\(=ad-bc=6\\times4-3\\times3=15\\)。"
+    }
+   },
+   {
+    "path": "math/math1/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "矩阵 \\(A=\\begin{bmatrix}5&3\\\\0&3\\end{bmatrix}\\) 的两个特征值之和为多少？",
+     "answer": "8",
+     "accept": [
+      "8"
+     ],
+     "analysis": "上三角矩阵的特征值就是对角元 \\(5,3\\)，其和为迹 \\(8\\)。"
+    }
+   },
+   {
+    "path": "math/math2/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "计算二阶行列式 \\(\\begin{vmatrix}1&5\\\\6&6\\end{vmatrix}\\)。",
+     "answer": "-24",
+     "accept": [
+      "-24"
+     ],
+     "analysis": "二阶行列式 \\(=ad-bc=1\\times6-5\\times6=-24\\)。"
+    }
+   },
+   {
+    "path": "math/math2/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "矩阵 \\(A=\\begin{bmatrix}5&1\\\\0&1\\end{bmatrix}\\) 的两个特征值之和为多少？",
+     "answer": "6",
+     "accept": [
+      "6"
+     ],
+     "analysis": "上三角矩阵的特征值就是对角元 \\(5,1\\)，其和为迹 \\(6\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gailv",
+    "q": {
+     "type": "calc",
+     "stem": "袋中有 7 个白球、3 个黑球，随机取出一球，取到白球的概率是（　）。",
+     "answer": "7/10",
+     "accept": [
+      "7/10",
+      "7/10",
+      "0.70"
+     ],
+     "analysis": "古典概型，\\(P=\\dfrac{7}{7+3}=7/10\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gailv",
+    "q": {
+     "type": "calc",
+     "stem": "已知 \\(P(A)=1/5,\\ P(B)=1/2,\\ P(AB)=1/10\\)，求 \\(P(A\\cup B)\\)。",
+     "answer": "3/5",
+     "accept": [
+      "3/5",
+      "0.60"
+     ],
+     "analysis": "\\(P(A\\cup B)=P(A)+P(B)-P(AB)=3/5\\)。"
+    }
+   },
+   {
+    "path": "circuit/laws",
+    "q": {
+     "type": "calc",
+     "stem": "三个电阻 \\(R_1=3\\,\\Omega,R_2=11\\,\\Omega,R_3=9\\,\\Omega\\) 串联接在 \\(35\\,\\text{V}\\) 电压源上，求电流 \\(I\\)（A）。",
+     "answer": "35/23",
+     "accept": [
+      "35/23",
+      "1.52"
+     ],
+     "analysis": "\\(I=\\dfrac{U}{R_1+R_2+R_3}=\\dfrac{35}{23}\\)。"
+    }
+   },
+   {
+    "path": "circuit/laws",
+    "q": {
+     "type": "calc",
+     "stem": "\\(R=3\\,\\Omega\\) 的电阻流过 \\(I=11\\,\\text{A}\\) 的电流，求它吸收的功率（W）。",
+     "answer": "363",
+     "accept": [
+      "363"
+     ],
+     "analysis": "\\(P=RI^{2}=3\\times11^{2}\\)。"
+    }
+   },
+   {
+    "path": "circuit/equiv",
+    "q": {
+     "type": "calc",
+     "stem": "\\(R_1=3\\,\\Omega\\) 与 \\(R_2=11\\,\\Omega\\) 并联，求等效电阻（\\(\\Omega\\)）。",
+     "answer": "33/14",
+     "accept": [
+      "33/14",
+      "2.36"
+     ],
+     "analysis": "\\(R_{eq}=\\dfrac{R_1R_2}{R_1+R_2}=\\dfrac{33}{14}\\)。"
+    }
+   },
+   {
+    "path": "circuit/analysis",
+    "q": {
+     "type": "calc",
+     "stem": "节点电路中，\\(5\\,\\text{A}\\) 电流源全部注入某节点，该节点经 \\(R_1=3\\,\\Omega\\) 与 \\(R_2=11\\,\\Omega\\) 接地，求节点电压（V）。",
+     "answer": "165/14",
+     "accept": [
+      "165/14",
+      "11.79"
+     ],
+     "analysis": "节点方程 \\(\\left(\\dfrac1{3}+\\dfrac1{11}\\right)U=5\\)，解得 \\(U=165/14\\)。"
+    }
+   },
+   {
+    "path": "circuit/theorems",
+    "q": {
+     "type": "calc",
+     "stem": "戴维南等效电路中 \\(U_{oc}=22\\,\\text{V}\\)，\\(R_{eq}=\\dfrac{3\\times11}{3+11}\\,\\Omega\\)，求负载可获得的最大功率（W）。",
+     "answer": "154/3",
+     "accept": [
+      "154/3",
+      "51.33"
+     ],
+     "analysis": "最大功率 \\(P_{max}=\\dfrac{U_{oc}^{2}}{4R_{eq}}=154/3\\)。"
+    }
+   },
+   {
+    "path": "circuit/opamp",
+    "q": {
+     "type": "calc",
+     "stem": "反相放大电路中 \\(R_f=59\\,\\text{k}\\Omega\\)，\\(R_1=3\\,\\text{k}\\Omega\\)，\\(u_i=4\\,\\text{mV}\\)，求 \\(u_o\\)（mV）。",
+     "answer": "-236/3",
+     "accept": [
+      "-236/3",
+      "-78.67"
+     ],
+     "analysis": "\\(u_o=-\\dfrac{R_f}{R_1}u_i=-\\dfrac{59}{3}\\times4\\)。"
+    }
+   },
+   {
+    "path": "circuit/energystore",
+    "q": {
+     "type": "calc",
+     "stem": "\\(C=15\\,\\mu\\text{F}\\) 的电容两端电压为 \\(18\\,\\text{V}\\)，求储存的电场能量（mJ）。",
+     "answer": "243/100",
+     "accept": [
+      "243/100",
+      "2.43"
+     ],
+     "analysis": "\\(W=\\dfrac12CU^{2}=\\dfrac12\\times15\\,\\mu\\text{F}\\times(18\\,\\text{V})^{2}\\)。"
+    }
+   },
+   {
+    "path": "circuit/dynamic",
+    "q": {
+     "type": "calc",
+     "stem": "\\(R=3\\,\\text{k}\\Omega\\) 与 \\(C=15\\,\\mu\\text{F}\\) 构成一阶 RC 电路，求时间常数 \\(\\tau\\)（ms）。",
+     "answer": "9/200",
+     "accept": [
+      "9/200",
+      "0.04"
+     ],
+     "analysis": "\\(\\tau=RC=3\\,\\text{k}\\Omega\\times15\\,\\mu\\text{F}\\)。"
+    }
+   },
+   {
+    "path": "circuit/sinusoid",
+    "q": {
+     "type": "calc",
+     "stem": "阻抗 \\(Z=13+j25\\,\\Omega\\)，求其模 \\(|Z|\\)（\\(\\Omega\\)，保留两位小数）。",
+     "answer": "28.18",
+     "accept": [
+      "28.18"
+     ],
+     "analysis": "\\(|Z|=\\sqrt{R^{2}+X^{2}}=\\sqrt{13^{2}+25^{2}}\\)。"
+    }
+   },
+   {
+    "path": "circuit/frequency",
+    "q": {
+     "type": "calc",
+     "stem": "RLC 串联电路中 \\(L=15\\,\\text{mH}\\)，\\(C=118\\,\\mu\\text{F}\\)，求谐振频率 \\(f_0\\)（Hz，保留一位小数）。",
+     "answer": "119.6",
+     "accept": [
+      "119.6"
+     ],
+     "analysis": "\\(f_0=\\dfrac1{2\\pi\\sqrt{LC}}\\)，代入 \\(L=15\\,\\text{mH},C=118\\,\\mu\\text{F}\\)。"
+    }
+   },
+   {
+    "path": "circuit/coupling",
+    "q": {
+     "type": "calc",
+     "stem": "两线圈 \\(L_1=18\\,\\text{mH}\\)，\\(L_2=16\\,\\text{mH}\\)，耦合系数 \\(k=0.7\\)，求互感 \\(M\\)（mH）。",
+     "answer": "11.88",
+     "accept": [
+      "11.88"
+     ],
+     "analysis": "\\(M=k\\sqrt{L_1L_2}=0.7\\times\\sqrt{18\\times16}\\)。"
+    }
+   },
+   {
+    "path": "circuit/threephase",
+    "q": {
+     "type": "calc",
+     "stem": "三相电源线电压为 \\(380\\,\\text{V}\\)，对称星形负载的相电压是多少 V（保留一位小数）？",
+     "answer": "219.4",
+     "accept": [
+      "219.4"
+     ],
+     "analysis": "星形连接 \\(U_l=\\sqrt3 U_p\\)，故 \\(U_p=\\dfrac{380}{\\sqrt3}\\)。"
+    }
+   },
+   {
+    "path": "circuit/nonsinusoid",
+    "q": {
+     "type": "calc",
+     "stem": "非正弦电流 \\(i(t)=4+5\\sin\\omega t\\,\\text{A}\\)，求其有效值（A，保留两位小数）。",
+     "answer": "5.34",
+     "accept": [
+      "5.34"
+     ],
+     "analysis": "\\(I=\\sqrt{4^{2}+\\left(\\dfrac{5}{\\sqrt2}\\right)^{2}}\\)。"
+    }
+   },
+   {
+    "path": "circuit/laplace",
+    "q": {
+     "type": "calc",
+     "stem": "已知 \\(F(s)=\\dfrac1{s+6}\\)，求初值 \\(f(0_+)\\)。",
+     "answer": "1",
+     "accept": [
+      "1"
+     ],
+     "analysis": "初值定理 \\(f(0_+)=\\lim\\limits_{s\\to\\infty}sF(s)=\\lim\\limits_{s\\to\\infty}\\dfrac{s}{s+6}=1\\)。"
+    }
+   },
+   {
+    "path": "circuit/twoport",
+    "q": {
+     "type": "calc",
+     "stem": "二端口 \\(Z_{11}=12\\,\\Omega,Z_{12}=Z_{21}=4\\,\\Omega,Z_{22}=7\\,\\Omega\\)，负载 \\(Z_L=2\\,\\Omega\\)，求输入阻抗（\\(\\Omega\\)）。",
+     "answer": "92/9",
+     "accept": [
+      "92/9",
+      "10.22"
+     ],
+     "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=12-\\dfrac{4^{2}}{7+2}\\)。"
+    }
+   }
+  ]
+ },
+ {
   "id": "d20261214",
   "date": "2026-12-14",
   "title": "每日全科新题 · 12 月 14 日",
