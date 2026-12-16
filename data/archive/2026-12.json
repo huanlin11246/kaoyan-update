@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 习近平圆满结束出席二十国集团领导人第二十一次峰会（2026-12-16）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 保护主义保护不出竞争力（2026-12-16）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 德国选择党何以突破政治“防火墙”（2026-12-14）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 为全球气候治理合作注入更强劲动力（2026-12-16）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 习近平出席美国总统特朗普举行的晚宴（2026-12-17）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 中美元首2026年实现四次会晤（2026-12-17）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：summit（峰会）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：energy（能源）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：economic（经济的）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 习近平对高校思想政治工作作出重要指示（2026-12-16）"
    },
    {
@@ -37,23 +81,11 @@
    },
    {
     "subject": "英语",
-    "text": "新闻词义：summit（峰会）"
-   },
-   {
-    "subject": "英语",
     "text": "新闻词义：railway（铁路）"
    },
    {
     "subject": "英语",
     "text": "新闻词义：cooperation（合作）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    },
    {
     "subject": "政治",
@@ -78,10 +110,6 @@
    {
     "subject": "政治",
     "text": "[中国共产党新闻网] 习近平同美国总统特朗普举行会晤（2026-12-16）"
-   },
-   {
-    "subject": "英语",
-    "text": "新闻词义：energy（能源）"
    },
    {
     "subject": "英语",
@@ -1365,6 +1393,279 @@
      ],
      "answer": 0,
      "analysis": "“summit” 在新闻中意为「峰会」。原文：https://www.chinadaily.com.cn/a/202612/16/WS6b21eec6e4b03ebf851a28a0.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据求是网 2026-12-16 报道：习近平圆满结束出席二十国集团领导人第二十一次峰会。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-16 由求是网公开发布。原文：http://www.qstheory.cn/20261216/f6e9e311b76e4294a4cb9bde6409f7d9/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据人民网 2026-12-16 报道：保护主义保护不出竞争力。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-16 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261216/c9b163f23ffa4191b20a50a1f39d5992/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据求是网 2026-12-14 报道：德国选择党何以突破政治“防火墙”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-14 由求是网公开发布。原文：http://www.qstheory.cn/20261214/bf48de568c90448f96b81c279205dba9/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据中国政府网 2026-12-16 报道：为全球气候治理合作注入更强劲动力。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-16 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261216/22e91a07e7b145f9a87e1884011f1b82/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 17 日）据人民网 2026-12-17 报道：习近平出席美国总统特朗普举行的晚宴。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-17 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1217/c1024-40852763.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 17 日）据新华网 2026-12-17 报道：中美元首2026年实现四次会晤。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-17 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1217/c461001-40852762.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 17 日）据人民网 2026-12-17 报道：习近平圆满结束出席二十国集团领导人第二十一次峰会。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-17 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1217/c1024-40852765.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 17 日）据求是网 2026-12-17 报道：运筹帷幄谋大势 自信从容显担当。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-17 由人民网公开发布，题干误标为求是网。原文：http://politics.people.com.cn/n1/2026/1217/c1001-40852769.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据新华网 2026-12-16 报道：一次具有承前启后重要意义的会晤。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-16 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261216/e2766f8833214a2ea59590e2dea3955b/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 17 日）据新华网 2026-12-17 报道：为中美关系这艘大船领好航、掌好舵。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-17 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261217/97af6c67a7fe4ce68e21e2fd7fa95380/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据新华网 2026-12-16 报道：坚持建设性战略稳定关系定位不动摇。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-16 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261216/795ddebc58b641fe827cf025b5c6a6fe/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据求是网 2026-12-16 报道：深入践行习近平总书记重要论述奋力开创“三农”发展新局面。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-16 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/politics/leaders/20261216/e79031d400064768b44df02c210e5532/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-16 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平圆满结束出席二十国集团领导人第二十一次峰会",
+      "保护主义保护不出竞争力",
+      "德国选择党何以突破政治“防火墙”",
+      "为全球气候治理合作注入更强劲动力"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-16 的报道：http://www.qstheory.cn/20261216/f6e9e311b76e4294a4cb9bde6409f7d9/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-16 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "为全球气候治理合作注入更强劲动力",
+      "习近平出席美国总统特朗普举行的晚宴",
+      "中美元首2026年实现四次会晤",
+      "习近平圆满结束出席二十国集团领导人第二十一次峰会"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-17 的报道：http://politics.people.com.cn/n1/2026/1217/c1024-40852765.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-17 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平圆满结束出席二十国集团领导人第二十一次峰会",
+      "运筹帷幄谋大势 自信从容显担当",
+      "一次具有承前启后重要意义的会晤",
+      "为中美关系这艘大船领好航、掌好舵"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-12-16 的报道：https://www.news.cn/politics/leaders/20261216/e2766f8833214a2ea59590e2dea3955b/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Highlights of G20 Miami Summit** 其中的 “summit” 最接近的意思是（　）",
+     "options": [
+      "回收利用的",
+      "峰会",
+      "住房",
+      "经济"
+     ],
+     "answer": 1,
+     "analysis": "“summit” 在新闻中意为「峰会」。原文：https://www.chinadaily.com.cn/a/202612/17/WS6b2320e5e4b03ebf851a2be8.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Energy security, innovation emphasized** 其中的 “energy” 最接近的意思是（　）",
+     "options": [
+      "卫星",
+      "合作",
+      "能源",
+      "对外开放"
+     ],
+     "answer": 2,
+     "analysis": "“energy” 在新闻中意为「能源」。原文：https://www.chinadaily.com.cn/a/202612/16/WS6b22ad69e4b03ebf851a2b5c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Strengthening of Sino-Dutch economic ties urged** 其中的 “economic” 最接近的意思是（　）",
+     "options": [
+      "城市的",
+      "经济的",
+      "人才",
+      "贫困"
+     ],
+     "answer": 1,
+     "analysis": "“economic” 在新闻中意为「经济的」。原文：https://www.chinadaily.com.cn/a/202612/17/WS6b2323f1e4b03ebf851a2bf2.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Xi leaves Miami after G20 summit** 其中的 “summit” 最接近的意思是（　）",
+     "options": [
+      "铁路",
+      "改革",
+      "创新",
+      "峰会"
+     ],
+     "answer": 3,
+     "analysis": "“summit” 在新闻中意为「峰会」。原文：https://www.chinadaily.com.cn/a/202612/16/WS6b22a861e4b03ebf851a2b50.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Head-of-state diplomacy provides new strategic guidance for Sino-US relations** 其中的 “diplomacy” 最接近的意思是（　）",
+     "options": [
+      "电影",
+      "外交",
+      "研究",
+      "铁路"
+     ],
+     "answer": 1,
+     "analysis": "“diplomacy” 在新闻中意为「外交」。原文：https://www.chinadaily.com.cn/a/202612/16/WS6b22936fe4b03ebf851a2b3d.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**G20 cooperation key to global economy** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "合作",
+      "航天器",
+      "遗产",
+      "住房"
+     ],
+     "answer": 0,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/17/WS6b2313dbe4b03ebf851a2bb0.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China-US cooperation key to easing global trade tensions, says expert** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "合作",
+      "进口",
+      "奖牌",
+      "文化遗产"
+     ],
+     "answer": 0,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/16/WS6b228761e4b03ebf851a2b28.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Ancient Chinese bronzes illuminate Naples museum** 其中的 “museum” 最接近的意思是（　）",
+     "options": [
+      "基础设施",
+      "航运",
+      "博物馆",
+      "卫星"
+     ],
+     "answer": 2,
+     "analysis": "“museum” 在新闻中意为「博物馆」。原文：https://www.chinadaily.com.cn/a/202612/17/WS6b231de7e4b03ebf851a2bde.html"
     }
    }
   ]
