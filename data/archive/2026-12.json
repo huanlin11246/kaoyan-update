@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 习近平同美国总统特朗普举行会晤（2026-12-16）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 11月经济数据出炉，如何看待当前经济运行态势（2026-12-16）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 我国科研团队实现无人干预“太空养鱼”（2026-12-16）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 旅韩大熊猫“睿宝”“辉宝”平安回国（2026-12-16）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 当地时间12月15日晚，国家主席习近平在迈阿密同美国总统特朗普举行会晤（2026-12-16）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 习近平同美国总统特朗普举行会晤（2026-12-16）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：energy（能源）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：cooperation（合作）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：economy（经济）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 习近平会见巴西总统卢拉（2026-12-16）"
    },
    {
@@ -37,23 +81,7 @@
    },
    {
     "subject": "英语",
-    "text": "新闻词义：cooperation（合作）"
-   },
-   {
-    "subject": "英语",
-    "text": "新闻词义：energy（能源）"
-   },
-   {
-    "subject": "英语",
     "text": "新闻词义：exhibition（展览）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    }
   ],
   "items": [
@@ -669,6 +697,345 @@
       "9.33"
      ],
      "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=10-\\dfrac{4^{2}}{18+6}\\)。"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据求是网 2026-12-16 报道：习近平同美国总统特朗普举行会晤。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-16 由求是网公开发布。原文：http://www.qstheory.cn/20261216/2a8075ff7ee448f994e547dce1806911/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据人民网 2026-12-16 报道：11月经济数据出炉，如何看待当前经济运行态势。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-16 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261216/a30e478b19f04ab1a74b49e94d6f74fe/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据求是网 2026-12-16 报道：我国科研团队实现无人干预“太空养鱼”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-16 由求是网公开发布。原文：http://www.qstheory.cn/20261216/76feff78c3d44c31ac17d8a52aa795ef/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据中国政府网 2026-12-16 报道：旅韩大熊猫“睿宝”“辉宝”平安回国。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-16 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261216/22dd8a5268574ed2811a2ded860d0bc6/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据中国共产党新闻网 2026-12-16 报道：当地时间12月15日晚，国家主席习近平在迈阿密同美国总统特朗普举行会晤。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-16 由中国共产党新闻网公开发布。原文：http://politics.people.com.cn/n1/2026/1216/c1024-40852056.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据人民网 2026-12-16 报道：习近平同美国总统特朗普举行会晤。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-16 由中国共产党新闻网公开发布，题干误标为人民网。原文：https://cpc.people.com.cn/n1/2026/1216/c435113-40852365.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据中国共产党新闻网 2026-12-16 报道：习近平继续出席二十国集团领导人第二十一次峰会。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-16 由中国共产党新闻网公开发布。原文：https://cpc.people.com.cn/n1/2026/1216/c435113-40852367.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据中国政府网 2026-12-16 报道：习近平会见巴西总统卢拉。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-16 由中国共产党新闻网公开发布，题干误标为中国政府网。原文：https://cpc.people.com.cn/n1/2026/1216/c435113-40852366.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据人民网 2026-12-16 报道：习近平出席美国总统特朗普举行的晚宴。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-16 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1216/c1024-40852542.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据人民网 2026-12-16 报道：习近平出席美国总统特朗普举行的晚宴。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-16 由人民网公开发布。原文：http://pic.people.com.cn/n1/2026/1216/c426981-40852561.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据人民网 2026-12-16 报道：习近平会见巴西总统卢拉。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-16 由人民网公开发布。原文：http://pic.people.com.cn/n1/2026/1216/c426981-40852054.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据中国政府网 2026-12-16 报道：习近平会见巴西总统卢拉。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-16 由人民网公开发布，题干误标为中国政府网。原文：http://politics.people.com.cn/n1/2026/1216/c1024-40852043.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据新华网 2026-12-16 报道：三个“始终有利于”为智能技术发展明方向。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-16 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261216/b1af5e0e0bb343bbb8ad3bc66f2b53ef/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据人民网 2026-12-16 报道：习近平出席美国总统特朗普举行的晚宴。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-16 由新华网公开发布，题干误标为人民网。原文：https://www.news.cn/politics/leaders/20261216/50f9462a86504c128d80f0ba372ed78c/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据新华网 2026-12-16 报道：中国经济面面观丨解读中央经济工作会议：新动能“新”在哪。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-16 由新华网公开发布。原文：https://www.news.cn/fortune/20261216/3754ea72bc6a455f8d334f67ea2ff419/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据中国政府网 2026-12-16 报道：“新华语典”亮相2026中国新媒体技术展。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-16 由新华网公开发布，题干误标为中国政府网。原文：https://www.news.cn/politics/20261216/ac0757afdf284bf0b544dc1b9a47a923/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-16 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平同美国总统特朗普举行会晤",
+      "11月经济数据出炉，如何看待当前经济运行态势",
+      "我国科研团队实现无人干预“太空养鱼”",
+      "旅韩大熊猫“睿宝”“辉宝”平安回国"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-16 的报道：http://www.qstheory.cn/20261216/2a8075ff7ee448f994e547dce1806911/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-16 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "旅韩大熊猫“睿宝”“辉宝”平安回国",
+      "当地时间12月15日晚，国家主席习近平在迈阿密同美国总统特朗普举行会晤",
+      "习近平同美国总统特朗普举行会晤",
+      "习近平继续出席二十国集团领导人第二十一次峰会"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 中国共产党新闻网 2026-12-16 的报道：https://cpc.people.com.cn/n1/2026/1216/c435113-40852367.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-16 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平继续出席二十国集团领导人第二十一次峰会",
+      "习近平会见巴西总统卢拉",
+      "习近平出席美国总统特朗普举行的晚宴",
+      "习近平出席美国总统特朗普举行的晚宴"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 人民网 2026-12-16 的报道：http://politics.people.com.cn/n1/2026/1216/c1024-40852542.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-16 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平出席美国总统特朗普举行的晚宴",
+      "习近平会见巴西总统卢拉",
+      "习近平会见巴西总统卢拉",
+      "三个“始终有利于”为智能技术发展明方向"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 人民网 2026-12-16 的报道：http://pic.people.com.cn/n1/2026/1216/c426981-40852054.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-16 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "三个“始终有利于”为智能技术发展明方向",
+      "习近平出席美国总统特朗普举行的晚宴",
+      "中国经济面面观丨解读中央经济工作会议：新动能“新”在哪",
+      "“新华语典”亮相2026中国新媒体技术展"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 新华网 2026-12-16 的报道：https://www.news.cn/politics/leaders/20261216/b1af5e0e0bb343bbb8ad3bc66f2b53ef/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Xi highlights energy security, innovation** 其中的 “energy” 最接近的意思是（　）",
+     "options": [
+      "外交",
+      "能源",
+      "合作",
+      "航运"
+     ],
+     "answer": 1,
+     "analysis": "“energy” 在新闻中意为「能源」。原文：https://www.chinadaily.com.cn/a/202612/16/WS6b221771e4b03ebf851a29bd.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**As the China-US AI race intensifies, can cooperation keep AI in check?** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "经济的",
+      "合作",
+      "能源",
+      "外交"
+     ],
+     "answer": 1,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/16/WS6b220f80e4b03ebf851a29a6.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**'Silver economy' surges, raising calls for price guidance** 其中的 “economy” 最接近的意思是（　）",
+     "options": [
+      "经济",
+      "可再生的",
+      "城市的",
+      "农村的"
+     ],
+     "answer": 0,
+     "analysis": "“economy” 在新闻中意为「经济」。原文：https://www.chinadaily.com.cn/a/202612/16/WS6b21e3bae4b03ebf851a27ce.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Low-altitude economy eyes path to take off** 其中的 “economy” 最接近的意思是（　）",
+     "options": [
+      "基础设施",
+      "艺术",
+      "经济",
+      "市场"
+     ],
+     "answer": 2,
+     "analysis": "“economy” 在新闻中意为「经济」。原文：https://www.chinadaily.com.cn/a/202612/16/WS6b21e822e4b03ebf851a281d.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Bond market to bolster industrial upgrade, innovation** 其中的 “market” 最接近的意思是（　）",
+     "options": [
+      "污染",
+      "市场",
+      "疫苗",
+      "就业"
+     ],
+     "answer": 1,
+     "analysis": "“market” 在新闻中意为「市场」。原文：https://www.chinadaily.com.cn/a/202612/16/WS6b21efe3e4b03ebf851a28b8.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Agriculture getting smarter: Expo shows latest gear** 其中的 “agriculture” 最接近的意思是（　）",
+     "options": [
+      "农业",
+      "废弃物",
+      "污染",
+      "旅客"
+     ],
+     "answer": 0,
+     "analysis": "“agriculture” 在新闻中意为「农业」。原文：https://www.chinadaily.com.cn/a/202612/16/WS6b21fce6e4b03ebf851a2943.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Private sector eyes ASEAN services trade expansion** 其中的 “trade” 最接近的意思是（　）",
+     "options": [
+      "气候",
+      "丰收",
+      "贸易",
+      "铁路"
+     ],
+     "answer": 2,
+     "analysis": "“trade” 在新闻中意为「贸易」。原文：https://www.chinadaily.com.cn/a/202612/16/WS6b21f0c7e4b03ebf851a28d3.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Xiamen film industry turns into growth spotlight** 其中的 “film” 最接近的意思是（　）",
+     "options": [
+      "太空舱",
+      "电影",
+      "人才",
+      "文化遗产"
+     ],
+     "answer": 1,
+     "analysis": "“film” 在新闻中意为「电影」。原文：https://www.chinadaily.com.cn/a/202612/16/WS6b21f971e4b03ebf851a2918.html"
     }
    }
   ]
