@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 习近平对高校思想政治工作作出重要指示（2026-12-16）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电（2026-12-16）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平出席美国总统特朗普举行的晚宴（2026-12-16）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 今冬全国用电负荷首创冬季新高（2026-12-16）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 习近平出席美国总统特朗普举行的晚宴（2026-12-16）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 习近平会见法国总统马克龙、（2026-12-16）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：summit（峰会）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：railway（铁路）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：cooperation（合作）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 习近平同美国总统特朗普举行会晤（2026-12-16）"
    },
    {
@@ -41,19 +85,7 @@
    },
    {
     "subject": "英语",
-    "text": "新闻词义：cooperation（合作）"
-   },
-   {
-    "subject": "英语",
     "text": "新闻词义：economy（经济）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    },
    {
     "subject": "政治",
@@ -1036,6 +1068,303 @@
      ],
      "answer": 1,
      "analysis": "“film” 在新闻中意为「电影」。原文：https://www.chinadaily.com.cn/a/202612/16/WS6b21f971e4b03ebf851a2918.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据求是网 2026-12-16 报道：习近平对高校思想政治工作作出重要指示。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-16 由求是网公开发布。原文：http://www.qstheory.cn/20261216/644e2ff2c8794584a8ddbd9f8881e160/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据人民网 2026-12-16 报道：习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-16 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261216/027d6ecb83db4f32a99b4e02f38fb066/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据求是网 2026-12-16 报道：习近平出席美国总统特朗普举行的晚宴。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-16 由求是网公开发布。原文：http://www.qstheory.cn/20261216/3579ebdf17ec4c8da9ab47b4dd4fa6d4/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据中国政府网 2026-12-16 报道：今冬全国用电负荷首创冬季新高。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-16 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261216/fb31a4a55ded4be0b52773554c5d5353/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据中国共产党新闻网 2026-12-16 报道：习近平出席美国总统特朗普举行的晚宴。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-16 由中国共产党新闻网公开发布。原文：https://cpc.people.com.cn/n1/2026/1216/c435113-40852571.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据新华网 2026-12-16 报道：习近平会见法国总统马克龙、。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-16 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1216/c1024-40852059.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据人民网 2026-12-16 报道：习近平主席把脉全球经济\"肌体\"健康。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-16 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1216/c461001-40852552.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据求是网 2026-12-16 报道：迈阿密之行展现大国担当。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-16 由人民网公开发布，题干误标为求是网。原文：http://politics.people.com.cn/n1/2026/1216/c461001-40852550.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据人民网 2026-12-16 报道：习近平主席在G20峰会深刻阐释\"中国机遇\"。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-16 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1216/c461001-40852719.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据新华网 2026-12-16 报道：我国成功发射中国移动03星、泰景六号卫星。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-16 由新华网公开发布。原文：https://www.news.cn/tech/20261216/8dddb4c1d6904f32bdb48fa01afb8b4e/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据新华网 2026-12-16 报道：震后第三天，校园又响起读书声。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-16 由新华网公开发布。原文：https://www.news.cn/local/20261216/cfe0a95c2b7f4dcaaa8d3a1a583814ea/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 16 日）据求是网 2026-12-16 报道：来了，长春丨这里的冬天这样逛。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-16 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/local/20261216/edcbfa2dd16b4ea6ad7d318331348f4c/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 5 日）据新华网 2026-12-05 报道：光羽芯辰周强：芯片铺路、端云协同 发挥AI生产力。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-05 由新华网公开发布。原文：http://sh.news.cn/20261205/582ac0c971304480ba3148c71f1dc1b9/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-16 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平对高校思想政治工作作出重要指示",
+      "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电",
+      "习近平出席美国总统特朗普举行的晚宴",
+      "今冬全国用电负荷首创冬季新高"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-16 的报道：http://www.qstheory.cn/20261216/644e2ff2c8794584a8ddbd9f8881e160/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-16 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "今冬全国用电负荷首创冬季新高",
+      "习近平出席美国总统特朗普举行的晚宴",
+      "习近平会见法国总统马克龙、",
+      "习近平主席把脉全球经济\"肌体\"健康"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-16 的报道：http://politics.people.com.cn/n1/2026/1216/c461001-40852552.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-16 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平主席把脉全球经济\"肌体\"健康",
+      "迈阿密之行展现大国担当",
+      "习近平主席在G20峰会深刻阐释\"中国机遇\"",
+      "我国成功发射中国移动03星、泰景六号卫星"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 人民网 2026-12-16 的报道：http://politics.people.com.cn/n1/2026/1216/c461001-40852719.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-16 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "我国成功发射中国移动03星、泰景六号卫星",
+      "震后第三天，校园又响起读书声",
+      "来了，长春丨这里的冬天这样逛",
+      "光羽芯辰周强：芯片铺路、端云协同 发挥AI生产力"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 新华网 2026-12-16 的报道：https://www.news.cn/local/20261216/cfe0a95c2b7f4dcaaa8d3a1a583814ea/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Ten years after G20 Summit, Hangzhou has reinvented itself as innovation hub** 其中的 “summit” 最接近的意思是（　）",
+     "options": [
+      "半导体",
+      "峰会",
+      "国防",
+      "人才"
+     ],
+     "answer": 1,
+     "analysis": "“summit” 在新闻中意为「峰会」。原文：https://www.chinadaily.com.cn/a/202612/16/WS6b2247e8e4b03ebf851a2a67.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Chongqing-Wanzhou high-speed railway begins trial runs** 其中的 “railway” 最接近的意思是（　）",
+     "options": [
+      "汽车",
+      "铁路",
+      "疫苗",
+      "创新"
+     ],
+     "answer": 1,
+     "analysis": "“railway” 在新闻中意为「铁路」。原文：https://www.chinadaily.com.cn/a/202612/16/WS6b223b66e4b03ebf851a2a37.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Mainland urges cross-Strait cooperation to address Taiwan's economic challenges** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "改革",
+      "购物",
+      "合作",
+      "公民的"
+     ],
+     "answer": 2,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/16/WS6b223a0de4b03ebf851a2a2c.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China's innovation fuels global economic growth** 其中的 “innovation” 最接近的意思是（　）",
+     "options": [
+      "创新",
+      "公民的",
+      "监管",
+      "农业"
+     ],
+     "answer": 0,
+     "analysis": "“innovation” 在新闻中意为「创新」。原文：https://www.chinadaily.com.cn/a/202612/16/WS6b21ec39e4b03ebf851a286e.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**From energy security to innovation, cooperation matters for the world: China Daily editorial** 其中的 “energy” 最接近的意思是（　）",
+     "options": [
+      "展览",
+      "博物馆",
+      "能源",
+      "选举"
+     ],
+     "answer": 2,
+     "analysis": "“energy” 在新闻中意为「能源」。原文：https://www.chinadaily.com.cn/a/202612/16/WS6b220adfe4b03ebf851a2994.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China optimizes irrigation to boost grain output amid water challenges** 其中的 “grain” 最接近的意思是（　）",
+     "options": [
+      "粮食",
+      "改革",
+      "协议",
+      "废弃物"
+     ],
+     "answer": 0,
+     "analysis": "“grain” 在新闻中意为「粮食」。原文：https://www.chinadaily.com.cn/a/202612/16/WS6b224b94e4b03ebf851a2a7e.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China issues regulation on identification, rectification of work safety hazards** 其中的 “regulation” 最接近的意思是（　）",
+     "options": [
+      "艺术",
+      "监管",
+      "绿色的",
+      "奖牌"
+     ],
+     "answer": 1,
+     "analysis": "“regulation” 在新闻中意为「监管」。原文：https://www.chinadaily.com.cn/a/202612/16/WS6b21e5d8e4b03ebf851a27fb.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Doral Declaration released at G20 Miami Summit** 其中的 “summit” 最接近的意思是（　）",
+     "options": [
+      "峰会",
+      "税收",
+      "立法",
+      "航空"
+     ],
+     "answer": 0,
+     "analysis": "“summit” 在新闻中意为「峰会」。原文：https://www.chinadaily.com.cn/a/202612/16/WS6b21eec6e4b03ebf851a28a0.html"
     }
    }
   ]
