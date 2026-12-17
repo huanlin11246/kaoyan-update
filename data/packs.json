@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 习近平结束出席二十国集团领导人第二十一次峰会回到北京（2026-12-17）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 前11个月我国职工医保费收入同比增长6.9%（2026-12-17）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 我国科研团队刷新超导转变温度纪录（2026-12-17）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 安理会举行联合国秘书长遴选第十一轮意向性投票（2026-12-17）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 习近平结束出席二十国集团领导人第二十一次峰会回到北京（2026-12-17）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 和音|为世界经济开辟更广阔的发展空间（2026-12-17）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：cooperation（合作）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：pollution（污染）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：digital（数字的）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 《习近平谈治国理政》第五卷5种民族文字版出版发行（2026-12-17）"
    },
    {
@@ -46,14 +90,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：green（绿色的）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    }
   ],
   "items": [
@@ -694,6 +730,279 @@
       "13.30"
      ],
      "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=14-\\dfrac{4^{2}}{14+9}\\)。"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 17 日）据求是网 2026-12-17 报道：习近平结束出席二十国集团领导人第二十一次峰会回到北京。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-17 由求是网公开发布。原文：http://www.qstheory.cn/20261217/960961841ff44527b00fe9440f791f06/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 17 日）据人民网 2026-12-17 报道：前11个月我国职工医保费收入同比增长6.9%。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-17 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261217/65a3fe4b25324dbc8ae194e790cfa03e/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 17 日）据求是网 2026-12-17 报道：我国科研团队刷新超导转变温度纪录。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-17 由求是网公开发布。原文：http://www.qstheory.cn/20261217/4887e7d443324d7f94ee1b2cbff00440/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 17 日）据中国政府网 2026-12-17 报道：安理会举行联合国秘书长遴选第十一轮意向性投票。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-17 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261217/6fec1251d56149f8977ab471b1dd17a3/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 17 日）据人民网 2026-12-17 报道：习近平结束出席二十国集团领导人第二十一次峰会回到北京。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-17 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1217/c1024-40853301.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 17 日）据新华网 2026-12-17 报道：和音|为世界经济开辟更广阔的发展空间。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-17 由人民网公开发布，题干误标为新华网。原文：http://opinion.people.com.cn/n1/2026/1217/c461529-40852773.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 17 日）据人民网 2026-12-17 报道：望海楼|体现在全球治理中的大国担当。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-17 由人民网公开发布。原文：http://opinion.people.com.cn/n1/2026/1217/c461529-40852756.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 17 日）据求是网 2026-12-17 报道：锚定共享富足愿景 引领全球能源合作。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-17 由人民网公开发布，题干误标为求是网。原文：http://politics.people.com.cn/n1/2026/1217/c461001-40852751.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 17 日）据新华网 2026-12-17 报道：视频画报丨习近平主席的G20峰会时间。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-17 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261217/963a416030c0492784e65ccbe6ab2605/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 17 日）据新华网 2026-12-17 报道：微视频丨千里沃野 向“新”而生。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-17 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261217/3ebbb02b5e3d404ab35fa1bdb3bc0521/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 17 日）据新华网 2026-12-17 报道：“三农”发展新图景丨沃野“耕”新好“丰”景。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-17 由新华网公开发布。原文：https://www.news.cn/politics/20261217/5dc969ff54e64ce9a2f70a855e2b87ee/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 17 日）据求是网 2026-12-17 报道：“无目的地海上游”出入境领域配套政策在天津落地。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-17 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/local/20261217/dceb37ba6aa24ad9aa6489aecceb7a64/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-17 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平结束出席二十国集团领导人第二十一次峰会回到北京",
+      "前11个月我国职工医保费收入同比增长6.9%",
+      "我国科研团队刷新超导转变温度纪录",
+      "安理会举行联合国秘书长遴选第十一轮意向性投票"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-17 的报道：http://www.qstheory.cn/20261217/960961841ff44527b00fe9440f791f06/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-17 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "安理会举行联合国秘书长遴选第十一轮意向性投票",
+      "习近平结束出席二十国集团领导人第二十一次峰会回到北京",
+      "和音|为世界经济开辟更广阔的发展空间",
+      "望海楼|体现在全球治理中的大国担当"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-17 的报道：http://opinion.people.com.cn/n1/2026/1217/c461529-40852756.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-17 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "望海楼|体现在全球治理中的大国担当",
+      "锚定共享富足愿景 引领全球能源合作",
+      "视频画报丨习近平主席的G20峰会时间",
+      "微视频丨千里沃野 向“新”而生"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-12-17 的报道：https://www.news.cn/politics/leaders/20261217/963a416030c0492784e65ccbe6ab2605/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Shanghai, Taipei sign cooperation agreements at annual city forum** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "基础设施",
+      "对外开放",
+      "合作",
+      "汽车"
+     ],
+     "answer": 2,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/17/WS6b238081e4b03ebf851a2e39.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China cuts mobile source air pollution by 22% amid 26% vehicle surge** 其中的 “pollution” 最接近的意思是（　）",
+     "options": [
+      "汽车",
+      "安全",
+      "污染",
+      "粮食"
+     ],
+     "answer": 2,
+     "analysis": "“pollution” 在新闻中意为「污染」。原文：https://www.chinadaily.com.cn/a/202612/17/WS6b236435e4b03ebf851a2dee.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Individual robots to get unique digital identities** 其中的 “digital” 最接近的意思是（　）",
+     "options": [
+      "数字的",
+      "丰收",
+      "半导体",
+      "航空"
+     ],
+     "answer": 0,
+     "analysis": "“digital” 在新闻中意为「数字的」。原文：https://www.chinadaily.com.cn/a/202612/17/WS6b239d8ce4b03ebf851a2ea2.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China, US to work for further extension of joint arrangements from Kuala Lumpur economic, trade consultations** 其中的 “economic” 最接近的意思是（　）",
+     "options": [
+      "公民的",
+      "合作",
+      "经济的",
+      "航空"
+     ],
+     "answer": 2,
+     "analysis": "“economic” 在新闻中意为「经济的」。原文：https://www.chinadaily.com.cn/a/202612/17/WS6b239456e4b03ebf851a2e88.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Third China-Central Asia Summit to be held in China next year** 其中的 “summit” 最接近的意思是（　）",
+     "options": [
+      "峰会",
+      "回收利用的",
+      "市场",
+      "监管"
+     ],
+     "answer": 0,
+     "analysis": "“summit” 在新闻中意为「峰会」。原文：https://www.chinadaily.com.cn/a/202612/17/WS6b23949ae4b03ebf851a2e8c.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China tightens exam security for 2027 postgraduate exams** 其中的 “exam” 最接近的意思是（　）",
+     "options": [
+      "电影",
+      "考试",
+      "医疗保健",
+      "能源"
+     ],
+     "answer": 1,
+     "analysis": "“exam” 在新闻中意为「考试」。原文：https://www.chinadaily.com.cn/a/202612/17/WS6b23a3a3e4b03ebf851a2eb3.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**UN Security Council holds 11th straw poll on secretary-general candidates** 其中的 “security” 最接近的意思是（　）",
+     "options": [
+      "安全",
+      "展览",
+      "技术",
+      "粮食"
+     ],
+     "answer": 0,
+     "analysis": "“security” 在新闻中意为「安全」。原文：https://www.chinadaily.com.cn/a/202612/17/WS6b23349be4b03ebf851a2c10.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**US firm banks on local innovation** 其中的 “innovation” 最接近的意思是（　）",
+     "options": [
+      "文化遗产",
+      "博物馆",
+      "文化",
+      "创新"
+     ],
+     "answer": 3,
+     "analysis": "“innovation” 在新闻中意为「创新」。原文：https://www.chinadaily.com.cn/a/202612/17/WS6b2333e2e4b03ebf851a2c08.html"
     }
    }
   ]
