@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 以更大力度稳定就业（2026-12-17）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 管好每滴水 润活千年瓷（2026-12-17）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 当前全球气候治理的困境（2026-12-14）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 全球气候治理的曲折历程（2026-12-14）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 创新合作推动发展 完善治理促进共赢（2026-12-17）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 习主席的外交故事:一本书,一座桥（2026-12-17）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：economic（经济的）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：cooperation（合作）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：tariff（关税）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 习近平结束出席二十国集团领导人第二十一次峰会回到北京（2026-12-17）"
    },
    {
@@ -37,23 +81,11 @@
    },
    {
     "subject": "英语",
-    "text": "新闻词义：cooperation（合作）"
-   },
-   {
-    "subject": "英语",
     "text": "新闻词义：pollution（污染）"
    },
    {
     "subject": "英语",
     "text": "新闻词义：digital（数字的）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    },
    {
     "subject": "政治",
@@ -1003,6 +1035,279 @@
      ],
      "answer": 3,
      "analysis": "“innovation” 在新闻中意为「创新」。原文：https://www.chinadaily.com.cn/a/202612/17/WS6b2333e2e4b03ebf851a2c08.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 17 日）据求是网 2026-12-17 报道：以更大力度稳定就业。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-17 由求是网公开发布。原文：http://www.qstheory.cn/20261217/2fcf6d042e4b4d66bc6ad960ffe54e84/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 17 日）据人民网 2026-12-17 报道：管好每滴水 润活千年瓷。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-17 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261217/6e02e257fee9472ba6a719dd19c84f85/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据求是网 2026-12-14 报道：当前全球气候治理的困境。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-14 由求是网公开发布。原文：http://www.qstheory.cn/20261214/623c431e1557499a979ea83bd1279336/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据中国政府网 2026-12-14 报道：全球气候治理的曲折历程。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-14 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261214/e607b963ad12430cbacb96def1b0de0c/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 17 日）据人民网 2026-12-17 报道：创新合作推动发展 完善治理促进共赢。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-17 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1217/c461001-40852753.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 17 日）据新华网 2026-12-17 报道：习主席的外交故事:一本书,一座桥。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-17 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1217/c461001-40852759.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 18 日）据人民网 2026-12-18 报道：结束出席二十国集团领导人第二十一次峰会 习近平回到北京。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-18 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1218/c1024-40853429.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 18 日）据求是网 2026-12-18 报道：共商全球治理 共谋发展合作。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-18 由人民网公开发布，题干误标为求是网。原文：http://world.people.com.cn/n1/2026/1218/c1002-40853436.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 17 日）据新华网 2026-12-17 报道：总书记为建设现代化产业体系提供科学指引。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-17 由新华网公开发布。原文：https://www.news.cn/politics/xxjxs/20261217/8bb9bc2e774c45af984b54bc9b29219b/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 18 日）据新华网 2026-12-18 报道：东北冰雪经济全产业链发展观察。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-18 由新华网公开发布。原文：https://www.news.cn/politics/20261218/56b21fe27e2148328075f8b75fc69ff1/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 17 日）据新华网 2026-12-17 报道：权威数读丨封关一年，海南自贸港交出“数字答卷”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-17 由新华网公开发布。原文：https://www.news.cn/local/20261217/3bc074a06c1e47bf8c03779315a1f018/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 17 日）据求是网 2026-12-17 报道：会宁地震灾区受灾群众陆续搬入安置房。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-17 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/photo/20261217/f89540c70de3476a89213765fde4a7b7/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-17 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "以更大力度稳定就业",
+      "管好每滴水 润活千年瓷",
+      "当前全球气候治理的困境",
+      "全球气候治理的曲折历程"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-17 的报道：http://www.qstheory.cn/20261217/2fcf6d042e4b4d66bc6ad960ffe54e84/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-14 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "全球气候治理的曲折历程",
+      "创新合作推动发展 完善治理促进共赢",
+      "习主席的外交故事:一本书,一座桥",
+      "结束出席二十国集团领导人第二十一次峰会 习近平回到北京"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-18 的报道：http://politics.people.com.cn/n1/2026/1218/c1024-40853429.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-18 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "结束出席二十国集团领导人第二十一次峰会 习近平回到北京",
+      "共商全球治理 共谋发展合作",
+      "总书记为建设现代化产业体系提供科学指引",
+      "东北冰雪经济全产业链发展观察"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-12-17 的报道：https://www.news.cn/politics/xxjxs/20261217/8bb9bc2e774c45af984b54bc9b29219b/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Experts laud Xi's economic message at G20** 其中的 “economic” 最接近的意思是（　）",
+     "options": [
+      "出口",
+      "金融",
+      "经济的",
+      "农业"
+     ],
+     "answer": 2,
+     "analysis": "“economic” 在新闻中意为「经济的」。原文：https://www.chinadaily.com.cn/a/202612/18/WS6b247450e4b03ebf851a2f82.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Cooperation way to resolve chip frictions: China Daily editorial** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "数字的",
+      "合作",
+      "污染",
+      "研究"
+     ],
+     "answer": 1,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/17/WS6b23debae4b03ebf851a2f35.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Beijing, Washington work to further extend tariff truce** 其中的 “tariff” 最接近的意思是（　）",
+     "options": [
+      "关税",
+      "博物馆",
+      "能源",
+      "奥运的"
+     ],
+     "answer": 0,
+     "analysis": "“tariff” 在新闻中意为「关税」。原文：https://www.chinadaily.com.cn/a/202612/18/WS6b247589e4b03ebf851a2f8c.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Fresh steps to enhance security in space** 其中的 “security” 最接近的意思是（　）",
+     "options": [
+      "安全",
+      "国防",
+      "教练",
+      "旅客"
+     ],
+     "answer": 0,
+     "analysis": "“security” 在新闻中意为「安全」。原文：https://www.chinadaily.com.cn/a/202612/17/WS6b23feefe4b03ebf851a2f47.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**IShowSpeed visits Chongqing Huguang Guild Hall, experiences local culture** 其中的 “culture” 最接近的意思是（　）",
+     "options": [
+      "文化",
+      "奥运的",
+      "环境",
+      "粮食"
+     ],
+     "answer": 0,
+     "analysis": "“culture” 在新闻中意为「文化」。原文：https://www.chinadaily.com.cn/a/202612/17/WS6b238f23e4b03ebf851a2e7b.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**German expert stresses on EU-China dialogue for growing cooperation** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "教育",
+      "航运",
+      "研究",
+      "合作"
+     ],
+     "answer": 3,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/17/WS6b237d60e4b03ebf851a2e2e.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Glowing kapok bloom turns Guangzhou into a canvas of light and culture** 其中的 “culture” 最接近的意思是（　）",
+     "options": [
+      "文化",
+      "市场",
+      "选举",
+      "消费"
+     ],
+     "answer": 0,
+     "analysis": "“culture” 在新闻中意为「文化」。原文：https://www.chinadaily.com.cn/a/202612/17/WS6b238e91e4b03ebf851a2e71.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Wuxi, UK explore deeper cooperation** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "合作",
+      "教育",
+      "医疗保健",
+      "人口"
+     ],
+     "answer": 0,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/17/WS6b23a876e4b03ebf851a2eee.html"
     }
    }
   ]
