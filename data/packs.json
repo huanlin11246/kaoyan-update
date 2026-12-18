@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 中央军委主席习近平签署命令 发布《军队卫生条例》（2026-12-18）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 中央军委主席习近平签署命令 发布《中外联合军事训练条例》（2026-12-18）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期（2026-12-18）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 日本民间团体反对政府修订“安保三文件”扩张军备（2026-12-18）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 《军队卫生条例》（2026-12-18）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 《中外联合军事训练条例》发布（2026-12-18）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：rural（农村的）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：energy（能源）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：economic（经济的）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示（2026-12-18）"
    },
    {
@@ -41,19 +85,7 @@
    },
    {
     "subject": "英语",
-    "text": "新闻词义：rural（农村的）"
-   },
-   {
-    "subject": "英语",
     "text": "新闻词义：healthcare（医疗保健）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    }
   ],
   "items": [
@@ -669,6 +701,279 @@
       "11.59"
      ],
      "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=12-\\dfrac{3^{2}}{17+5}\\)。"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 18 日）据求是网 2026-12-18 报道：中央军委主席习近平签署命令 发布《军队卫生条例》。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-18 由求是网公开发布。原文：http://www.qstheory.cn/20261218/772ca5fccd884aa5a6d000fc55b98d85/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 18 日）据人民网 2026-12-18 报道：中央军委主席习近平签署命令 发布《中外联合军事训练条例》。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-18 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261218/9e1032e34caa40ec9b3814e2ed7353fb/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 18 日）据求是网 2026-12-18 报道：商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-18 由求是网公开发布。原文：http://www.qstheory.cn/20261218/9fb68cf2a32b4c7ebf0225a31c8f0d36/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 18 日）据中国政府网 2026-12-18 报道：日本民间团体反对政府修订“安保三文件”扩张军备。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-18 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261218/631e7523be1545fcb395d21d1c34be2f/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 18 日）据人民网 2026-12-18 报道：《军队卫生条例》。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-18 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1218/c1024-40854064.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 18 日）据新华网 2026-12-18 报道：《中外联合军事训练条例》发布。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-18 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1218/c1024-40854065.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 18 日）据人民网 2026-12-18 报道：李强主持召开国务院常务会议。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-18 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1218/c1024-40854088.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 18 日）据求是网 2026-12-18 报道：王沪宁主持召开全国政协主席会议。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-18 由人民网公开发布，题干误标为求是网。原文：http://politics.people.com.cn/n1/2026/1218/c1024-40854075.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 18 日）据新华网 2026-12-18 报道：海南自贸港封关一年：封关展新程 开放向未来。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-18 由新华网公开发布。原文：https://www.news.cn/20261218/fcea49578e4c4214954fa30f17cad4ed/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 18 日）据新华网 2026-12-18 报道：智神星一号可重复使用火箭垂直起降技术验证飞行试验圆满成功。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-18 由新华网公开发布。原文：https://www.news.cn/photo/20261218/9f9b7c10126941b4981f161b0cccaa51/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 18 日）据新华网 2026-12-18 报道：航空发动机的名字，藏着中国人的山河浪漫。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-18 由新华网公开发布。原文：https://www.news.cn/talking/20261218/841b30153e1b470fb594edfce262e02a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 18 日）据求是网 2026-12-18 报道：国产超大直径海底隧道盾构机“甬安号”长沙下线。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-18 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/photo/20261218/87d98255a44c4d3bbbb287bfb8c505c2/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-18 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中央军委主席习近平签署命令 发布《军队卫生条例》",
+      "中央军委主席习近平签署命令 发布《中外联合军事训练条例》",
+      "商务部：中美将落实吉隆坡经贸磋商联合安排进一步延期",
+      "日本民间团体反对政府修订“安保三文件”扩张军备"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-18 的报道：http://www.qstheory.cn/20261218/772ca5fccd884aa5a6d000fc55b98d85/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-18 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "日本民间团体反对政府修订“安保三文件”扩张军备",
+      "《军队卫生条例》",
+      "《中外联合军事训练条例》发布",
+      "李强主持召开国务院常务会议"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-18 的报道：http://politics.people.com.cn/n1/2026/1218/c1024-40854088.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-18 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "李强主持召开国务院常务会议",
+      "王沪宁主持召开全国政协主席会议",
+      "海南自贸港封关一年：封关展新程 开放向未来",
+      "智神星一号可重复使用火箭垂直起降技术验证飞行试验圆满成功"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-12-18 的报道：https://www.news.cn/20261218/fcea49578e4c4214954fa30f17cad4ed/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Can AI-assisted design bring fresh ideas to rural industries?** 其中的 “rural” 最接近的意思是（　）",
+     "options": [
+      "农业",
+      "农村的",
+      "进口",
+      "疫苗"
+     ],
+     "answer": 1,
+     "analysis": "“rural” 在新闻中意为「农村的」。原文：https://www.chinadaily.com.cn/a/202612/18/WS6b24f429e4b03ebf851a32ea.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Galactic Energy carries out flight test of reusable rocket model** 其中的 “energy” 最接近的意思是（　）",
+     "options": [
+      "协议",
+      "航天器",
+      "能源",
+      "种子"
+     ],
+     "answer": 2,
+     "analysis": "“energy” 在新闻中意为「能源」。原文：https://www.chinadaily.com.cn/a/202612/18/WS6b24e22ae4b03ebf851a328b.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**ASEAN Hong Kong Economic and Trade Center opens in Hong Kong** 其中的 “economic” 最接近的意思是（　）",
+     "options": [
+      "议会",
+      "电影",
+      "税收",
+      "经济的"
+     ],
+     "answer": 3,
+     "analysis": "“economic” 在新闻中意为「经济的」。原文：https://www.chinadaily.com.cn/a/202612/18/WS6b24a1e5e4b03ebf851a3174.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China launches first dedicated research vessel wharf in Qingdao** 其中的 “research” 最接近的意思是（　）",
+     "options": [
+      "研究",
+      "投资",
+      "考试",
+      "出口"
+     ],
+     "answer": 0,
+     "analysis": "“research” 在新闻中意为「研究」。原文：https://www.chinadaily.com.cn/a/202612/18/WS6b24bcbee4b03ebf851a31d4.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China to expand foreign aid and development cooperation in 2027** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "奥运的",
+      "安全",
+      "金融",
+      "合作"
+     ],
+     "answer": 3,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/18/WS6b24d98fe4b03ebf851a325c.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Chinese firms drive Kenya's economic, social growth: report** 其中的 “economic” 最接近的意思是（　）",
+     "options": [
+      "经济的",
+      "研究",
+      "展览",
+      "城市的"
+     ],
+     "answer": 0,
+     "analysis": "“economic” 在新闻中意为「经济的」。原文：https://www.chinadaily.com.cn/a/202612/18/WS6b249dd5e4b03ebf851a312d.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Open-source AI model to boost drug innovation** 其中的 “innovation” 最接近的意思是（　）",
+     "options": [
+      "卫星",
+      "医疗保健",
+      "创新",
+      "消费"
+     ],
+     "answer": 2,
+     "analysis": "“innovation” 在新闻中意为「创新」。原文：https://www.chinadaily.com.cn/a/202612/18/WS6b2491a2e4b03ebf851a30da.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Japan OKs revised security documents as it eyes sharp military buildup** 其中的 “security” 最接近的意思是（　）",
+     "options": [
+      "对外开放",
+      "种子",
+      "购物",
+      "安全"
+     ],
+     "answer": 3,
+     "analysis": "“security” 在新闻中意为「安全」。原文：https://www.chinadaily.com.cn/a/202612/18/WS6b24e287e4b03ebf851a328f.html"
     }
    }
   ]
