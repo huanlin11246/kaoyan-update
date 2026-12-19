@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[人民网] 一个负责任大国自信站在世界舞台中央（2026-12-20）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 大国元首外交，跨山越海再谱新篇（2026-12-19）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 不断推动农业农村现代化迈出坚实步伐（2026-12-20）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 中国为推动包容性全球发展贡献重要力量（2026-12-20）"
+   },
+   {
+    "subject": "政治",
+    "text": "[新华网] 微视频丨勇立潮头共扬帆（2026-12-19）"
+   },
+   {
+    "subject": "政治",
+    "text": "[新华网] 中国经济面面观丨解读中央经济工作会议：创新实干谋长远（2026-12-19）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：reform（改革）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：trade（贸易）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：defense（国防）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 2026年第24期《求是》杂志发表习近平总书记重要文章（2026-12-15）"
    },
    {
@@ -42,18 +86,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：cooperation（合作）"
-   },
-   {
-    "subject": "英语",
-    "text": "新闻词义：cooperation（合作）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    },
    {
     "subject": "政治",
@@ -86,10 +118,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：culture（文化）"
-   },
-   {
-    "subject": "英语",
-    "text": "新闻词义：trade（贸易）"
    }
   ],
   "items": [
@@ -937,6 +965,228 @@
      ],
      "answer": 3,
      "analysis": "“trade” 在新闻中意为「贸易」。原文：https://www.chinadaily.com.cn/a/202612/16/WS6b21cbdde4b03ebf851a2779.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 20 日）据人民网 2026-12-20 报道：一个负责任大国自信站在世界舞台中央。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-20 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1220/c461001-40854365.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 19 日）据中国政府网 2026-12-19 报道：大国元首外交，跨山越海再谱新篇。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-19 由人民网公开发布，题干误标为中国政府网。原文：http://politics.people.com.cn/n1/2026/1219/c461001-40854356.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 20 日）据人民网 2026-12-20 报道：不断推动农业农村现代化迈出坚实步伐。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-20 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1220/c461001-40854366.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 20 日）据中国共产党新闻网 2026-12-20 报道：中国为推动包容性全球发展贡献重要力量。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-20 由人民网公开发布，题干误标为中国共产党新闻网。原文：http://opinion.people.com.cn/n1/2026/1220/c461529-40854377.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 19 日）据新华网 2026-12-19 报道：微视频丨勇立潮头共扬帆。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-19 由新华网公开发布。原文：https://www.news.cn/world/20261219/409602f60a5e48b4a1e1c695a7715618/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 19 日）据中国政府网 2026-12-19 报道：中国经济面面观丨解读中央经济工作会议：创新实干谋长远。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-19 由新华网公开发布，题干误标为中国政府网。原文：https://www.news.cn/fortune/20261219/90a0a634bd3c4201842d4bce5fef5ed8/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 19 日）据新华网 2026-12-19 报道：“十五五”@你丨这个偏远山沟 为何“长出”酒店群。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-19 由新华网公开发布。原文：https://www.news.cn/fortune/20261219/d980851192f348eeb566fb84b17b95f8/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 19 日）据中国共产党新闻网 2026-12-19 报道：风雪来袭 他们以坚守护平安。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-19 由新华网公开发布，题干误标为中国共产党新闻网。原文：https://www.news.cn/photo/20261219/95bbf75a8ee64f4b9b7699e363feb0b9/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-20 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "一个负责任大国自信站在世界舞台中央",
+      "大国元首外交，跨山越海再谱新篇",
+      "不断推动农业农村现代化迈出坚实步伐",
+      "中国为推动包容性全球发展贡献重要力量"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 人民网 2026-12-20 的报道：http://politics.people.com.cn/n1/2026/1220/c461001-40854365.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-20 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中国为推动包容性全球发展贡献重要力量",
+      "微视频丨勇立潮头共扬帆",
+      "中国经济面面观丨解读中央经济工作会议：创新实干谋长远",
+      "“十五五”@你丨这个偏远山沟 为何“长出”酒店群"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 新华网 2026-12-19 的报道：https://www.news.cn/fortune/20261219/d980851192f348eeb566fb84b17b95f8/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**UN reform urged to address developing countries' concerns** 其中的 “reform” 最接近的意思是（　）",
+     "options": [
+      "投资",
+      "改革",
+      "就业",
+      "革命的"
+     ],
+     "answer": 1,
+     "analysis": "“reform” 在新闻中意为「改革」。原文：https://www.chinadaily.com.cn/a/202612/19/WS6b25d59ae4b03ebf851a347e.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Chile sees new trade horizons with China** 其中的 “trade” 最接近的意思是（　）",
+     "options": [
+      "环境",
+      "协议",
+      "电影",
+      "贸易"
+     ],
+     "answer": 3,
+     "analysis": "“trade” 在新闻中意为「贸易」。原文：https://www.chinadaily.com.cn/a/202612/19/WS6b25c85ce4b03ebf851a3466.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Japanese defense minister faces growing scrutiny over handling of GSDF officer's death** 其中的 “defense” 最接近的意思是（　）",
+     "options": [
+      "港口",
+      "国防",
+      "粮食",
+      "贫困"
+     ],
+     "answer": 1,
+     "analysis": "“defense” 在新闻中意为「国防」。原文：https://www.chinadaily.com.cn/a/202612/18/WS6b2497d6e4b03ebf851a3103.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Hainan enhances maritime safety and connectivity for free trade port development** 其中的 “trade” 最接近的意思是（　）",
+     "options": [
+      "购物",
+      "废弃物",
+      "贸易",
+      "航天员"
+     ],
+     "answer": 2,
+     "analysis": "“trade” 在新闻中意为「贸易」。原文：https://www.chinadaily.com.cn/a/202612/19/WS6b264c04e4b03ebf851a358e.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Global executive sees resilience in China's consumption potential** 其中的 “consumption” 最接近的意思是（　）",
+     "options": [
+      "半导体",
+      "碳",
+      "消费",
+      "文化"
+     ],
+     "answer": 2,
+     "analysis": "“consumption” 在新闻中意为「消费」。原文：https://www.chinadaily.com.cn/a/202612/17/WS6b237c10e4b03ebf851a2e28.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China's railway freight hits record high in November** 其中的 “railway” 最接近的意思是（　）",
+     "options": [
+      "铁路",
+      "立法",
+      "太空舱",
+      "进口"
+     ],
+     "answer": 0,
+     "analysis": "“railway” 在新闻中意为「铁路」。原文：https://www.chinadaily.com.cn/a/202612/19/WS6b264acbe4b03ebf851a358b.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Jiangxi firms urged to look beyond exports in global expansion** 其中的 “exports” 最接近的意思是（　）",
+     "options": [
+      "艺术",
+      "文化",
+      "出口",
+      "绿色的"
+     ],
+     "answer": 2,
+     "analysis": "“exports” 在新闻中意为「出口」。原文：https://www.chinadaily.com.cn/a/202612/19/WS6b2649f2e4b03ebf851a3588.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China, ASEAN advance EV standards cooperation under upgraded free trade pact** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "港口",
+      "合作",
+      "人口",
+      "奥运的"
+     ],
+     "answer": 1,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/16/WS6b225a02e4b03ebf851a2ac6.html"
     }
    }
   ]
