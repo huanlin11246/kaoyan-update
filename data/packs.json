@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 2026年第24期《求是》杂志发表习近平总书记重要文章（2026-12-15）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 钟声：继续把稳中美关系这艘大船的航向（2026-12-19）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 一见·“尊重”，G20迈阿密峰会上的中美互动（2026-12-19）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 中美元首迈阿密会晤，释放了什么信号？（2026-12-18）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 2026中美元首外交的四城印记（2026-12-17）"
+   },
+   {
+    "subject": "政治",
+    "text": "[新华网] 部署明年“三农”工作，总书记强调持续筑牢基础（2026-12-18）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：diplomacy（外交）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：cooperation（合作）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：cooperation（合作）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 我国成功发射遥感五十号05星（2026-12-19）"
    },
    {
@@ -46,14 +90,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：trade（贸易）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    }
   ],
   "items": [
@@ -670,6 +706,237 @@
       "10.67"
      ],
      "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=11-\\dfrac{3^{2}}{16+11}\\)。"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 15 日）据求是网 2026-12-15 报道：2026年第24期《求是》杂志发表习近平总书记重要文章。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-15 由求是网公开发布。原文：http://www.qstheory.cn/20261215/5d63acd965514f9eb4de2d6f7a7b06a6/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 19 日）据中国政府网 2026-12-19 报道：钟声：继续把稳中美关系这艘大船的航向。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-19 由人民网公开发布，题干误标为中国政府网。原文：http://opinion.people.com.cn/n1/2026/1219/c461529-40854151.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 19 日）据人民网 2026-12-19 报道：一见·“尊重”，G20迈阿密峰会上的中美互动。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-19 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1219/c461001-40854324.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 18 日）据中国共产党新闻网 2026-12-18 报道：中美元首迈阿密会晤，释放了什么信号？。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-18 由人民网公开发布，题干误标为中国共产党新闻网。原文：http://politics.people.com.cn/n1/2026/1218/c461001-40854104.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 17 日）据人民网 2026-12-17 报道：2026中美元首外交的四城印记。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-17 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1217/c461001-40852758.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 18 日）据中国政府网 2026-12-18 报道：部署明年“三农”工作，总书记强调持续筑牢基础。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-18 由新华网公开发布，题干误标为中国政府网。原文：https://www.news.cn/politics/leaders/20261218/1b73938ce116421d852a04a728776e5d/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 18 日）据新华网 2026-12-18 报道：交出重农爱农强农优异答卷。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-18 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261218/9e6419e9adc24ef78034f0ee9063c7a7/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 19 日）据中国共产党新闻网 2026-12-19 报道：解读中央经济工作会议：进出口增长如何延续？。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-19 由新华网公开发布，题干误标为中国共产党新闻网。原文：https://www.news.cn/fortune/20261219/d07f73c811514e429145d2d39a1a512b/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 19 日）据新华网 2026-12-19 报道：“三农”发展新图景丨产业向“新”富农家。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-19 由新华网公开发布。原文：https://www.news.cn/fortune/20261219/ebe30d93f42d4d79802e9f7a6e426675/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-15 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "2026年第24期《求是》杂志发表习近平总书记重要文章",
+      "钟声：继续把稳中美关系这艘大船的航向",
+      "一见·“尊重”，G20迈阿密峰会上的中美互动",
+      "中美元首迈阿密会晤，释放了什么信号？"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-15 的报道：http://www.qstheory.cn/20261215/5d63acd965514f9eb4de2d6f7a7b06a6/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-18 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中美元首迈阿密会晤，释放了什么信号？",
+      "2026中美元首外交的四城印记",
+      "部署明年“三农”工作，总书记强调持续筑牢基础",
+      "交出重农爱农强农优异答卷"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 新华网 2026-12-18 的报道：https://www.news.cn/politics/leaders/20261218/9e6419e9adc24ef78034f0ee9063c7a7/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Head-of-state diplomacy guides steps toward global peace and stability** 其中的 “diplomacy” 最接近的意思是（　）",
+     "options": [
+      "外交",
+      "电影",
+      "体育",
+      "博物馆"
+     ],
+     "answer": 0,
+     "analysis": "“diplomacy” 在新闻中意为「外交」。原文：https://www.chinadaily.com.cn/a/202612/19/WS6b261c6ae4b03ebf851a3560.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**World AI Cooperation Organization enters new phase of substantive operation** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "出口",
+      "铁路",
+      "种子",
+      "合作"
+     ],
+     "answer": 3,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/19/WS6b266671e4b03ebf851a3593.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Kazakhstan explores cooperation with Space Center Houston** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "汽车",
+      "现代化",
+      "监管",
+      "合作"
+     ],
+     "answer": 3,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/18/WS6b25f7d8e4b03ebf851a352f.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Kazakh researcher wins UNESCO award for AI ethics research** 其中的 “research” 最接近的意思是（　）",
+     "options": [
+      "艺术",
+      "教育",
+      "研究",
+      "铁路"
+     ],
+     "answer": 2,
+     "analysis": "“research” 在新闻中意为「研究」。原文：https://www.chinadaily.com.cn/a/202612/16/WS6b25f7f7e4b03ebf851a3531.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Economic abuse: dark debt of domestic violence** 其中的 “economic” 最接近的意思是（　）",
+     "options": [
+      "航运",
+      "安全",
+      "经济的",
+      "市场"
+     ],
+     "answer": 2,
+     "analysis": "“economic” 在新闻中意为「经济的」。原文：https://www.chinadaily.com.cn/a/202612/18/WS6b2479f1e4b03ebf851a2fb1.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Villager uses palms and fingers to capture rural beauty** 其中的 “rural” 最接近的意思是（　）",
+     "options": [
+      "省",
+      "农村的",
+      "城市的",
+      "住房"
+     ],
+     "answer": 1,
+     "analysis": "“rural” 在新闻中意为「农村的」。原文：https://www.chinadaily.com.cn/a/202612/19/WS6b26442de4b03ebf851a3582.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China carries out 64 sea trials involving 60 vessels to test new generation of digital navigation services** 其中的 “digital” 最接近的意思是（　）",
+     "options": [
+      "绿色的",
+      "省",
+      "种子",
+      "数字的"
+     ],
+     "answer": 3,
+     "analysis": "“digital” 在新闻中意为「数字的」。原文：https://www.chinadaily.com.cn/a/202612/18/WS6b2519b5e4b03ebf851a3371.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Two trade reports track investment policies** 其中的 “trade” 最接近的意思是（　）",
+     "options": [
+      "法院",
+      "政策",
+      "文化",
+      "贸易"
+     ],
+     "answer": 3,
+     "analysis": "“trade” 在新闻中意为「贸易」。原文：https://www.chinadaily.com.cn/a/202612/16/WS6b21cbdde4b03ebf851a2779.html"
     }
    }
   ]
