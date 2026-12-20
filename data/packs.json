@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 我国自研第三代“雪豹”轮式车首次登陆南极（2026-12-20）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 澳门开通首条国产大飞机C919定期商业航线（2026-12-20）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 日本新版“安保三文件”意味着什么（2026-12-20）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 如何理解\"两个更好统筹\"（2026-12-20）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 循道谋致远 三川向新生（2026-12-20）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 年终特别策划|2026,人民军队的铿锵足迹（2026-12-20）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：railway（铁路）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：heritage（文化遗产）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：defense（国防）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 今年11月全社会用电量同比增长4.3%（2026-12-20）"
    },
    {
@@ -46,14 +90,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：security（安全）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    }
   ],
   "items": [
@@ -591,6 +627,195 @@
       "11.11"
      ],
      "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=12-\\dfrac{4^{2}}{6+12}\\)。"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 20 日）据求是网 2026-12-20 报道：我国自研第三代“雪豹”轮式车首次登陆南极。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-20 由求是网公开发布。原文：http://www.qstheory.cn/20261220/ec3e5876a8024a3180c9c507b46d8ad7/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 20 日）据人民网 2026-12-20 报道：澳门开通首条国产大飞机C919定期商业航线。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-20 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261220/d71a180d3e2b4b12a1da53bf013e325c/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 20 日）据求是网 2026-12-20 报道：日本新版“安保三文件”意味着什么。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-20 由求是网公开发布。原文：http://www.qstheory.cn/20261220/40bd35afe5cb4bafb1f56a9ac4debc78/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 20 日）据中国共产党新闻网 2026-12-20 报道：如何理解\"两个更好统筹\"。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-20 由人民网公开发布，题干误标为中国共产党新闻网。原文：https://finance.people.com.cn/n1/2026/1220/c1004-40854581.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 20 日）据人民网 2026-12-20 报道：循道谋致远 三川向新生。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-20 由人民网公开发布。原文：http://henan.people.com.cn/n2/2026/1220/c351638-41784286.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 20 日）据新华网 2026-12-20 报道：年终特别策划|2026,人民军队的铿锵足迹。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-20 由人民网公开发布，题干误标为新华网。原文：http://military.people.com.cn/n1/2026/1220/c1011-40854388.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 20 日）据人民网 2026-12-20 报道：从闭塞山村到打卡地 这条路把好风景变成好生意。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-20 由人民网公开发布。原文：http://finance.people.com.cn/n1/2026/1220/c1004-40854497.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 19 日）据中国共产党新闻网 2026-12-19 报道：深入推进兴边富民行动。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-19 由新华网公开发布，题干误标为中国共产党新闻网。原文：https://www.news.cn/politics/leaders/20261219/7848c05f16454fcb87c2b705c452bdfe/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 20 日）据新华网 2026-12-20 报道：世遗焕彩 一园千面——颐和园保护性修缮续文脉。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-20 由新华网公开发布。原文：https://www.news.cn/20261220/be7176ceb8ac4a488059b3f8bef8b9cb/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 20 日）据新华网 2026-12-20 报道：冰雪新疆，“热气”腾腾。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-20 由新华网公开发布。原文：https://www.news.cn/local/20261220/5bc5899fe1e24173bf20ff9382a39267/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 20 日）据新华网 2026-12-20 报道：呼和浩特：荒滩变成“千岛湖” 市民观鸟好去处。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-20 由新华网公开发布。原文：https://www.news.cn/photo/20261220/b3c77713078d44b7971a311c1623ba51/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-20 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "我国自研第三代“雪豹”轮式车首次登陆南极",
+      "澳门开通首条国产大飞机C919定期商业航线",
+      "日本新版“安保三文件”意味着什么",
+      "如何理解\"两个更好统筹\""
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-20 的报道：http://www.qstheory.cn/20261220/ec3e5876a8024a3180c9c507b46d8ad7/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-20 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "如何理解\"两个更好统筹\"",
+      "循道谋致远 三川向新生",
+      "年终特别策划|2026,人民军队的铿锵足迹",
+      "从闭塞山村到打卡地 这条路把好风景变成好生意"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-20 的报道：http://finance.people.com.cn/n1/2026/1220/c1004-40854497.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-20 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "从闭塞山村到打卡地 这条路把好风景变成好生意",
+      "深入推进兴边富民行动",
+      "世遗焕彩 一园千面——颐和园保护性修缮续文脉",
+      "冰雪新疆，“热气”腾腾"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-12-20 的报道：https://www.news.cn/20261220/be7176ceb8ac4a488059b3f8bef8b9cb/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Woman's complaint highlights differing smoking restrictions across railway services** 其中的 “railway” 最接近的意思是（　）",
+     "options": [
+      "城市的",
+      "博物馆",
+      "铁路",
+      "电影"
+     ],
+     "answer": 2,
+     "analysis": "“railway” 在新闻中意为「铁路」。原文：https://www.chinadaily.com.cn/a/202612/20/WS6b27a2dce4b03ebf851a3639.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Former heritage administration deputy head probed** 其中的 “heritage” 最接近的意思是（　）",
+     "options": [
+      "城市的",
+      "可再生的",
+      "文化遗产",
+      "展览"
+     ],
+     "answer": 2,
+     "analysis": "“heritage” 在新闻中意为「文化遗产」。原文：https://www.chinadaily.com.cn/a/202612/20/WS6b279969e4b03ebf851a362f.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**US Senate blocks annual defense authorization bill** 其中的 “defense” 最接近的意思是（　）",
+     "options": [
+      "可再生的",
+      "考试",
+      "国防",
+      "航天器"
+     ],
+     "answer": 2,
+     "analysis": "“defense” 在新闻中意为「国防」。原文：https://www.chinadaily.com.cn/a/202612/20/WS6b2796e8e4b03ebf851a3627.html"
     }
    }
   ]
