@@ -1,5 +1,601 @@
 [
  {
+  "id": "d20261220",
+  "date": "2026-12-20",
+  "title": "每日全科新题 · 12 月 20 日",
+  "tags": [
+   "全科",
+   "时政",
+   "词汇",
+   "计算",
+   "电路"
+  ],
+  "highlights": [
+   {
+    "subject": "政治",
+    "text": "[求是网] 今年11月全社会用电量同比增长4.3%（2026-12-20）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 成年居民健康生活方式行动指南发布（2026-12-20）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况（2026-12-20）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 平陆运河经济带前11月新签约项目超700个（2026-12-20）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 强化重农意识 厚植爱农情怀 提高强农本领（2026-12-19）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 以案促治,让生态环境法典落地生根（2026-12-20）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：shopping（购物）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：trade（贸易）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：security（安全）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   }
+  ],
+  "items": [
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 20 日）据求是网 2026-12-20 报道：今年11月全社会用电量同比增长4.3%。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-20 由求是网公开发布。原文：http://www.qstheory.cn/20261220/8f90163f488c4d8882b9443c386a4c82/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 20 日）据人民网 2026-12-20 报道：成年居民健康生活方式行动指南发布。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-20 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261220/eb3b5849238346dfb502a5e9b7f6fc99/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 20 日）据求是网 2026-12-20 报道：三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-20 由求是网公开发布。原文：http://www.qstheory.cn/20261220/55b0f61a03224085af99305fdb3766a0/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 20 日）据中国政府网 2026-12-20 报道：平陆运河经济带前11月新签约项目超700个。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-20 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261220/dfa52457696b435590551e926c0e4796/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 19 日）据人民网 2026-12-19 报道：强化重农意识 厚植爱农情怀 提高强农本领。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-19 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1219/c461001-40854240.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 20 日）据新华网 2026-12-20 报道：以案促治,让生态环境法典落地生根。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-20 由人民网公开发布，题干误标为新华网。原文：http://society.people.com.cn/n1/2026/1220/c1008-40854378.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 20 日）据人民网 2026-12-20 报道：浙江绍兴越城区:更新老旧小区有办法。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-20 由人民网公开发布。原文：http://society.people.com.cn/n1/2026/1220/c1008-40854368.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 20 日）据求是网 2026-12-20 报道：天路二十载 青年守平安。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-20 由人民网公开发布，题干误标为求是网。原文：http://society.people.com.cn/n1/2026/1220/c1008-40854384.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 20 日）据新华网 2026-12-20 报道：2027“@国务院 我为政府工作报告提建议”，请您来留言。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-20 由新华网公开发布。原文：https://www.news.cn/politics/20261220/dfca6caf3c57405db8b9e459ab5d3304/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 20 日）据新华网 2026-12-20 报道：神州答卷丨连续10年超1300亿斤，解码“中原粮仓”丰收密码。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-20 由新华网公开发布。原文：https://www.news.cn/politics/20261220/275910e4c7af498dadfd26574506a700/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 20 日）据新华网 2026-12-20 报道：澳门举行升旗仪式等活动庆祝回归祖国27周年。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-20 由新华网公开发布。原文：https://www.news.cn/photo/20261220/0d37064e51764e61a74766942bf04f3e/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 20 日）据求是网 2026-12-20 报道：澳门，多元共生的魅力。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-20 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/gangao/20261220/7781b972a6164836aaaa39e0f1e3cce1/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-20 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "今年11月全社会用电量同比增长4.3%",
+      "成年居民健康生活方式行动指南发布",
+      "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况",
+      "平陆运河经济带前11月新签约项目超700个"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-20 的报道：http://www.qstheory.cn/20261220/8f90163f488c4d8882b9443c386a4c82/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-20 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "平陆运河经济带前11月新签约项目超700个",
+      "强化重农意识 厚植爱农情怀 提高强农本领",
+      "以案促治,让生态环境法典落地生根",
+      "浙江绍兴越城区:更新老旧小区有办法"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-20 的报道：http://society.people.com.cn/n1/2026/1220/c1008-40854368.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-20 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "浙江绍兴越城区:更新老旧小区有办法",
+      "天路二十载 青年守平安",
+      "2027“@国务院 我为政府工作报告提建议”，请您来留言",
+      "神州答卷丨连续10年超1300亿斤，解码“中原粮仓”丰收密码"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-12-20 的报道：https://www.news.cn/politics/20261220/dfca6caf3c57405db8b9e459ab5d3304/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**52-year-old man falls to his death at Xi'an shopping mall** 其中的 “shopping” 最接近的意思是（　）",
+     "options": [
+      "废弃物",
+      "购物",
+      "人口",
+      "考试"
+     ],
+     "answer": 1,
+     "analysis": "“shopping” 在新闻中意为「购物」。原文：https://www.chinadaily.com.cn/a/202612/20/WS6b2757c5e4b03ebf851a35d7.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**WorldFirst launches global account service in Malaysia to boost cross-border trade** 其中的 “trade” 最接近的意思是（　）",
+     "options": [
+      "税收",
+      "碳",
+      "贸易",
+      "废弃物"
+     ],
+     "answer": 2,
+     "analysis": "“trade” 在新闻中意为「贸易」。原文：https://www.chinadaily.com.cn/a/202612/20/WS6b27410ce4b03ebf851a35d0.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Concerns, warnings multiply as Japan rewrites security policy** 其中的 “security” 最接近的意思是（　）",
+     "options": [
+      "遗产",
+      "能源",
+      "体育",
+      "安全"
+     ],
+     "answer": 3,
+     "analysis": "“security” 在新闻中意为「安全」。原文：https://www.chinadaily.com.cn/a/202612/20/WS6b272925e4b03ebf851a35cb.html"
+    }
+   },
+   {
+    "path": "math/math1/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求极限 \\(\\lim\\limits_{x\\to0}\\dfrac{\\sin 7x}{7x}\\)。",
+     "answer": "1",
+     "accept": [
+      "1",
+      "1.00"
+     ],
+     "analysis": "\\(x\\to0\\) 时 \\(\\sin 7x\\sim 7x\\)，原式 \\(=\\dfrac{7}{7}\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "设 \\(f(x)=x^{3}+0x^{2}-5x\\)，求 \\(f'(2)\\)。",
+     "answer": "7",
+     "accept": [
+      "7"
+     ],
+     "analysis": "\\(f'(x)=3x^{2}+0x-5\\)，代入 \\(x=2\\) 得 \\(7\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求定积分 \\(\\int_{0}^{1}(5x+5)\\,\\mathrm{d}x\\)。",
+     "answer": "15/2",
+     "accept": [
+      "15/2",
+      "7.50",
+      "7.50"
+     ],
+     "analysis": "\\(\\left[\\dfrac{5}{2}x^{2}+5x\\right]_{0}^{1}=15/2\\)。"
+    }
+   },
+   {
+    "path": "math/math2/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求极限 \\(\\lim\\limits_{x\\to0}\\dfrac{\\sin 7x}{2x}\\)。",
+     "answer": "7/2",
+     "accept": [
+      "7/2",
+      "3.50",
+      "3.50"
+     ],
+     "analysis": "\\(x\\to0\\) 时 \\(\\sin 7x\\sim 7x\\)，原式 \\(=\\dfrac{7}{2}\\)。"
+    }
+   },
+   {
+    "path": "math/math2/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "设 \\(f(x)=x^{3}-2x^{2}+1x\\)，求 \\(f'(1)\\)。",
+     "answer": "0",
+     "accept": [
+      "0"
+     ],
+     "analysis": "\\(f'(x)=3x^{2}-4x+1\\)，代入 \\(x=1\\) 得 \\(0\\)。"
+    }
+   },
+   {
+    "path": "math/math2/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求定积分 \\(\\int_{0}^{3}(2x+5)\\,\\mathrm{d}x\\)。",
+     "answer": "24",
+     "accept": [
+      "24",
+      "24.00"
+     ],
+     "analysis": "\\(\\left[\\dfrac{2}{2}x^{2}+5x\\right]_{0}^{3}=24\\)。"
+    }
+   },
+   {
+    "path": "math/math1/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "计算二阶行列式 \\(\\begin{vmatrix}6&3\\\\3&6\\end{vmatrix}\\)。",
+     "answer": "27",
+     "accept": [
+      "27"
+     ],
+     "analysis": "二阶行列式 \\(=ad-bc=6\\times6-3\\times3=27\\)。"
+    }
+   },
+   {
+    "path": "math/math1/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "矩阵 \\(A=\\begin{bmatrix}1&3\\\\0&3\\end{bmatrix}\\) 的两个特征值之和为多少？",
+     "answer": "4",
+     "accept": [
+      "4"
+     ],
+     "analysis": "上三角矩阵的特征值就是对角元 \\(1,3\\)，其和为迹 \\(4\\)。"
+    }
+   },
+   {
+    "path": "math/math2/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "计算二阶行列式 \\(\\begin{vmatrix}2&2\\\\3&2\\end{vmatrix}\\)。",
+     "answer": "-2",
+     "accept": [
+      "-2"
+     ],
+     "analysis": "二阶行列式 \\(=ad-bc=2\\times2-2\\times3=-2\\)。"
+    }
+   },
+   {
+    "path": "math/math2/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "矩阵 \\(A=\\begin{bmatrix}2&5\\\\0&5\\end{bmatrix}\\) 的两个特征值之和为多少？",
+     "answer": "7",
+     "accept": [
+      "7"
+     ],
+     "analysis": "上三角矩阵的特征值就是对角元 \\(2,5\\)，其和为迹 \\(7\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gailv",
+    "q": {
+     "type": "calc",
+     "stem": "袋中有 7 个白球、7 个黑球，随机取出一球，取到白球的概率是（　）。",
+     "answer": "1/2",
+     "accept": [
+      "1/2",
+      "7/14",
+      "0.50"
+     ],
+     "analysis": "古典概型，\\(P=\\dfrac{7}{7+7}=1/2\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gailv",
+    "q": {
+     "type": "calc",
+     "stem": "已知 \\(P(A)=1/5,\\ P(B)=3/10,\\ P(AB)=1/10\\)，求 \\(P(A\\cup B)\\)。",
+     "answer": "2/5",
+     "accept": [
+      "2/5",
+      "0.40"
+     ],
+     "analysis": "\\(P(A\\cup B)=P(A)+P(B)-P(AB)=2/5\\)。"
+    }
+   },
+   {
+    "path": "circuit/laws",
+    "q": {
+     "type": "calc",
+     "stem": "三个电阻 \\(R_1=3\\,\\Omega,R_2=9\\,\\Omega,R_3=10\\,\\Omega\\) 串联接在 \\(15\\,\\text{V}\\) 电压源上，求电流 \\(I\\)（A）。",
+     "answer": "15/22",
+     "accept": [
+      "15/22",
+      "0.68"
+     ],
+     "analysis": "\\(I=\\dfrac{U}{R_1+R_2+R_3}=\\dfrac{15}{22}\\)。"
+    }
+   },
+   {
+    "path": "circuit/laws",
+    "q": {
+     "type": "calc",
+     "stem": "\\(R=3\\,\\Omega\\) 的电阻流过 \\(I=9\\,\\text{A}\\) 的电流，求它吸收的功率（W）。",
+     "answer": "243",
+     "accept": [
+      "243"
+     ],
+     "analysis": "\\(P=RI^{2}=3\\times9^{2}\\)。"
+    }
+   },
+   {
+    "path": "circuit/equiv",
+    "q": {
+     "type": "calc",
+     "stem": "\\(R_1=3\\,\\Omega\\) 与 \\(R_2=9\\,\\Omega\\) 并联，求等效电阻（\\(\\Omega\\)）。",
+     "answer": "9/4",
+     "accept": [
+      "9/4",
+      "2.25"
+     ],
+     "analysis": "\\(R_{eq}=\\dfrac{R_1R_2}{R_1+R_2}=\\dfrac{27}{12}\\)。"
+    }
+   },
+   {
+    "path": "circuit/analysis",
+    "q": {
+     "type": "calc",
+     "stem": "节点电路中，\\(4\\,\\text{A}\\) 电流源全部注入某节点，该节点经 \\(R_1=3\\,\\Omega\\) 与 \\(R_2=9\\,\\Omega\\) 接地，求节点电压（V）。",
+     "answer": "9",
+     "accept": [
+      "9"
+     ],
+     "analysis": "节点方程 \\(\\left(\\dfrac1{3}+\\dfrac1{9}\\right)U=4\\)，解得 \\(U=9\\)。"
+    }
+   },
+   {
+    "path": "circuit/theorems",
+    "q": {
+     "type": "calc",
+     "stem": "戴维南等效电路中 \\(U_{oc}=18\\,\\text{V}\\)，\\(R_{eq}=\\dfrac{3\\times9}{3+9}\\,\\Omega\\)，求负载可获得的最大功率（W）。",
+     "answer": "36",
+     "accept": [
+      "36"
+     ],
+     "analysis": "最大功率 \\(P_{max}=\\dfrac{U_{oc}^{2}}{4R_{eq}}=36\\)。"
+    }
+   },
+   {
+    "path": "circuit/opamp",
+    "q": {
+     "type": "calc",
+     "stem": "反相放大电路中 \\(R_f=14\\,\\text{k}\\Omega\\)，\\(R_1=2\\,\\text{k}\\Omega\\)，\\(u_i=2\\,\\text{mV}\\)，求 \\(u_o\\)（mV）。",
+     "answer": "-14",
+     "accept": [
+      "-14"
+     ],
+     "analysis": "\\(u_o=-\\dfrac{R_f}{R_1}u_i=-\\dfrac{14}{2}\\times2\\)。"
+    }
+   },
+   {
+    "path": "circuit/energystore",
+    "q": {
+     "type": "calc",
+     "stem": "\\(C=4\\,\\mu\\text{F}\\) 的电容两端电压为 \\(9\\,\\text{V}\\)，求储存的电场能量（mJ）。",
+     "answer": "81/500",
+     "accept": [
+      "81/500",
+      "0.16"
+     ],
+     "analysis": "\\(W=\\dfrac12CU^{2}=\\dfrac12\\times4\\,\\mu\\text{F}\\times(9\\,\\text{V})^{2}\\)。"
+    }
+   },
+   {
+    "path": "circuit/dynamic",
+    "q": {
+     "type": "calc",
+     "stem": "\\(R=3\\,\\text{k}\\Omega\\) 与 \\(C=4\\,\\mu\\text{F}\\) 构成一阶 RC 电路，求时间常数 \\(\\tau\\)（ms）。",
+     "answer": "3/250",
+     "accept": [
+      "3/250",
+      "0.01"
+     ],
+     "analysis": "\\(\\tau=RC=3\\,\\text{k}\\Omega\\times4\\,\\mu\\text{F}\\)。"
+    }
+   },
+   {
+    "path": "circuit/sinusoid",
+    "q": {
+     "type": "calc",
+     "stem": "阻抗 \\(Z=7+j6\\,\\Omega\\)，求其模 \\(|Z|\\)（\\(\\Omega\\)，保留两位小数）。",
+     "answer": "9.22",
+     "accept": [
+      "9.22"
+     ],
+     "analysis": "\\(|Z|=\\sqrt{R^{2}+X^{2}}=\\sqrt{7^{2}+6^{2}}\\)。"
+    }
+   },
+   {
+    "path": "circuit/frequency",
+    "q": {
+     "type": "calc",
+     "stem": "RLC 串联电路中 \\(L=1\\,\\text{mH}\\)，\\(C=106\\,\\mu\\text{F}\\)，求谐振频率 \\(f_0\\)（Hz，保留一位小数）。",
+     "answer": "488.8",
+     "accept": [
+      "488.8"
+     ],
+     "analysis": "\\(f_0=\\dfrac1{2\\pi\\sqrt{LC}}\\)，代入 \\(L=1\\,\\text{mH},C=106\\,\\mu\\text{F}\\)。"
+    }
+   },
+   {
+    "path": "circuit/coupling",
+    "q": {
+     "type": "calc",
+     "stem": "两线圈 \\(L_1=18\\,\\text{mH}\\)，\\(L_2=14\\,\\text{mH}\\)，耦合系数 \\(k=0.4\\)，求互感 \\(M\\)（mH）。",
+     "answer": "6.35",
+     "accept": [
+      "6.35"
+     ],
+     "analysis": "\\(M=k\\sqrt{L_1L_2}=0.4\\times\\sqrt{18\\times14}\\)。"
+    }
+   },
+   {
+    "path": "circuit/threephase",
+    "q": {
+     "type": "calc",
+     "stem": "三相电源线电压为 \\(400\\,\\text{V}\\)，对称星形负载的相电压是多少 V（保留一位小数）？",
+     "answer": "230.9",
+     "accept": [
+      "230.9"
+     ],
+     "analysis": "星形连接 \\(U_l=\\sqrt3 U_p\\)，故 \\(U_p=\\dfrac{400}{\\sqrt3}\\)。"
+    }
+   },
+   {
+    "path": "circuit/nonsinusoid",
+    "q": {
+     "type": "calc",
+     "stem": "非正弦电流 \\(i(t)=4+8\\sin\\omega t\\,\\text{A}\\)，求其有效值（A，保留两位小数）。",
+     "answer": "6.93",
+     "accept": [
+      "6.93"
+     ],
+     "analysis": "\\(I=\\sqrt{4^{2}+\\left(\\dfrac{8}{\\sqrt2}\\right)^{2}}\\)。"
+    }
+   },
+   {
+    "path": "circuit/laplace",
+    "q": {
+     "type": "calc",
+     "stem": "已知 \\(F(s)=\\dfrac1{s+3}\\)，求初值 \\(f(0_+)\\)。",
+     "answer": "1",
+     "accept": [
+      "1"
+     ],
+     "analysis": "初值定理 \\(f(0_+)=\\lim\\limits_{s\\to\\infty}sF(s)=\\lim\\limits_{s\\to\\infty}\\dfrac{s}{s+3}=1\\)。"
+    }
+   },
+   {
+    "path": "circuit/twoport",
+    "q": {
+     "type": "calc",
+     "stem": "二端口 \\(Z_{11}=12\\,\\Omega,Z_{12}=Z_{21}=4\\,\\Omega,Z_{22}=6\\,\\Omega\\)，负载 \\(Z_L=12\\,\\Omega\\)，求输入阻抗（\\(\\Omega\\)）。",
+     "answer": "100/9",
+     "accept": [
+      "100/9",
+      "11.11"
+     ],
+     "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=12-\\dfrac{4^{2}}{6+12}\\)。"
+    }
+   }
+  ]
+ },
+ {
   "id": "d20261219",
   "date": "2026-12-19",
   "title": "每日全科新题 · 12 月 19 日",
