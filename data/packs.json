@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 从“百万人才进海南”到“百万英才兴海南”（2026-12-21）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 南水北调东线北延应急供水工程启动年度调水（2026-12-21）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 北京人形中试验证平台已实现“机器人造机器人”（2026-12-21）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 以钉钉子精神解决群众急难愁盼（2026-12-21）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 大国元首外交,跨山越海再谱新篇（2026-12-21）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 习言道|澳门是镶嵌在南海之滨的一颗璀璨明珠（2026-12-21）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：market（市场）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：art（艺术）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：economic（经济的）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[人民网] 总书记的人民情怀丨“让愿担当、敢担当、善担当蔚然成风”（2026-12-21）"
    },
    {
@@ -37,23 +81,11 @@
    },
    {
     "subject": "英语",
-    "text": "新闻词义：art（艺术）"
-   },
-   {
-    "subject": "英语",
     "text": "新闻词义：rural（农村的）"
    },
    {
     "subject": "英语",
     "text": "新闻词义：cooperation（合作）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    }
   ],
   "items": [
@@ -588,6 +620,270 @@
       "19.11"
      ],
      "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=20-\\dfrac{4^{2}}{13+5}\\)。"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 21 日）据求是网 2026-12-21 报道：从“百万人才进海南”到“百万英才兴海南”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-21 由求是网公开发布。原文：http://www.qstheory.cn/20261221/ec929393a2304e4a8890107372a36634/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 21 日）据人民网 2026-12-21 报道：南水北调东线北延应急供水工程启动年度调水。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-21 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261221/93285e29fcbb45cd8e322e68d57cf03d/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 21 日）据求是网 2026-12-21 报道：北京人形中试验证平台已实现“机器人造机器人”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-21 由求是网公开发布。原文：http://www.qstheory.cn/20261221/5bbc719805494f5bb37e905f45c17736/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 21 日）据中国共产党新闻网 2026-12-21 报道：以钉钉子精神解决群众急难愁盼。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-21 由人民网公开发布，题干误标为中国共产党新闻网。原文：http://politics.people.com.cn/n1/2026/1221/c461001-40854648.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 21 日）据人民网 2026-12-21 报道：大国元首外交,跨山越海再谱新篇。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-21 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1221/c461001-40854982.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 21 日）据新华网 2026-12-21 报道：习言道|澳门是镶嵌在南海之滨的一颗璀璨明珠。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-21 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1221/c461001-40854976.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 21 日）据人民网 2026-12-21 报道：江苏持续推动质量强企强链强县建设。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-21 由人民网公开发布。原文：http://finance.people.com.cn/n1/2026/1221/c1004-40854649.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 21 日）据中国共产党新闻网 2026-12-21 报道：镜观中国丨和美乡村绘就振兴新画卷。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-21 由新华网公开发布，题干误标为中国共产党新闻网。原文：https://www.news.cn/20261221/3b8e8333ccdf41238bf1d6d2c6c7de96/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 21 日）据新华网 2026-12-21 报道：我国成功发射卫星互联网低轨32组卫星。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-21 由新华网公开发布。原文：https://www.news.cn/photo/20261221/4c2423ae02124627b3383c92b3b0f137/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 21 日）据新华网 2026-12-21 报道：十五五@你丨管好“小井盖” 看见“大民生”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-21 由新华网公开发布。原文：https://www.news.cn/photo/20261221/a9fd44e3b0704fec9915955152b6ec45/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 21 日）据新华网 2026-12-21 报道：“北京城市副中心天天都有新风景”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-21 由新华网公开发布。原文：https://www.news.cn/local/20261221/efc1361e211c45a195c37c5618f47aa8/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-21 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "从“百万人才进海南”到“百万英才兴海南”",
+      "南水北调东线北延应急供水工程启动年度调水",
+      "北京人形中试验证平台已实现“机器人造机器人”",
+      "以钉钉子精神解决群众急难愁盼"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-21 的报道：http://www.qstheory.cn/20261221/ec929393a2304e4a8890107372a36634/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-21 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "以钉钉子精神解决群众急难愁盼",
+      "大国元首外交,跨山越海再谱新篇",
+      "习言道|澳门是镶嵌在南海之滨的一颗璀璨明珠",
+      "江苏持续推动质量强企强链强县建设"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-21 的报道：http://finance.people.com.cn/n1/2026/1221/c1004-40854649.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-21 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "江苏持续推动质量强企强链强县建设",
+      "镜观中国丨和美乡村绘就振兴新画卷",
+      "我国成功发射卫星互联网低轨32组卫星",
+      "十五五@你丨管好“小井盖” 看见“大民生”"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-12-21 的报道：https://www.news.cn/photo/20261221/4c2423ae02124627b3383c92b3b0f137/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Recovery forecast for China's auto market** 其中的 “market” 最接近的意思是（　）",
+     "options": [
+      "贫困",
+      "卫星",
+      "航天器",
+      "市场"
+     ],
+     "answer": 3,
+     "analysis": "“market” 在新闻中意为「市场」。原文：https://www.chinadaily.com.cn/a/202612/21/WS6b28817de4b03ebf851a37a8.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Domestically built vessel celebrates Chinese art, design** 其中的 “art” 最接近的意思是（　）",
+     "options": [
+      "艺术",
+      "旅游业",
+      "法院",
+      "峰会"
+     ],
+     "answer": 0,
+     "analysis": "“art” 在新闻中意为「艺术」。原文：https://www.chinadaily.com.cn/a/202612/21/WS6b287acee4b03ebf851a3709.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**CAFTA 3.0 gives new boost to Asia-Pacific economic integration** 其中的 “economic” 最接近的意思是（　）",
+     "options": [
+      "对外开放",
+      "革命的",
+      "经济的",
+      "回收利用的"
+     ],
+     "answer": 2,
+     "analysis": "“economic” 在新闻中意为「经济的」。原文：https://www.chinadaily.com.cn/a/202612/21/WS6b28804ce4b03ebf851a378b.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Unified market can give economic growth new momentum** 其中的 “market” 最接近的意思是（　）",
+     "options": [
+      "市场",
+      "就业",
+      "遗产",
+      "教育"
+     ],
+     "answer": 0,
+     "analysis": "“market” 在新闻中意为「市场」。原文：https://www.chinadaily.com.cn/a/202612/21/WS6b287f6ee4b03ebf851a3772.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Supply chains step up green disclosure, but upstream emissions persist** 其中的 “green” 最接近的意思是（　）",
+     "options": [
+      "种子",
+      "绿色的",
+      "博物馆",
+      "法院"
+     ],
+     "answer": 1,
+     "analysis": "“green” 在新闻中意为「绿色的」。原文：https://www.chinadaily.com.cn/a/202612/21/WS6b287d52e4b03ebf851a373d.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**G20 summit reaffirms role of consensus** 其中的 “summit” 最接近的意思是（　）",
+     "options": [
+      "研究",
+      "议会",
+      "峰会",
+      "奥运的"
+     ],
+     "answer": 2,
+     "analysis": "“summit” 在新闻中意为「峰会」。原文：https://www.chinadaily.com.cn/a/202612/21/WS6b287d96e4b03ebf851a3747.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Malagasy youths lift Chinese culture with voices** 其中的 “culture” 最接近的意思是（　）",
+     "options": [
+      "对外开放",
+      "贸易",
+      "革命的",
+      "文化"
+     ],
+     "answer": 3,
+     "analysis": "“culture” 在新闻中意为「文化」。原文：https://www.chinadaily.com.cn/a/202612/21/WS6b286e88e4b03ebf851a36e5.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**New fish hospital taps into booming market** 其中的 “market” 最接近的意思是（　）",
+     "options": [
+      "市场",
+      "绿色的",
+      "冠军",
+      "疫苗"
+     ],
+     "answer": 0,
+     "analysis": "“market” 在新闻中意为「市场」。原文：https://www.chinadaily.com.cn/a/202612/21/WS6b2881b3e4b03ebf851a37b4.html"
     }
    }
   ]
