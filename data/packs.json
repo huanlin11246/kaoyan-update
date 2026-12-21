@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 习近平听取李家超述职报告（2026-12-21）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平听取岑浩辉述职报告（2026-12-21）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 习近平听取李家超、（2026-12-21）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 习近平听取岑浩辉对澳门当前形势和特别行政区政府工作情况的汇报（2026-12-21）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 习近平听取李家超、（2026-12-21）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 习近平听取岑浩辉对澳门当前形势和特别行政区政府工作情况的汇报（2026-12-21）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：economic（经济的）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：innovation（创新）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：court（法院）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 从“百万人才进海南”到“百万英才兴海南”（2026-12-21）"
    },
    {
@@ -42,18 +86,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：art（艺术）"
-   },
-   {
-    "subject": "英语",
-    "text": "新闻词义：economic（经济的）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    },
    {
     "subject": "政治",
@@ -884,6 +916,279 @@
      ],
      "answer": 0,
      "analysis": "“market” 在新闻中意为「市场」。原文：https://www.chinadaily.com.cn/a/202612/21/WS6b2881b3e4b03ebf851a37b4.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 21 日）据求是网 2026-12-21 报道：习近平听取李家超述职报告。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-21 由求是网公开发布。原文：http://www.qstheory.cn/20261221/5443c9bc3493416594abe8cf79c08b8d/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 21 日）据人民网 2026-12-21 报道：习近平听取岑浩辉述职报告。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-21 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261221/8930d375c2eb435294ec05048d6b0523/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 21 日）据中国共产党新闻网 2026-12-21 报道：习近平听取李家超、。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-21 由中国共产党新闻网公开发布。原文：https://cpc.people.com.cn/n1/2026/1221/c64094-40855203.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 21 日）据求是网 2026-12-21 报道：习近平听取岑浩辉对澳门当前形势和特别行政区政府工作情况的汇报。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-21 由中国共产党新闻网公开发布，题干误标为求是网。原文：https://cpc.people.com.cn/n1/2026/1221/c64094-40855204.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 21 日）据人民网 2026-12-21 报道：习近平听取李家超、。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-21 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1221/c1024-40855200.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 21 日）据新华网 2026-12-21 报道：习近平听取岑浩辉对澳门当前形势和特别行政区政府工作情况的汇报。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-21 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1221/c1024-40855201.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 21 日）据人民网 2026-12-21 报道：重农 爱农 强农:做好\"三农\"工作的根本遵循。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-21 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1221/c461001-40855115.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 21 日）据求是网 2026-12-21 报道：赵乐际主持召开十四届全国人大常委会第77次委员长会议。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-21 由人民网公开发布，题干误标为求是网。原文：http://politics.people.com.cn/n1/2026/1221/c1024-40855156.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 21 日）据新华网 2026-12-21 报道：习近平听取李家超述职报告。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-21 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261221/32c61904a5454036bf68bb1a41fefa7f/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 21 日）据新华网 2026-12-21 报道：习近平听取岑浩辉述职报告。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-21 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261221/7c46e08506344c7cb951c37c919cf229/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 21 日）据新华网 2026-12-21 报道：西安：千年传承文脉绵长，古今交融活力澎湃。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-21 由新华网公开发布。原文：https://www.news.cn/politics/20261221/0ae261db96594b429535f5cdf2466334/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 21 日）据求是网 2026-12-21 报道：海军辽宁舰编队完成远海实战化训练。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-21 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/politics/20261221/0bc36c3e20ae427eb3e326def2f2c8e7/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-21 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平听取李家超述职报告",
+      "习近平听取岑浩辉述职报告",
+      "习近平听取李家超、",
+      "习近平听取岑浩辉对澳门当前形势和特别行政区政府工作情况的汇报"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-21 的报道：http://www.qstheory.cn/20261221/5443c9bc3493416594abe8cf79c08b8d/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-21 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平听取岑浩辉对澳门当前形势和特别行政区政府工作情况的汇报",
+      "习近平听取李家超、",
+      "习近平听取岑浩辉对澳门当前形势和特别行政区政府工作情况的汇报",
+      "重农 爱农 强农:做好\"三农\"工作的根本遵循"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-21 的报道：http://politics.people.com.cn/n1/2026/1221/c461001-40855115.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-21 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "重农 爱农 强农:做好\"三农\"工作的根本遵循",
+      "赵乐际主持召开十四届全国人大常委会第77次委员长会议",
+      "习近平听取李家超述职报告",
+      "习近平听取岑浩辉述职报告"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-12-21 的报道：https://www.news.cn/politics/leaders/20261221/32c61904a5454036bf68bb1a41fefa7f/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**A look at China's economic data in November** 其中的 “economic” 最接近的意思是（　）",
+     "options": [
+      "经济的",
+      "国防",
+      "购物",
+      "粮食"
+     ],
+     "answer": 0,
+     "analysis": "“economic” 在新闻中意为「经济的」。原文：https://www.chinadaily.com.cn/a/202612/21/WS6b28c166e4b03ebf851a388e.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Shanghai: Where innovation meets culture and daily life** 其中的 “innovation” 最接近的意思是（　）",
+     "options": [
+      "旅客",
+      "创新",
+      "农业",
+      "贸易"
+     ],
+     "answer": 1,
+     "analysis": "“innovation” 在新闻中意为「创新」。原文：https://www.chinadaily.com.cn/a/202612/21/WS6b28e3cce4b03ebf851a3915.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Top court clarifies rules for foreign-related civil and commercial disputes** 其中的 “court” 最接近的意思是（　）",
+     "options": [
+      "环境",
+      "法院",
+      "种子",
+      "卫星"
+     ],
+     "answer": 1,
+     "analysis": "“court” 在新闻中意为「法院」。原文：https://www.chinadaily.com.cn/a/202612/21/WS6b28db0ee4b03ebf851a38f0.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China releases action plan to tackle noise pollution in 2026-30** 其中的 “pollution” 最接近的意思是（　）",
+     "options": [
+      "合作",
+      "污染",
+      "议会",
+      "峰会"
+     ],
+     "answer": 1,
+     "analysis": "“pollution” 在新闻中意为「污染」。原文：https://www.chinadaily.com.cn/a/202612/18/WS6b250d01e4b03ebf851a3352.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China urges US to stop weaponizing trade issues after Senate passes chip export curbs** 其中的 “trade” 最接近的意思是（　）",
+     "options": [
+      "峰会",
+      "出口",
+      "贸易",
+      "旅客"
+     ],
+     "answer": 2,
+     "analysis": "“trade” 在新闻中意为「贸易」。原文：https://www.chinadaily.com.cn/a/202612/21/WS6b28ec9ee4b03ebf851a3947.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Foreign Ministry introduces first secretary-general of global AI cooperation body** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "可再生的",
+      "合作",
+      "安全",
+      "改革"
+     ],
+     "answer": 1,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/21/WS6b28e0cfe4b03ebf851a3909.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**A green profile: Exploring the ESG practices of Xiamen FTZ** 其中的 “green” 最接近的意思是（　）",
+     "options": [
+      "监管",
+      "革命的",
+      "旅游业",
+      "绿色的"
+     ],
+     "answer": 3,
+     "analysis": "“green” 在新闻中意为「绿色的」。原文：https://www.chinadaily.com.cn/a/202612/21/WS6b28f8b8e4b03ebf851a395c.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**GalaxySpace's low-orbit satellite internet satellites launched** 其中的 “satellite” 最接近的意思是（　）",
+     "options": [
+      "人口",
+      "奥运的",
+      "经济",
+      "卫星"
+     ],
+     "answer": 3,
+     "analysis": "“satellite” 在新闻中意为「卫星」。原文：https://www.chinadaily.com.cn/a/202612/21/WS6b28ef76e4b03ebf851a3951.html"
     }
    }
   ]
