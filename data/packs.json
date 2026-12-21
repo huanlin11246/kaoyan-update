@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[中国共产党新闻网] 习近平听取李家超述职报告（2026-12-21）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 习近平听取岑浩辉述职报告（2026-12-21）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 总书记的人民情怀丨“以高品质生态环境支撑高质量发展”（2026-12-22）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 2026年深入学习贯彻习近平生态文明思想研讨会举行（2026-12-01）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 习近平听取李家超、（2026-12-22）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 大道之行|\"让善意成为美中关系中的暖流\"（2026-12-22）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：security（安全）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：market（市场）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：summit（峰会）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 习近平听取李家超述职报告（2026-12-21）"
    },
    {
@@ -48,14 +92,6 @@
     "text": "新闻词义：court（法院）"
    },
    {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
-   },
-   {
     "subject": "政治",
     "text": "[求是网] 从“百万人才进海南”到“百万英才兴海南”（2026-12-21）"
    },
@@ -78,10 +114,6 @@
    {
     "subject": "政治",
     "text": "[人民网] 习言道|澳门是镶嵌在南海之滨的一颗璀璨明珠（2026-12-21）"
-   },
-   {
-    "subject": "英语",
-    "text": "新闻词义：market（市场）"
    },
    {
     "subject": "英语",
@@ -1189,6 +1221,261 @@
      ],
      "answer": 3,
      "analysis": "“satellite” 在新闻中意为「卫星」。原文：https://www.chinadaily.com.cn/a/202612/21/WS6b28ef76e4b03ebf851a3951.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 21 日）据中国共产党新闻网 2026-12-21 报道：习近平听取李家超述职报告。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-21 由中国共产党新闻网公开发布。原文：https://cpc.people.com.cn/n1/2026/1221/c435113-40855227.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 21 日）据新华网 2026-12-21 报道：习近平听取岑浩辉述职报告。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-21 由中国共产党新闻网公开发布，题干误标为新华网。原文：https://cpc.people.com.cn/n1/2026/1221/c435113-40855228.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 22 日）据人民网 2026-12-22 报道：总书记的人民情怀丨“以高品质生态环境支撑高质量发展”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-22 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1222/c1001-40855323.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据中国共产党新闻网 2026-12-01 报道：2026年深入学习贯彻习近平生态文明思想研讨会举行。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-01 由人民网公开发布，题干误标为中国共产党新闻网。原文：http://politics.people.com.cn/n1/2026/1201/c461001-40843282.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 22 日）据人民网 2026-12-22 报道：习近平听取李家超、。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-22 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1222/c1024-40855318.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 22 日）据新华网 2026-12-22 报道：大道之行|\"让善意成为美中关系中的暖流\"。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-22 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1222/c1001-40855322.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 22 日）据新华网 2026-12-22 报道：我国成功发射微厘空间低轨卫星系统07组01星02星。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-22 由新华网公开发布。原文：https://www.news.cn/tech/20261222/34d9899c207447aaa32c6b02d7b6f26d/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 21 日）据中国共产党新闻网 2026-12-21 报道：中国海军“吉祥方舟”号医院船访问肯尼亚。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-21 由新华网公开发布，题干误标为中国共产党新闻网。原文：https://www.news.cn/20261221/3cfaa5d9798e40899f91491be1d8fe7d/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 21 日）据新华网 2026-12-21 报道：甘肃会宁地震灾区有序调拨捐赠物资。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-21 由新华网公开发布。原文：https://www.news.cn/photo/20261221/571622335b0e4996a364530e88e91e71/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 18 日）据新华网 2026-12-18 报道：聚焦婴幼儿喂养两大核心痛点 专家解读科学干预与健康成长路径。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-18 由新华网公开发布。原文：https://www.news.cn/food/20261218/57de9ccaf79a4dd09b78e953120e39e4/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-21 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平听取李家超述职报告",
+      "习近平听取岑浩辉述职报告",
+      "总书记的人民情怀丨“以高品质生态环境支撑高质量发展”",
+      "2026年深入学习贯彻习近平生态文明思想研讨会举行"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 中国共产党新闻网 2026-12-21 的报道：https://cpc.people.com.cn/n1/2026/1221/c435113-40855227.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-01 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "2026年深入学习贯彻习近平生态文明思想研讨会举行",
+      "习近平听取李家超、",
+      "大道之行|\"让善意成为美中关系中的暖流\"",
+      "我国成功发射微厘空间低轨卫星系统07组01星02星"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 新华网 2026-12-22 的报道：https://www.news.cn/tech/20261222/34d9899c207447aaa32c6b02d7b6f26d/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-22 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "我国成功发射微厘空间低轨卫星系统07组01星02星",
+      "中国海军“吉祥方舟”号医院船访问肯尼亚",
+      "甘肃会宁地震灾区有序调拨捐赠物资",
+      "聚焦婴幼儿喂养两大核心痛点 专家解读科学干预与健康成长路径"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-12-21 的报道：https://www.news.cn/photo/20261221/571622335b0e4996a364530e88e91e71/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**HK, Macao growth, security stressed** 其中的 “security” 最接近的意思是（　）",
+     "options": [
+      "贸易",
+      "旅游业",
+      "安全",
+      "种子"
+     ],
+     "answer": 2,
+     "analysis": "“security” 在新闻中意为「安全」。原文：https://www.chinadaily.com.cn/a/202612/21/WS6b294aede4b03ebf851a39f7.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Pet clothing sniffs out lucrative new market** 其中的 “market” 最接近的意思是（　）",
+     "options": [
+      "市场",
+      "遗产",
+      "汽车",
+      "协议"
+     ],
+     "answer": 0,
+     "analysis": "“market” 在新闻中意为「市场」。原文：https://www.chinadaily.com.cn/a/202612/22/WS6b29aeb7e4b03ebf851a3a0f.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China, Central Asia prepare for key summit** 其中的 “summit” 最接近的意思是（　）",
+     "options": [
+      "废弃物",
+      "峰会",
+      "投资",
+      "消费"
+     ],
+     "answer": 1,
+     "analysis": "“summit” 在新闻中意为「峰会」。原文：https://www.chinadaily.com.cn/a/202612/21/WS6b294b87e4b03ebf851a39fb.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Security Council recommends Catherine Pollard as caretaker UN secretary-general** 其中的 “security” 最接近的意思是（　）",
+     "options": [
+      "安全",
+      "艺术",
+      "展览",
+      "丰收"
+     ],
+     "answer": 0,
+     "analysis": "“security” 在新闻中意为「安全」。原文：https://www.chinadaily.com.cn/a/202612/22/WS6b29b28be4b03ebf851a3a2d.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**UN condemns Houthi attacks on Saudi infrastructure** 其中的 “infrastructure” 最接近的意思是（　）",
+     "options": [
+      "经济的",
+      "城市的",
+      "基础设施",
+      "政策"
+     ],
+     "answer": 2,
+     "analysis": "“infrastructure” 在新闻中意为「基础设施」。原文：https://www.chinadaily.com.cn/a/202612/22/WS6b29bb2be4b03ebf851a3a3e.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Eisenkot pledges to honor Gaza agreement, urges Hamas disarmament** 其中的 “agreement” 最接近的意思是（　）",
+     "options": [
+      "气候",
+      "对外开放",
+      "协议",
+      "文化"
+     ],
+     "answer": 2,
+     "analysis": "“agreement” 在新闻中意为「协议」。原文：https://www.chinadaily.com.cn/a/202612/21/WS6b29213ae4b03ebf851a39d7.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Kunming opens investment service station at industrial park** 其中的 “investment” 最接近的意思是（　）",
+     "options": [
+      "住房",
+      "碳",
+      "投资",
+      "疫苗"
+     ],
+     "answer": 2,
+     "analysis": "“investment” 在新闻中意为「投资」。原文：https://www.chinadaily.com.cn/a/202612/21/WS6b28e97be4b03ebf851a393a.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China, UNCTAD release G20-themed reports on trade, investment** 其中的 “trade” 最接近的意思是（　）",
+     "options": [
+      "国防",
+      "人口",
+      "冠军",
+      "贸易"
+     ],
+     "answer": 3,
+     "analysis": "“trade” 在新闻中意为「贸易」。原文：https://www.chinadaily.com.cn/a/202612/21/WS6b28e970e4b03ebf851a3939.html"
     }
    }
   ]
