@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 中共中央政治局常务委员会召开会议 研究部署甘肃会宁抗震救灾工作 中共中央总书记习近平主持会议（2026-12-22）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 外交部介绍世界人工智能合作组织首任秘书长情况（2026-12-22）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 外交部谈日本决定大幅提升防卫费：国际社会应高度警惕（2026-12-22）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 现代化产业体系的基本特征是什么（2026-12-22）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 习近平拓展全球伙伴关系:促共识、谋共赢（2026-12-22）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 王沪宁对越南进行正式友好访问（2026-12-22）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：agriculture（农业）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：innovation（创新）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：tourism（旅游业）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 2027年产品质量国家监督抽查计划公开征求意见（2026-12-22）"
    },
    {
@@ -46,14 +90,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：cooperation（合作）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    }
   ],
   "items": [
@@ -700,6 +736,279 @@
       "16.96"
      ],
      "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=17-\\dfrac{1^{2}}{15+9}\\)。"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 22 日）据求是网 2026-12-22 报道：中共中央政治局常务委员会召开会议 研究部署甘肃会宁抗震救灾工作 中共中央总书记习近平主持会议。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-22 由求是网公开发布。原文：http://www.qstheory.cn/20261222/f5ebefd7b8f24208a58b49862667f005/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 22 日）据人民网 2026-12-22 报道：外交部介绍世界人工智能合作组织首任秘书长情况。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-22 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261222/5c942da0256f45979a4c6e77cdf86503/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 22 日）据求是网 2026-12-22 报道：外交部谈日本决定大幅提升防卫费：国际社会应高度警惕。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-22 由求是网公开发布。原文：http://www.qstheory.cn/20261222/a347547702d34c4eaeea93f23613934e/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 22 日）据中国政府网 2026-12-22 报道：现代化产业体系的基本特征是什么。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-22 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261222/9dd042bc8556406fb65033babd6276a4/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 22 日）据人民网 2026-12-22 报道：习近平拓展全球伙伴关系:促共识、谋共赢。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-22 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1222/c461001-40855573.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 22 日）据新华网 2026-12-22 报道：王沪宁对越南进行正式友好访问。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-22 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1222/c1024-40855701.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 22 日）据人民网 2026-12-22 报道：人民论坛|\"把握新情况,争取主动权\"。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-22 由人民网公开发布。原文：http://opinion.people.com.cn/n1/2026/1222/c461529-40855305.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 22 日）据求是网 2026-12-22 报道：元首外交领航向 中吉合作启新程。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-22 由人民网公开发布，题干误标为求是网。原文：http://world.people.com.cn/n1/2026/1222/c1002-40855273.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 22 日）据新华网 2026-12-22 报道：镜观中国·年度记忆丨科技，承载向上向善的力量。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-22 由新华网公开发布。原文：https://www.news.cn/photo/20261222/10f17d881838443b8abd687de864ae8b/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 22 日）据新华网 2026-12-22 报道：新长征·精神密码启示录丨一包辣椒的远征。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-22 由新华网公开发布。原文：https://www.news.cn/politics/20261222/4883785c2dbf4c6c886cea904265d072/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 22 日）据新华网 2026-12-22 报道：国家大剧院建院19周年：以艺术之光礼赞时代。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-22 由新华网公开发布。原文：https://www.news.cn/politics/20261222/5882106ea4e94f7fae06a61d8ee12420/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 22 日）据求是网 2026-12-22 报道：寻味中华丨细掰慢品，一碗泡馍里的千年滋味。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-22 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/politics/20261222/5eb2fd231891450e89b51fb9b33c08a6/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-22 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中共中央政治局常务委员会召开会议 研究部署甘肃会宁抗震救灾工作 中共中央总书记习近平主持会议",
+      "外交部介绍世界人工智能合作组织首任秘书长情况",
+      "外交部谈日本决定大幅提升防卫费：国际社会应高度警惕",
+      "现代化产业体系的基本特征是什么"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-22 的报道：http://www.qstheory.cn/20261222/f5ebefd7b8f24208a58b49862667f005/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-22 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "现代化产业体系的基本特征是什么",
+      "习近平拓展全球伙伴关系:促共识、谋共赢",
+      "王沪宁对越南进行正式友好访问",
+      "人民论坛|\"把握新情况,争取主动权\""
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-22 的报道：http://opinion.people.com.cn/n1/2026/1222/c461529-40855305.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-22 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "人民论坛|\"把握新情况,争取主动权\"",
+      "元首外交领航向 中吉合作启新程",
+      "镜观中国·年度记忆丨科技，承载向上向善的力量",
+      "新长征·精神密码启示录丨一包辣椒的远征"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-12-22 的报道：https://www.news.cn/photo/20261222/10f17d881838443b8abd687de864ae8b/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Former US agriculture secretary: Agriculture can bridge the China-US divide** 其中的 “agriculture” 最接近的意思是（　）",
+     "options": [
+      "技术",
+      "农业",
+      "人才",
+      "可再生的"
+     ],
+     "answer": 1,
+     "analysis": "“agriculture” 在新闻中意为「农业」。原文：https://www.chinadaily.com.cn/a/202612/22/WS6b2a385ae4b03ebf851a3cb5.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Innovation, better business environment key to private sector growth** 其中的 “innovation” 最接近的意思是（　）",
+     "options": [
+      "就业",
+      "技术",
+      "废弃物",
+      "创新"
+     ],
+     "answer": 3,
+     "analysis": "“innovation” 在新闻中意为「创新」。原文：https://www.chinadaily.com.cn/a/202612/22/WS6b2a0aace4b03ebf851a3c49.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Spring, autumn breaks a win for students and tourism** 其中的 “tourism” 最接近的意思是（　）",
+     "options": [
+      "旅游业",
+      "遗产",
+      "就业",
+      "国防"
+     ],
+     "answer": 0,
+     "analysis": "“tourism” 在新闻中意为「旅游业」。原文：https://www.chinadaily.com.cn/a/202612/22/WS6b29d663e4b03ebf851a3b30.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Closing e-tail loophole in overseas shipping urged** 其中的 “shipping” 最接近的意思是（　）",
+     "options": [
+      "半导体",
+      "可再生的",
+      "航运",
+      "航空"
+     ],
+     "answer": 2,
+     "analysis": "“shipping” 在新闻中意为「航运」。原文：https://www.chinadaily.com.cn/a/202612/22/WS6b29d1d8e4b03ebf851a3abe.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Young generation carries on Flying Tigers' legacy** 其中的 “legacy” 最接近的意思是（　）",
+     "options": [
+      "经济",
+      "气候",
+      "遗产",
+      "可再生的"
+     ],
+     "answer": 2,
+     "analysis": "“legacy” 在新闻中意为「遗产」。原文：https://www.chinadaily.com.cn/a/202612/22/WS6b29e5f0e4b03ebf851a3bfd.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Modernization drive of Beijing offers insights** 其中的 “modernization” 最接近的意思是（　）",
+     "options": [
+      "奖牌",
+      "公民的",
+      "现代化",
+      "国防"
+     ],
+     "answer": 2,
+     "analysis": "“modernization” 在新闻中意为「现代化」。原文：https://www.chinadaily.com.cn/a/202612/22/WS6b29cb1fe4b03ebf851a3a57.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Trade uncertainty drives Canada, Brazil and Mexico closer** 其中的 “trade” 最接近的意思是（　）",
+     "options": [
+      "教练",
+      "教育",
+      "关税",
+      "贸易"
+     ],
+     "answer": 3,
+     "analysis": "“trade” 在新闻中意为「贸易」。原文：https://www.chinadaily.com.cn/a/202612/22/WS6b29f8b8e4b03ebf851a3c26.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Chasing utopia through the art of dance** 其中的 “art” 最接近的意思是（　）",
+     "options": [
+      "监管",
+      "经济",
+      "艺术",
+      "旅客"
+     ],
+     "answer": 2,
+     "analysis": "“art” 在新闻中意为「艺术」。原文：https://www.chinadaily.com.cn/a/202612/22/WS6b29d213e4b03ebf851a3ac6.html"
     }
    }
   ]
