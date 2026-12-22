@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 促进文艺领域人才辈出（2026-12-22）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 我国推动产业基础能力提升的三条重要经验（2026-12-22）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 新时代我国产业基础能力有了哪些提升（2026-12-22）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 受灾群众安置有序推进（2026-12-23）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 不怕疲劳 一鼓作气（2026-12-23）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 习近平重要讲话凝聚香港奋进力量、（2026-12-23）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：exhibition（展览）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：policy（政策）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：culture（文化）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 中共中央政治局常务委员会召开会议 研究部署甘肃会宁抗震救灾工作 中共中央总书记习近平主持会议（2026-12-22）"
    },
    {
@@ -46,14 +90,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：tourism（旅游业）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    },
    {
     "subject": "政治",
@@ -1009,6 +1045,270 @@
      ],
      "answer": 2,
      "analysis": "“art” 在新闻中意为「艺术」。原文：https://www.chinadaily.com.cn/a/202612/22/WS6b29d213e4b03ebf851a3ac6.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 22 日）据求是网 2026-12-22 报道：促进文艺领域人才辈出。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-22 由求是网公开发布。原文：http://www.qstheory.cn/20261222/af9f08436b0447a1bc5be03d31f5dfef/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 22 日）据人民网 2026-12-22 报道：我国推动产业基础能力提升的三条重要经验。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-22 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261222/5e891542eedc43f99c409dee33015478/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 22 日）据求是网 2026-12-22 报道：新时代我国产业基础能力有了哪些提升。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-22 由求是网公开发布。原文：http://www.qstheory.cn/20261222/a28b223a28c346f6a08146b2397115b9/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 23 日）据中国共产党新闻网 2026-12-23 报道：受灾群众安置有序推进。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-23 由人民网公开发布，题干误标为中国共产党新闻网。原文：http://society.people.com.cn/n1/2026/1223/c1008-40856084.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 23 日）据人民网 2026-12-23 报道：不怕疲劳 一鼓作气。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-23 由人民网公开发布。原文：http://opinion.people.com.cn/n1/2026/1223/c461529-40856094.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 23 日）据新华网 2026-12-23 报道：习近平重要讲话凝聚香港奋进力量、。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-23 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1223/c1001-40856086.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 23 日）据人民网 2026-12-23 报道：为澳门发展指明方向。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-23 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1223/c1001-40856085.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 22 日）据中国共产党新闻网 2026-12-22 报道：看中国丨北京：赓续文明薪火，奋楫时代新程。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-22 由新华网公开发布，题干误标为中国共产党新闻网。原文：https://www.news.cn/politics/20261222/98f4dae5c82c425182e2298512b607be/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 22 日）据新华网 2026-12-22 报道：在场丨归来后，这些文物在国博相会。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-22 由新华网公开发布。原文：https://www.news.cn/politics/20261222/1f9dca5b56d147abac29ab25ce4ba134/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 22 日）据新华网 2026-12-22 报道：长春以“最温暖的冬天”迎接大冬会。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-22 由新华网公开发布。原文：https://www.news.cn/20261222/3ec49b88839f41e9808bf6200dde148a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 22 日）据新华网 2026-12-22 报道：南京：中国第二历史档案馆（大校场馆区）展览对外开放。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-22 由新华网公开发布。原文：https://www.news.cn/photo/20261222/f84f44a4547a47d1b0d21692121a1cc5/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-22 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "促进文艺领域人才辈出",
+      "我国推动产业基础能力提升的三条重要经验",
+      "新时代我国产业基础能力有了哪些提升",
+      "受灾群众安置有序推进"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-22 的报道：http://www.qstheory.cn/20261222/af9f08436b0447a1bc5be03d31f5dfef/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-23 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "受灾群众安置有序推进",
+      "不怕疲劳 一鼓作气",
+      "习近平重要讲话凝聚香港奋进力量、",
+      "为澳门发展指明方向"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-23 的报道：http://politics.people.com.cn/n1/2026/1223/c1001-40856085.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-23 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "为澳门发展指明方向",
+      "看中国丨北京：赓续文明薪火，奋楫时代新程",
+      "在场丨归来后，这些文物在国博相会",
+      "长春以“最温暖的冬天”迎接大冬会"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-12-22 的报道：https://www.news.cn/politics/20261222/1f9dca5b56d147abac29ab25ce4ba134/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Exhibition highlights China's efforts to recover relics** 其中的 “exhibition” 最接近的意思是（　）",
+     "options": [
+      "研究",
+      "人才",
+      "绿色的",
+      "展览"
+     ],
+     "answer": 3,
+     "analysis": "“exhibition” 在新闻中意为「展览」。原文：https://www.chinadaily.com.cn/a/202612/23/WS6b2b02bde4b03ebf851a3d5e.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Fiscal policy fine-tuning seen in 2027** 其中的 “policy” 最接近的意思是（　）",
+     "options": [
+      "政策",
+      "住房",
+      "议会",
+      "革命的"
+     ],
+     "answer": 0,
+     "analysis": "“policy” 在新闻中意为「政策」。原文：https://www.chinadaily.com.cn/a/202612/23/WS6b2b0b24e4b03ebf851a3d7f.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Confucian culture takes center stage in South Korea** 其中的 “culture” 最接近的意思是（　）",
+     "options": [
+      "奖牌",
+      "金融",
+      "文化",
+      "监管"
+     ],
+     "answer": 2,
+     "analysis": "“culture” 在新闻中意为「文化」。原文：https://www.chinadaily.com.cn/a/202612/22/WS6b2a3170e4b03ebf851a3ca3.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Yunnan and Laos deepen digital cooperation** 其中的 “digital” 最接近的意思是（　）",
+     "options": [
+      "废弃物",
+      "数字的",
+      "太空舱",
+      "进口"
+     ],
+     "answer": 1,
+     "analysis": "“digital” 在新闻中意为「数字的」。原文：https://www.chinadaily.com.cn/a/202612/22/WS6b2a316de4b03ebf851a3c9f.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Fengyun 3H satellite enhances global weather and climate monitoring** 其中的 “satellite” 最接近的意思是（　）",
+     "options": [
+      "卫星",
+      "人口",
+      "展览",
+      "遗产"
+     ],
+     "answer": 0,
+     "analysis": "“satellite” 在新闻中意为「卫星」。原文：https://www.chinadaily.com.cn/a/202612/22/WS6b2a3b41e4b03ebf851a3cc9.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China and Brazil boost academic cooperation** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "关税",
+      "合作",
+      "电影",
+      "贫困"
+     ],
+     "answer": 1,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/22/WS6b29d18de4b03ebf851a3ab6.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**US imposes 100 pct tariff on anthracite coal imports** 其中的 “tariff” 最接近的意思是（　）",
+     "options": [
+      "技术",
+      "汽车",
+      "关税",
+      "旅游业"
+     ],
+     "answer": 2,
+     "analysis": "“tariff” 在新闻中意为「关税」。原文：https://www.chinadaily.com.cn/a/202612/22/WS6b29d100e4b03ebf851a3aaa.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**US visa restrictions cannot derail China-LAC cooperation: FM** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "能源",
+      "人口",
+      "创新",
+      "合作"
+     ],
+     "answer": 3,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/22/WS6b2a5b64e4b03ebf851a3d0c.html"
     }
    }
   ]
