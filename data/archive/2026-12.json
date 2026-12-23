@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[中国政府网] 国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复（2026-12-23）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平对全国老干部工作作出重要指示（2026-12-23）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 我国电动汽车充电基础设施总数超2600万个（2026-12-23）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 中国致公党十六届五中全会在京开幕（2026-12-23）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 如何把握建设现代化产业体系的基本要求（2026-12-23）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 习近平：强化政治引领、管理监督、激励关怀，扎实做好服务保障，努力让广大老干部生活幸福、老有所为（2026-12-23）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：energy（能源）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：culture（文化）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：healthcare（医疗保健）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 完善民企参与国家重大项目建设长效机制 相关方案发布（2026-12-23）"
    },
    {
@@ -42,18 +86,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：economic（经济的）"
-   },
-   {
-    "subject": "英语",
-    "text": "新闻词义：healthcare（医疗保健）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    }
   ],
   "items": [
@@ -670,6 +702,312 @@
       "15.69"
      ],
      "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=16-\\dfrac{2^{2}}{7+6}\\)。"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 23 日）据中国政府网 2026-12-23 报道：国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-23 由中国政府网公开发布。原文：https://www.gov.cn/zhengce/content/202612/content_7089568.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 23 日）据人民网 2026-12-23 报道：习近平对全国老干部工作作出重要指示。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-23 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261223/8b8a2e1ee68a42d29eb0cba315f7afd6/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 23 日）据求是网 2026-12-23 报道：我国电动汽车充电基础设施总数超2600万个。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-23 由求是网公开发布。原文：http://www.qstheory.cn/20261223/0175c675644a48c9a7aee24db9091f31/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 23 日）据中国政府网 2026-12-23 报道：中国致公党十六届五中全会在京开幕。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-23 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261223/fc3fe498c5f04dc084b020bd89997e1b/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 23 日）据求是网 2026-12-23 报道：如何把握建设现代化产业体系的基本要求。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-23 由求是网公开发布。原文：http://www.qstheory.cn/20261223/747884ffc6d74e339bce73b14ea5e133/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 23 日）据人民网 2026-12-23 报道：习近平：强化政治引领、管理监督、激励关怀，扎实做好服务保障，努力让广大老干部生活幸福、老有所为。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-23 由中国共产党新闻网公开发布，题干误标为人民网。原文：https://cpc.people.com.cn/n1/2026/1223/c64094-40856613.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 23 日）据人民网 2026-12-23 报道：财米油盐丨存量时期，“换房”的账怎么算。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-23 由人民网公开发布。原文：http://finance.people.com.cn/n1/2026/1223/c1004-40856380.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 15 日）据求是网 2026-12-15 报道：告别“老破小” 原地住新房。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-15 由人民网公开发布，题干误标为求是网。原文：http://finance.people.com.cn/n1/2026/1215/c1004-40851336.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 1 日）据人民网 2026-12-01 报道：用好存量，住房保障有增量。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-01 由人民网公开发布。原文：http://finance.people.com.cn/n1/2026/1201/c1004-40843268.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 7 日）据人民网 2026-12-07 报道：城市体检如何“把脉问诊”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-07 由人民网公开发布。原文：http://finance.people.com.cn/n1/2026/1207/c1004-40846590.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 23 日）据新华网 2026-12-23 报道：年终报道丨词说·我们的2026。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-23 由新华网公开发布。原文：https://www.news.cn/politics/20261223/4b550000d54e416eb7307ae4bb0c8a51/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 23 日）据求是网 2026-12-23 报道：比太阳亮万亿倍 中国高能同步辐射光源向全球开放。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-23 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/politics/20261223/5661646722f54e969d091ece838b9d46/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 23 日）据新华网 2026-12-23 报道：新长征·精神密码启示录丨一封家书与千千万万回响。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-23 由新华网公开发布。原文：https://www.news.cn/politics/20261223/de91561859134302b9d5f8aeba95c7b0/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 23 日）据人民网 2026-12-23 报道：第39届哈尔滨太阳岛雪博会试开园。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-23 由新华网公开发布，题干误标为人民网。原文：https://www.news.cn/photo/20261223/0ebf9cb8532648ee96d3fd1560adcd80/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-23 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+      "习近平对全国老干部工作作出重要指示",
+      "我国电动汽车充电基础设施总数超2600万个",
+      "中国致公党十六届五中全会在京开幕"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 中国政府网 2026-12-23 的报道：https://www.gov.cn/zhengce/content/202612/content_7089568.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-23 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中国致公党十六届五中全会在京开幕",
+      "如何把握建设现代化产业体系的基本要求",
+      "习近平：强化政治引领、管理监督、激励关怀，扎实做好服务保障，努力让广大老干部生活幸福、老有所为",
+      "财米油盐丨存量时期，“换房”的账怎么算"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-23 的报道：http://finance.people.com.cn/n1/2026/1223/c1004-40856380.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-23 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "财米油盐丨存量时期，“换房”的账怎么算",
+      "告别“老破小” 原地住新房",
+      "用好存量，住房保障有增量",
+      "城市体检如何“把脉问诊”"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 人民网 2026-12-01 的报道：http://finance.people.com.cn/n1/2026/1201/c1004-40843268.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-07 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "城市体检如何“把脉问诊”",
+      "年终报道丨词说·我们的2026",
+      "比太阳亮万亿倍 中国高能同步辐射光源向全球开放",
+      "新长征·精神密码启示录丨一封家书与千千万万回响"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 新华网 2026-12-23 的报道：https://www.news.cn/politics/20261223/4b550000d54e416eb7307ae4bb0c8a51/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**What will the world pay for restricting China's clean energy?** 其中的 “energy” 最接近的意思是（　）",
+     "options": [
+      "能源",
+      "电影",
+      "气候",
+      "城市的"
+     ],
+     "answer": 0,
+     "analysis": "“energy” 在新闻中意为「能源」。原文：https://www.chinadaily.com.cn/a/202612/23/WS6b2b7383e4b03ebf851a3fea.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Guangdong promotes culture and tourism in Hanoi** 其中的 “culture” 最接近的意思是（　）",
+     "options": [
+      "投资",
+      "关税",
+      "文化",
+      "城市的"
+     ],
+     "answer": 2,
+     "analysis": "“culture” 在新闻中意为「文化」。原文：https://www.chinadaily.com.cn/a/202612/23/WS6b2b6839e4b03ebf851a3fb9.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Jinhua's Yiwu enhances healthcare services for expats** 其中的 “healthcare” 最接近的意思是（　）",
+     "options": [
+      "奥运的",
+      "卫星",
+      "医疗保健",
+      "法院"
+     ],
+     "answer": 2,
+     "analysis": "“healthcare” 在新闻中意为「医疗保健」。原文：https://www.chinadaily.com.cn/a/202612/23/WS6b2b8b3de4b03ebf851a404e.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Taiyuan University of Technology launches campus in Cairo** 其中的 “technology” 最接近的意思是（　）",
+     "options": [
+      "绿色的",
+      "技术",
+      "文化遗产",
+      "贫困"
+     ],
+     "answer": 1,
+     "analysis": "“technology” 在新闻中意为「技术」。原文：https://www.chinadaily.com.cn/a/202612/23/WS6b2b8b43e4b03ebf851a4054.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Wuhan University preserves documentary heritage** 其中的 “heritage” 最接近的意思是（　）",
+     "options": [
+      "电影",
+      "文化遗产",
+      "冠军",
+      "奥运的"
+     ],
+     "answer": 1,
+     "analysis": "“heritage” 在新闻中意为「文化遗产」。原文：https://www.chinadaily.com.cn/a/202612/23/WS6b2b8b3ce4b03ebf851a404c.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**'Vertical' cultivation boosts potato seed production in Gansu** 其中的 “seed” 最接近的意思是（　）",
+     "options": [
+      "选举",
+      "国防",
+      "种子",
+      "文化"
+     ],
+     "answer": 2,
+     "analysis": "“seed” 在新闻中意为「种子」。原文：https://www.chinadaily.com.cn/a/202612/23/WS6b2b90e8e4b03ebf851a4066.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**A Chinese innovation grabs international attention in AI sphere** 其中的 “innovation” 最接近的意思是（　）",
+     "options": [
+      "碳",
+      "电影",
+      "公民的",
+      "创新"
+     ],
+     "answer": 3,
+     "analysis": "“innovation” 在新闻中意为「创新」。原文：https://www.chinadaily.com.cn/a/202612/23/WS6b2b5eb0e4b03ebf851a3f93.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**UK capital is entering new era in art and craft journey** 其中的 “art” 最接近的意思是（　）",
+     "options": [
+      "人才",
+      "峰会",
+      "艺术",
+      "立法"
+     ],
+     "answer": 2,
+     "analysis": "“art” 在新闻中意为「艺术」。原文：https://www.chinadaily.com.cn/a/202612/23/WS6b2ab760e4b03ebf851a3d50.html"
     }
    }
   ]
