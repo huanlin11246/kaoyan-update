@@ -1,5 +1,710 @@
 [
  {
+  "id": "d20261224",
+  "date": "2026-12-24",
+  "title": "每日全科新题 · 12 月 24 日",
+  "tags": [
+   "全科",
+   "时政",
+   "词汇",
+   "计算",
+   "电路"
+  ],
+  "highlights": [
+   {
+    "subject": "政治",
+    "text": "[求是网] 航天员和有关航天领域专家代表与中外记者见面交流（2026-12-24）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 国家发展改革委向民营企业公开推介46个投资项目（2026-12-24）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 11.34亿人“在线” 互联网发展呈现新图景（2026-12-24）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 联合国大会任命联合国副秘书长波拉德为代理秘书长（2026-12-24）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 习近平：强化政治引领管理监督激励关怀 努力让广大老干部生活幸福老有所为（2026-12-24）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 今日谈丨党建引领 老有所为（2026-12-24）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：research（研究）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：innovation（创新）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：opening-up（对外开放）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   }
+  ],
+  "items": [
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据求是网 2026-12-24 报道：航天员和有关航天领域专家代表与中外记者见面交流。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-24 由求是网公开发布。原文：http://www.qstheory.cn/20261224/91251159e9f94ee393c919ceab0112d7/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据人民网 2026-12-24 报道：国家发展改革委向民营企业公开推介46个投资项目。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-24 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261224/ac2d44f667f2490fab829f7f42a5f6dd/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据求是网 2026-12-24 报道：11.34亿人“在线” 互联网发展呈现新图景。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-24 由求是网公开发布。原文：http://www.qstheory.cn/20261224/3be70b7be97a4413b5b6ff569964f23a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据中国政府网 2026-12-24 报道：联合国大会任命联合国副秘书长波拉德为代理秘书长。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-24 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261224/6dbd81eb027f4b658a03065710b217dc/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据中国共产党新闻网 2026-12-24 报道：习近平：强化政治引领管理监督激励关怀 努力让广大老干部生活幸福老有所为。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-24 由中国共产党新闻网公开发布。原文：https://cpc.people.com.cn/n1/2026/1224/c64094-40857077.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据人民网 2026-12-24 报道：今日谈丨党建引领 老有所为。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-24 由中国共产党新闻网公开发布，题干误标为人民网。原文：https://cpc.people.com.cn/n1/2026/1224/c64387-40857085.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据人民网 2026-12-24 报道：文物回家，与国家强盛同脉同息。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-24 由人民网公开发布。原文：http://ent.people.com.cn/n1/2026/1224/c1012-40856824.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 22 日）据求是网 2026-12-22 报道：到国博，看近400件（套）文物“万里同归”。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-22 由人民网公开发布，题干误标为求是网。原文：http://ent.people.com.cn/n1/2026/1222/c1012-40855994.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据人民网 2026-11-30 报道：司法、谈判、调解、仲裁，多管齐下。（　）",
+     "answer": true,
+     "analysis": "该条 2026-11-30 由人民网公开发布。原文：http://ent.people.com.cn/n1/2026/1130/c1012-40842569.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据人民网 2026-12-24 报道：近观2026|枝叶关情。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-24 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1224/c461001-40857133.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 23 日）据新华网 2026-12-23 报道：潮头之上——中国经济向新而行的“园区”答卷。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-23 由新华网公开发布。原文：https://www.news.cn/fortune/20261223/73d44fcacd9047ab8cae145e4716e7ad/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据求是网 2026-12-24 报道：2026，中国体育的青春答卷。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-24 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/sports/20261224/27b0c41fadea49eba7264a678af82beb/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 23 日）据新华网 2026-12-23 报道：蒸蒸日上的中国丨2000亿件，你贡献了多少？。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-23 由新华网公开发布。原文：https://www.news.cn/comments/20261223/d134ee52bae24dfb966d81efb4009ae7/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据人民网 2026-12-24 报道：纪录片《同心而行丨语言与国界》。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-24 由新华网公开发布，题干误标为人民网。原文：https://www.news.cn/world/20261224/572cbfcb3bd14fb28f6eaead3a445214/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-24 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "航天员和有关航天领域专家代表与中外记者见面交流",
+      "国家发展改革委向民营企业公开推介46个投资项目",
+      "11.34亿人“在线” 互联网发展呈现新图景",
+      "联合国大会任命联合国副秘书长波拉德为代理秘书长"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-24 的报道：http://www.qstheory.cn/20261224/91251159e9f94ee393c919ceab0112d7/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-24 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "联合国大会任命联合国副秘书长波拉德为代理秘书长",
+      "习近平：强化政治引领管理监督激励关怀 努力让广大老干部生活幸福老有所为",
+      "今日谈丨党建引领 老有所为",
+      "文物回家，与国家强盛同脉同息"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-24 的报道：http://ent.people.com.cn/n1/2026/1224/c1012-40856824.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-24 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "文物回家，与国家强盛同脉同息",
+      "到国博，看近400件（套）文物“万里同归”",
+      "司法、谈判、调解、仲裁，多管齐下",
+      "近观2026|枝叶关情"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 人民网 2026-11-30 的报道：http://ent.people.com.cn/n1/2026/1130/c1012-40842569.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-24 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "近观2026|枝叶关情",
+      "潮头之上——中国经济向新而行的“园区”答卷",
+      "2026，中国体育的青春答卷",
+      "蒸蒸日上的中国丨2000亿件，你贡献了多少？"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 新华网 2026-12-23 的报道：https://www.news.cn/fortune/20261223/73d44fcacd9047ab8cae145e4716e7ad/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**HEPS project to boost research, innovation** 其中的 “research” 最接近的意思是（　）",
+     "options": [
+      "航空",
+      "汽车",
+      "研究",
+      "贸易"
+     ],
+     "answer": 2,
+     "analysis": "“research” 在新闻中意为「研究」。原文：https://www.chinadaily.com.cn/a/202612/24/WS6b2c6f3de4b03ebf851a41b0.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Innovation elevates growth of Chinese SMEs** 其中的 “innovation” 最接近的意思是（　）",
+     "options": [
+      "卫星",
+      "贫困",
+      "创新",
+      "消费者"
+     ],
+     "answer": 2,
+     "analysis": "“innovation” 在新闻中意为「创新」。原文：https://www.chinadaily.com.cn/a/202612/24/WS6b2c7218e4b03ebf851a41f6.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China unveils new forex measures to cut costs for small firms, boost opening-up** 其中的 “opening-up” 最接近的意思是（　）",
+     "options": [
+      "奥运的",
+      "消费",
+      "对外开放",
+      "现代化"
+     ],
+     "answer": 2,
+     "analysis": "“opening-up” 在新闻中意为「对外开放」。原文：https://www.chinadaily.com.cn/a/202612/24/WS6b2c77dee4b03ebf851a4256.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Museum management gets clear-cut rules** 其中的 “museum” 最接近的意思是（　）",
+     "options": [
+      "粮食",
+      "艺术",
+      "博物馆",
+      "关税"
+     ],
+     "answer": 2,
+     "analysis": "“museum” 在新闻中意为「博物馆」。原文：https://www.chinadaily.com.cn/a/202612/24/WS6b2c7344e4b03ebf851a4206.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Italy's opposition unites ahead of election** 其中的 “election” 最接近的意思是（　）",
+     "options": [
+      "峰会",
+      "技术",
+      "选举",
+      "贸易"
+     ],
+     "answer": 2,
+     "analysis": "“election” 在新闻中意为「选举」。原文：https://www.chinadaily.com.cn/a/202612/24/WS6b2c7602e4b03ebf851a4243.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Changing market opens new doors for NZ firms** 其中的 “market” 最接近的意思是（　）",
+     "options": [
+      "种子",
+      "消费者",
+      "市场",
+      "经济"
+     ],
+     "answer": 2,
+     "analysis": "“market” 在新闻中意为「市场」。原文：https://www.chinadaily.com.cn/a/202612/24/WS6b2c7492e4b03ebf851a4228.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China's satellite bolsters intl weather monitoring** 其中的 “satellite” 最接近的意思是（　）",
+     "options": [
+      "卫星",
+      "气候",
+      "艺术",
+      "博物馆"
+     ],
+     "answer": 0,
+     "analysis": "“satellite” 在新闻中意为「卫星」。原文：https://www.chinadaily.com.cn/a/202612/24/WS6b2c7399e4b03ebf851a420c.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China, US agree to extend Kuala Lumpur economic and trade arrangement to July 2027** 其中的 “economic” 最接近的意思是（　）",
+     "options": [
+      "经济的",
+      "创新",
+      "航天员",
+      "环境"
+     ],
+     "answer": 0,
+     "analysis": "“economic” 在新闻中意为「经济的」。原文：https://www.chinadaily.com.cn/a/202612/24/WS6b2ca4dee4b03ebf851a432d.html"
+    }
+   },
+   {
+    "path": "math/math1/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求极限 \\(\\lim\\limits_{x\\to0}\\dfrac{\\sin 6x}{3x}\\)。",
+     "answer": "2",
+     "accept": [
+      "2",
+      "2.00"
+     ],
+     "analysis": "\\(x\\to0\\) 时 \\(\\sin 6x\\sim 6x\\)，原式 \\(=\\dfrac{6}{3}\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "设 \\(f(x)=x^{3}+4x^{2}-5x\\)，求 \\(f'(2)\\)。",
+     "answer": "23",
+     "accept": [
+      "23"
+     ],
+     "analysis": "\\(f'(x)=3x^{2}+8x-5\\)，代入 \\(x=2\\) 得 \\(23\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求定积分 \\(\\int_{0}^{4}(x+6)\\,\\mathrm{d}x\\)。",
+     "answer": "32",
+     "accept": [
+      "32",
+      "32.00"
+     ],
+     "analysis": "\\(\\left[\\dfrac{1}{2}x^{2}+6x\\right]_{0}^{4}=32\\)。"
+    }
+   },
+   {
+    "path": "math/math2/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求极限 \\(\\lim\\limits_{x\\to0}\\dfrac{\\sin 5x}{5x}\\)。",
+     "answer": "1",
+     "accept": [
+      "1",
+      "1.00"
+     ],
+     "analysis": "\\(x\\to0\\) 时 \\(\\sin 5x\\sim 5x\\)，原式 \\(=\\dfrac{5}{5}\\)。"
+    }
+   },
+   {
+    "path": "math/math2/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "设 \\(f(x)=x^{3}-2x^{2}+0x\\)，求 \\(f'(1)\\)。",
+     "answer": "-1",
+     "accept": [
+      "-1"
+     ],
+     "analysis": "\\(f'(x)=3x^{2}-4x+0\\)，代入 \\(x=1\\) 得 \\(-1\\)。"
+    }
+   },
+   {
+    "path": "math/math2/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求定积分 \\(\\int_{0}^{2}(3x+2)\\,\\mathrm{d}x\\)。",
+     "answer": "10",
+     "accept": [
+      "10",
+      "10.00"
+     ],
+     "analysis": "\\(\\left[\\dfrac{3}{2}x^{2}+2x\\right]_{0}^{2}=10\\)。"
+    }
+   },
+   {
+    "path": "math/math1/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "计算二阶行列式 \\(\\begin{vmatrix}3&3\\\\5&1\\end{vmatrix}\\)。",
+     "answer": "-12",
+     "accept": [
+      "-12"
+     ],
+     "analysis": "二阶行列式 \\(=ad-bc=3\\times1-3\\times5=-12\\)。"
+    }
+   },
+   {
+    "path": "math/math1/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "矩阵 \\(A=\\begin{bmatrix}4&2\\\\0&2\\end{bmatrix}\\) 的两个特征值之和为多少？",
+     "answer": "6",
+     "accept": [
+      "6"
+     ],
+     "analysis": "上三角矩阵的特征值就是对角元 \\(4,2\\)，其和为迹 \\(6\\)。"
+    }
+   },
+   {
+    "path": "math/math2/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "计算二阶行列式 \\(\\begin{vmatrix}5&2\\\\5&6\\end{vmatrix}\\)。",
+     "answer": "20",
+     "accept": [
+      "20"
+     ],
+     "analysis": "二阶行列式 \\(=ad-bc=5\\times6-2\\times5=20\\)。"
+    }
+   },
+   {
+    "path": "math/math2/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "矩阵 \\(A=\\begin{bmatrix}1&5\\\\0&5\\end{bmatrix}\\) 的两个特征值之和为多少？",
+     "answer": "6",
+     "accept": [
+      "6"
+     ],
+     "analysis": "上三角矩阵的特征值就是对角元 \\(1,5\\)，其和为迹 \\(6\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gailv",
+    "q": {
+     "type": "calc",
+     "stem": "袋中有 5 个白球、3 个黑球，随机取出一球，取到白球的概率是（　）。",
+     "answer": "5/8",
+     "accept": [
+      "5/8",
+      "5/8",
+      "0.62"
+     ],
+     "analysis": "古典概型，\\(P=\\dfrac{5}{5+3}=5/8\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gailv",
+    "q": {
+     "type": "calc",
+     "stem": "已知 \\(P(A)=3/10,\\ P(B)=1/5,\\ P(AB)=1/10\\)，求 \\(P(A\\cup B)\\)。",
+     "answer": "2/5",
+     "accept": [
+      "2/5",
+      "0.40"
+     ],
+     "analysis": "\\(P(A\\cup B)=P(A)+P(B)-P(AB)=2/5\\)。"
+    }
+   },
+   {
+    "path": "circuit/laws",
+    "q": {
+     "type": "calc",
+     "stem": "三个电阻 \\(R_1=5\\,\\Omega,R_2=2\\,\\Omega,R_3=12\\,\\Omega\\) 串联接在 \\(10\\,\\text{V}\\) 电压源上，求电流 \\(I\\)（A）。",
+     "answer": "10/19",
+     "accept": [
+      "10/19",
+      "0.53"
+     ],
+     "analysis": "\\(I=\\dfrac{U}{R_1+R_2+R_3}=\\dfrac{10}{19}\\)。"
+    }
+   },
+   {
+    "path": "circuit/laws",
+    "q": {
+     "type": "calc",
+     "stem": "\\(R=5\\,\\Omega\\) 的电阻流过 \\(I=2\\,\\text{A}\\) 的电流，求它吸收的功率（W）。",
+     "answer": "20",
+     "accept": [
+      "20"
+     ],
+     "analysis": "\\(P=RI^{2}=5\\times2^{2}\\)。"
+    }
+   },
+   {
+    "path": "circuit/equiv",
+    "q": {
+     "type": "calc",
+     "stem": "\\(R_1=5\\,\\Omega\\) 与 \\(R_2=2\\,\\Omega\\) 并联，求等效电阻（\\(\\Omega\\)）。",
+     "answer": "10/7",
+     "accept": [
+      "10/7",
+      "1.43"
+     ],
+     "analysis": "\\(R_{eq}=\\dfrac{R_1R_2}{R_1+R_2}=\\dfrac{10}{7}\\)。"
+    }
+   },
+   {
+    "path": "circuit/analysis",
+    "q": {
+     "type": "calc",
+     "stem": "节点电路中，\\(3\\,\\text{A}\\) 电流源全部注入某节点，该节点经 \\(R_1=5\\,\\Omega\\) 与 \\(R_2=2\\,\\Omega\\) 接地，求节点电压（V）。",
+     "answer": "30/7",
+     "accept": [
+      "30/7",
+      "4.29"
+     ],
+     "analysis": "节点方程 \\(\\left(\\dfrac1{5}+\\dfrac1{2}\\right)U=3\\)，解得 \\(U=30/7\\)。"
+    }
+   },
+   {
+    "path": "circuit/theorems",
+    "q": {
+     "type": "calc",
+     "stem": "戴维南等效电路中 \\(U_{oc}=14\\,\\text{V}\\)，\\(R_{eq}=\\dfrac{5\\times2}{5+2}\\,\\Omega\\)，求负载可获得的最大功率（W）。",
+     "answer": "343/10",
+     "accept": [
+      "343/10",
+      "34.30"
+     ],
+     "analysis": "最大功率 \\(P_{max}=\\dfrac{U_{oc}^{2}}{4R_{eq}}=343/10\\)。"
+    }
+   },
+   {
+    "path": "circuit/opamp",
+    "q": {
+     "type": "calc",
+     "stem": "反相放大电路中 \\(R_f=14\\,\\text{k}\\Omega\\)，\\(R_1=5\\,\\text{k}\\Omega\\)，\\(u_i=4\\,\\text{mV}\\)，求 \\(u_o\\)（mV）。",
+     "answer": "-56/5",
+     "accept": [
+      "-56/5",
+      "-11.20"
+     ],
+     "analysis": "\\(u_o=-\\dfrac{R_f}{R_1}u_i=-\\dfrac{14}{5}\\times4\\)。"
+    }
+   },
+   {
+    "path": "circuit/energystore",
+    "q": {
+     "type": "calc",
+     "stem": "\\(C=11\\,\\mu\\text{F}\\) 的电容两端电压为 \\(17\\,\\text{V}\\)，求储存的电场能量（mJ）。",
+     "answer": "3179/2000",
+     "accept": [
+      "3179/2000",
+      "1.59"
+     ],
+     "analysis": "\\(W=\\dfrac12CU^{2}=\\dfrac12\\times11\\,\\mu\\text{F}\\times(17\\,\\text{V})^{2}\\)。"
+    }
+   },
+   {
+    "path": "circuit/dynamic",
+    "q": {
+     "type": "calc",
+     "stem": "\\(R=5\\,\\text{k}\\Omega\\) 与 \\(C=11\\,\\mu\\text{F}\\) 构成一阶 RC 电路，求时间常数 \\(\\tau\\)（ms）。",
+     "answer": "11/200",
+     "accept": [
+      "11/200",
+      "0.06"
+     ],
+     "analysis": "\\(\\tau=RC=5\\,\\text{k}\\Omega\\times11\\,\\mu\\text{F}\\)。"
+    }
+   },
+   {
+    "path": "circuit/sinusoid",
+    "q": {
+     "type": "calc",
+     "stem": "阻抗 \\(Z=12+j6\\,\\Omega\\)，求其模 \\(|Z|\\)（\\(\\Omega\\)，保留两位小数）。",
+     "answer": "13.42",
+     "accept": [
+      "13.42"
+     ],
+     "analysis": "\\(|Z|=\\sqrt{R^{2}+X^{2}}=\\sqrt{12^{2}+6^{2}}\\)。"
+    }
+   },
+   {
+    "path": "circuit/frequency",
+    "q": {
+     "type": "calc",
+     "stem": "RLC 串联电路中 \\(L=15\\,\\text{mH}\\)，\\(C=64\\,\\mu\\text{F}\\)，求谐振频率 \\(f_0\\)（Hz，保留一位小数）。",
+     "answer": "162.4",
+     "accept": [
+      "162.4"
+     ],
+     "analysis": "\\(f_0=\\dfrac1{2\\pi\\sqrt{LC}}\\)，代入 \\(L=15\\,\\text{mH},C=64\\,\\mu\\text{F}\\)。"
+    }
+   },
+   {
+    "path": "circuit/coupling",
+    "q": {
+     "type": "calc",
+     "stem": "两线圈 \\(L_1=2\\,\\text{mH}\\)，\\(L_2=14\\,\\text{mH}\\)，耦合系数 \\(k=0.6\\)，求互感 \\(M\\)（mH）。",
+     "answer": "3.17",
+     "accept": [
+      "3.17"
+     ],
+     "analysis": "\\(M=k\\sqrt{L_1L_2}=0.6\\times\\sqrt{2\\times14}\\)。"
+    }
+   },
+   {
+    "path": "circuit/threephase",
+    "q": {
+     "type": "calc",
+     "stem": "三相电源线电压为 \\(380\\,\\text{V}\\)，对称星形负载的相电压是多少 V（保留一位小数）？",
+     "answer": "219.4",
+     "accept": [
+      "219.4"
+     ],
+     "analysis": "星形连接 \\(U_l=\\sqrt3 U_p\\)，故 \\(U_p=\\dfrac{380}{\\sqrt3}\\)。"
+    }
+   },
+   {
+    "path": "circuit/nonsinusoid",
+    "q": {
+     "type": "calc",
+     "stem": "非正弦电流 \\(i(t)=8+6\\sin\\omega t\\,\\text{A}\\)，求其有效值（A，保留两位小数）。",
+     "answer": "9.06",
+     "accept": [
+      "9.06"
+     ],
+     "analysis": "\\(I=\\sqrt{8^{2}+\\left(\\dfrac{6}{\\sqrt2}\\right)^{2}}\\)。"
+    }
+   },
+   {
+    "path": "circuit/laplace",
+    "q": {
+     "type": "calc",
+     "stem": "已知 \\(F(s)=\\dfrac1{s+7}\\)，求初值 \\(f(0_+)\\)。",
+     "answer": "1",
+     "accept": [
+      "1"
+     ],
+     "analysis": "初值定理 \\(f(0_+)=\\lim\\limits_{s\\to\\infty}sF(s)=\\lim\\limits_{s\\to\\infty}\\dfrac{s}{s+7}=1\\)。"
+    }
+   },
+   {
+    "path": "circuit/twoport",
+    "q": {
+     "type": "calc",
+     "stem": "二端口 \\(Z_{11}=14\\,\\Omega,Z_{12}=Z_{21}=4\\,\\Omega,Z_{22}=6\\,\\Omega\\)，负载 \\(Z_L=4\\,\\Omega\\)，求输入阻抗（\\(\\Omega\\)）。",
+     "answer": "62/5",
+     "accept": [
+      "62/5",
+      "12.40"
+     ],
+     "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=14-\\dfrac{4^{2}}{6+4}\\)。"
+    }
+   }
+  ]
+ },
+ {
   "id": "d20261223",
   "date": "2026-12-23",
   "title": "每日全科新题 · 12 月 23 日",
