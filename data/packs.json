@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 持续做大做强先进制造业需要处理好四对关系（2026-12-23）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 为什么要坚持和加强党对国有企业的领导（2026-12-23）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 我国产业基础能力面临哪些现实挑战（2026-12-23）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 破除潜规则为什么重要？（2026-12-23）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 习近平对全国老干部工作作出重要指示（2026-12-24）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 今日谈丨党建引领 老有所为（2026-12-24）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：economy（经济）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：exports（出口）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：trade（贸易）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[中国政府网] 国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复（2026-12-23）"
    },
    {
@@ -46,14 +90,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：healthcare（医疗保健）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    },
    {
     "subject": "政治",
@@ -1008,6 +1044,279 @@
      ],
      "answer": 2,
      "analysis": "“art” 在新闻中意为「艺术」。原文：https://www.chinadaily.com.cn/a/202612/23/WS6b2ab760e4b03ebf851a3d50.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 23 日）据求是网 2026-12-23 报道：持续做大做强先进制造业需要处理好四对关系。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-23 由求是网公开发布。原文：http://www.qstheory.cn/20261223/9f6ca9430c8d4f0eadf07e9ca1fa06ff/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 23 日）据人民网 2026-12-23 报道：为什么要坚持和加强党对国有企业的领导。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-23 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261223/c3f68a6090b74e4192391555ba0a3991/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 23 日）据求是网 2026-12-23 报道：我国产业基础能力面临哪些现实挑战。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-23 由求是网公开发布。原文：http://www.qstheory.cn/20261223/30532ed64b47437e98ad4435d294a811/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 23 日）据中国政府网 2026-12-23 报道：破除潜规则为什么重要？。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-23 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261223/e45e3fb1dd034a5ca3fbf6b1f4c990c2/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据人民网 2026-12-24 报道：习近平对全国老干部工作作出重要指示。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-24 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1224/c1024-40856817.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据新华网 2026-12-24 报道：今日谈丨党建引领 老有所为。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-24 由人民网公开发布，题干误标为新华网。原文：http://opinion.people.com.cn/n1/2026/1224/c461529-40856822.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据人民网 2026-12-24 报道：凝聚推进中国式现代化的奋进力量。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-24 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1224/c1001-40856818.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据求是网 2026-12-24 报道：李强将出席澜沧江—湄公河合作第五次领导人会议。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-24 由人民网公开发布，题干误标为求是网。原文：http://politics.people.com.cn/n1/2026/1224/c1024-40856819.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据新华网 2026-12-24 报道：努力塑造对外开放新格局——学习领会中央经济工作会议精神述评之四。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-24 由新华网公开发布。原文：https://www.news.cn/fortune/20261224/bf33fe81ce6e406c9f20f80d1f5eb778/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 23 日）据新华网 2026-12-23 报道：看中国丨上海：百年砥砺辟新天，勇立潮头敢为先。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-23 由新华网公开发布。原文：https://www.news.cn/politics/20261223/cb7617ea2c6a4964b4cb36fbaf376273/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 23 日）据新华网 2026-12-23 报道：76年了，我们依旧铭记长津湖战役。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-23 由新华网公开发布。原文：https://www.news.cn/politics/20261223/0bc9683f52e540fda4b40395662c01cd/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 23 日）据求是网 2026-12-23 报道：在场丨这束光，比太阳亮万亿倍。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-23 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/tech/20261223/c67e7272f206428f9321a0ec3d2d9df7/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-23 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "持续做大做强先进制造业需要处理好四对关系",
+      "为什么要坚持和加强党对国有企业的领导",
+      "我国产业基础能力面临哪些现实挑战",
+      "破除潜规则为什么重要？"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-23 的报道：http://www.qstheory.cn/20261223/9f6ca9430c8d4f0eadf07e9ca1fa06ff/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-23 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "破除潜规则为什么重要？",
+      "习近平对全国老干部工作作出重要指示",
+      "今日谈丨党建引领 老有所为",
+      "凝聚推进中国式现代化的奋进力量"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-24 的报道：http://politics.people.com.cn/n1/2026/1224/c1001-40856818.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-24 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "凝聚推进中国式现代化的奋进力量",
+      "李强将出席澜沧江—湄公河合作第五次领导人会议",
+      "努力塑造对外开放新格局——学习领会中央经济工作会议精神述评之四",
+      "看中国丨上海：百年砥砺辟新天，勇立潮头敢为先"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-12-24 的报道：https://www.news.cn/fortune/20261224/bf33fe81ce6e406c9f20f80d1f5eb778/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Things that surprised me about China's economy** 其中的 “economy” 最接近的意思是（　）",
+     "options": [
+      "经济",
+      "改革",
+      "港口",
+      "金融"
+     ],
+     "answer": 0,
+     "analysis": "“economy” 在新闻中意为「经济」。原文：https://www.chinadaily.com.cn/a/202612/24/WS6b2c4dc0e4b03ebf851a4108.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Firms fined for illegal gallium exports** 其中的 “exports” 最接近的意思是（　）",
+     "options": [
+      "绿色的",
+      "协议",
+      "农村的",
+      "出口"
+     ],
+     "answer": 3,
+     "analysis": "“exports” 在新闻中意为「出口」。原文：https://www.chinadaily.com.cn/a/202612/24/WS6b2bfe31e4b03ebf851a40fa.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Stable trade ties serve EU, China interests** 其中的 “trade” 最接近的意思是（　）",
+     "options": [
+      "绿色的",
+      "贸易",
+      "文化",
+      "安全"
+     ],
+     "answer": 1,
+     "analysis": "“trade” 在新闻中意为「贸易」。原文：https://www.chinadaily.com.cn/a/202612/24/WS6b2c4eb6e4b03ebf851a4115.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Li to attend Lancang-Mekong Cooperation Leaders' Meeting in Guilin** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "考试",
+      "住房",
+      "合作",
+      "奖牌"
+     ],
+     "answer": 2,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/23/WS6b2b8089e4b03ebf851a4010.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Malaysian defense minister announces resignation** 其中的 “defense” 最接近的意思是（　）",
+     "options": [
+      "国防",
+      "对外开放",
+      "金融",
+      "政策"
+     ],
+     "answer": 0,
+     "analysis": "“defense” 在新闻中意为「国防」。原文：https://www.chinadaily.com.cn/a/202612/23/WS6b2b827fe4b03ebf851a4021.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Chinese travelers help lift Australia's tourism sector** 其中的 “tourism” 最接近的意思是（　）",
+     "options": [
+      "旅游业",
+      "立法",
+      "疫苗",
+      "住房"
+     ],
+     "answer": 0,
+     "analysis": "“tourism” 在新闻中意为「旅游业」。原文：https://www.chinadaily.com.cn/a/202612/23/WS6b2b3bb3e4b03ebf851a3f63.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Moscow starts Christmas truce along entire Ukrainian conflict frontline: defense ministry** 其中的 “defense” 最接近的意思是（　）",
+     "options": [
+      "公民的",
+      "革命的",
+      "国防",
+      "法院"
+     ],
+     "answer": 2,
+     "analysis": "“defense” 在新闻中意为「国防」。原文：https://www.chinadaily.com.cn/a/202612/24/WS6b2c5a29e4b03ebf851a413f.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China moves to ease forex settlement for cross-border trade** 其中的 “trade” 最接近的意思是（　）",
+     "options": [
+      "购物",
+      "碳",
+      "贸易",
+      "人口"
+     ],
+     "answer": 2,
+     "analysis": "“trade” 在新闻中意为「贸易」。原文：https://www.chinadaily.com.cn/a/202612/23/WS6b2bc897e4b03ebf851a40e0.html"
     }
    }
   ]
