@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[中国政府网] 中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》（2026-12-24）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 乌拉圭将于2027年1月1日起对中国公民免签（2026-12-24）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 怎么理解现代化产业体系要以实体经济为支撑（2026-12-24）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 以明规矩之威消除潜规则之害（2026-12-23）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 深刻把握建设现代化产业体系的丰富内涵和实践要求（2026-12-24）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 从两张报表到两张名片（2026-12-10）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：market（市场）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：astronaut（航天员）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：court（法院）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 航天员和有关航天领域专家代表与中外记者见面交流（2026-12-24）"
    },
    {
@@ -46,14 +90,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：opening-up（对外开放）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    }
   ],
   "items": [
@@ -700,6 +736,303 @@
       "12.40"
      ],
      "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=14-\\dfrac{4^{2}}{6+4}\\)。"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据中国政府网 2026-12-24 报道：中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-24 由中国政府网公开发布。原文：https://www.gov.cn/zhengce/202612/content_7089648.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据人民网 2026-12-24 报道：乌拉圭将于2027年1月1日起对中国公民免签。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-24 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261224/5176232a0e2b4c7a9bd8d36b706f0cab/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据求是网 2026-12-24 报道：怎么理解现代化产业体系要以实体经济为支撑。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-24 由求是网公开发布。原文：http://www.qstheory.cn/20261224/e99e3dc374474ccb93cd07be03e69c06/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 23 日）据中国政府网 2026-12-23 报道：以明规矩之威消除潜规则之害。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-23 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261223/8b9e17fc86b64f65865c99e29abf0b56/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据求是网 2026-12-24 报道：深刻把握建设现代化产业体系的丰富内涵和实践要求。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-24 由求是网公开发布。原文：http://www.qstheory.cn/20261224/c42479035b454615b800827717a6c153/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 10 日）据新华网 2026-12-10 报道：从两张报表到两张名片。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-10 由人民网公开发布，题干误标为新华网。原文：http://opinion.people.com.cn/n1/2026/1210/c461529-40848600.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 14 日）据人民网 2026-12-14 报道：更好统筹发展和安全。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-14 由人民网公开发布。原文：http://opinion.people.com.cn/n1/2026/1214/c461529-40850423.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 18 日）据求是网 2026-12-18 报道：对中国经济发展的信心从何而来。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-18 由人民网公开发布，题干误标为求是网。原文：http://opinion.people.com.cn/n1/2026/1218/c461530-40853464.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据人民网 2026-12-24 报道：习近平强调要以伙伴精神发展中欧关系。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-24 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1224/c461001-40857393.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据新华网 2026-12-24 报道：镜观中国·年度记忆丨奋楫潮头，看见发展脉动。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-24 由新华网公开发布。原文：https://www.news.cn/photo/20261224/7fb2031047c340ab8b496ba0c91c17b7/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据新华网 2026-12-24 报道：年终报道丨12处世界风光，承包你的新年手机壁纸。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-24 由新华网公开发布。原文：https://www.news.cn/politics/20261224/c6d37229fb854289b44e1cccdffff5b8/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据求是网 2026-12-24 报道：在场丨2026年，我身边多了一条大河。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-24 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/politics/20261224/394b14ab463949008f2f39ff198588d6/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据新华网 2026-12-24 报道：星空相册丨年度最大满月亮相天宇。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-24 由新华网公开发布。原文：https://www.news.cn/photo/20261224/c8eb4a471e824d68972b2032dedf6e4f/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-24 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+      "乌拉圭将于2027年1月1日起对中国公民免签",
+      "怎么理解现代化产业体系要以实体经济为支撑",
+      "以明规矩之威消除潜规则之害"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 中国政府网 2026-12-24 的报道：https://www.gov.cn/zhengce/202612/content_7089648.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-23 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "以明规矩之威消除潜规则之害",
+      "深刻把握建设现代化产业体系的丰富内涵和实践要求",
+      "从两张报表到两张名片",
+      "更好统筹发展和安全"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-14 的报道：http://opinion.people.com.cn/n1/2026/1214/c461529-40850423.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-14 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "更好统筹发展和安全",
+      "对中国经济发展的信心从何而来",
+      "习近平强调要以伙伴精神发展中欧关系",
+      "镜观中国·年度记忆丨奋楫潮头，看见发展脉动"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 人民网 2026-12-24 的报道：http://politics.people.com.cn/n1/2026/1224/c461001-40857393.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-24 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "镜观中国·年度记忆丨奋楫潮头，看见发展脉动",
+      "年终报道丨12处世界风光，承包你的新年手机壁纸",
+      "在场丨2026年，我身边多了一条大河",
+      "星空相册丨年度最大满月亮相天宇"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 新华网 2026-12-24 的报道：https://www.news.cn/politics/20261224/c6d37229fb854289b44e1cccdffff5b8/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China to step up efforts to stabilize property market in 2027** 其中的 “market” 最接近的意思是（　）",
+     "options": [
+      "市场",
+      "就业",
+      "文化遗产",
+      "人才"
+     ],
+     "answer": 0,
+     "analysis": "“market” 在新闻中意为「市场」。原文：https://www.chinadaily.com.cn/a/202612/24/WS6b2ccd81e4b03ebf851a4386.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Pakistani astronaut recalls guidance from China's space heroes** 其中的 “astronaut” 最接近的意思是（　）",
+     "options": [
+      "外交",
+      "奥运的",
+      "航天员",
+      "贸易"
+     ],
+     "answer": 2,
+     "analysis": "“astronaut” 在新闻中意为「航天员」。原文：https://www.chinadaily.com.cn/a/202612/24/WS6b2cb2b5e4b03ebf851a4343.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Top court urges stronger IP protection, research on countering foreign sanctions** 其中的 “court” 最接近的意思是（　）",
+     "options": [
+      "半导体",
+      "法院",
+      "协议",
+      "金融"
+     ],
+     "answer": 1,
+     "analysis": "“court” 在新闻中意为「法院」。原文：https://www.chinadaily.com.cn/a/202612/24/WS6b2cd7b4e4b03ebf851a43b7.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China, US agree to 6-month extension of trade arrangements** 其中的 “trade” 最接近的意思是（　）",
+     "options": [
+      "回收利用的",
+      "贸易",
+      "航天器",
+      "种子"
+     ],
+     "answer": 1,
+     "analysis": "“trade” 在新闻中意为「贸易」。原文：https://www.chinadaily.com.cn/a/202612/24/WS6b2cc1dfe4b03ebf851a435a.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Intl volunteers bring Wuxi Museum's ancient treasures to life** 其中的 “museum” 最接近的意思是（　）",
+     "options": [
+      "文化",
+      "住房",
+      "博物馆",
+      "教练"
+     ],
+     "answer": 2,
+     "analysis": "“museum” 在新闻中意为「博物馆」。原文：https://www.chinadaily.com.cn/a/202612/24/WS6b2cc24ae4b03ebf851a435e.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Photo exhibition marks Tianjin-Wellington sister-city ties** 其中的 “exhibition” 最接近的意思是（　）",
+     "options": [
+      "基础设施",
+      "展览",
+      "绿色的",
+      "国防"
+     ],
+     "answer": 1,
+     "analysis": "“exhibition” 在新闻中意为「展览」。原文：https://www.chinadaily.com.cn/a/202612/24/WS6b2cd628e4b03ebf851a439e.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Chinese new technology helps chemical industry go green** 其中的 “technology” 最接近的意思是（　）",
+     "options": [
+      "现代化",
+      "安全",
+      "绿色的",
+      "技术"
+     ],
+     "answer": 3,
+     "analysis": "“technology” 在新闻中意为「技术」。原文：https://www.chinadaily.com.cn/a/202612/24/WS6b2cc6d2e4b03ebf851a437b.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Chinese vice-president meets Saudi defense minister** 其中的 “defense” 最接近的意思是（　）",
+     "options": [
+      "国防",
+      "奥运的",
+      "汽车",
+      "贫困"
+     ],
+     "answer": 0,
+     "analysis": "“defense” 在新闻中意为「国防」。原文：https://www.chinadaily.com.cn/a/202612/24/WS6b2cd335e4b03ebf851a439c.html"
     }
    }
   ]
