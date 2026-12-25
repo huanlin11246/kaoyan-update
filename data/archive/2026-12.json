@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话（2026-12-25）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 新闻分析：本轮寒潮为何降温幅度更大（2026-12-25）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 建设现代化产业体系为何传统产业不能丢（2026-12-25）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 消费税征收环节后移意味着什么（2026-12-24）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 中共中央政治局召开民主生活会强调（2026-12-25）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话（2026-12-25）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：court（法院）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：finance（金融）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：shipping（航运）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 医保目录“上新” 这些药纳入报销范围（2026-12-25）"
    },
    {
@@ -46,14 +90,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：legislation（立法）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    }
   ],
   "items": [
@@ -701,6 +737,303 @@
       "11.11"
      ],
      "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=12-\\dfrac{4^{2}}{13+5}\\)。"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 25 日）据求是网 2026-12-25 报道：中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-25 由求是网公开发布。原文：http://www.qstheory.cn/20261225/8ac2b54246d74b6381a6301b91740c0d/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 25 日）据人民网 2026-12-25 报道：新闻分析：本轮寒潮为何降温幅度更大。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-25 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261225/794c4b87372e4f03873b6b3bfe22e37e/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 25 日）据求是网 2026-12-25 报道：建设现代化产业体系为何传统产业不能丢。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-25 由求是网公开发布。原文：http://www.qstheory.cn/20261225/13c81b3f8072440aad42c8d8c038d31a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据中国政府网 2026-12-24 报道：消费税征收环节后移意味着什么。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-24 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261224/3ea60376ea024dc396e0311bcf59c18f/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 25 日）据中国共产党新闻网 2026-12-25 报道：中共中央政治局召开民主生活会强调。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-25 由中国共产党新闻网公开发布。原文：https://cpc.people.com.cn/n1/2026/1225/c64094-40858142.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 25 日）据新华网 2026-12-25 报道：中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-25 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1225/c1024-40858140.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 25 日）据人民网 2026-12-25 报道：延安苹果的答卷 红旗渠畔的回响。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-25 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1225/c1001-40857467.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 25 日）据求是网 2026-12-25 报道：元首外交引领中美建设性战略稳定关系新进程。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-25 由人民网公开发布，题干误标为求是网。原文：https://world.people.com.cn/n1/2026/1225/c1002-40857481.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 25 日）据人民网 2026-12-25 报道：学好用好《习近平文化文选》 扎实推进文化强国建设。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-25 由人民网公开发布。原文：http://opinion.people.com.cn/n1/2026/1225/c461530-40857503.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 25 日）据新华网 2026-12-25 报道：创意微视频丨中国机器人2026：这一年有多忙？。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-25 由新华网公开发布。原文：https://www.news.cn/tech/20261225/f34edf7373964bb0918bb9c44960a9cb/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 25 日）据新华网 2026-12-25 报道：拾古纪丨万里同归 国宝回家。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-25 由新华网公开发布。原文：https://www.news.cn/politics/20261225/1353f6c4736043778550c8f35208d9ac/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 25 日）据求是网 2026-12-25 报道：2027年贺岁金银纪念币发行。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-25 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/photo/20261225/2a93cc9ade674e3791e9f5f577381039/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 25 日）据新华网 2026-12-25 报道：年度最大满月亮相冬夜 一组“超级月亮”靓照来袭。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-25 由新华网公开发布。原文：https://www.news.cn/tech/20261225/5d1c55555a9d4b61953edf71e4bfc12b/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-25 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话",
+      "新闻分析：本轮寒潮为何降温幅度更大",
+      "建设现代化产业体系为何传统产业不能丢",
+      "消费税征收环节后移意味着什么"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-25 的报道：http://www.qstheory.cn/20261225/8ac2b54246d74b6381a6301b91740c0d/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-24 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "消费税征收环节后移意味着什么",
+      "中共中央政治局召开民主生活会强调",
+      "中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话",
+      "延安苹果的答卷 红旗渠畔的回响"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-25 的报道：http://politics.people.com.cn/n1/2026/1225/c1001-40857467.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-25 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "延安苹果的答卷 红旗渠畔的回响",
+      "元首外交引领中美建设性战略稳定关系新进程",
+      "学好用好《习近平文化文选》 扎实推进文化强国建设",
+      "创意微视频丨中国机器人2026：这一年有多忙？"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 人民网 2026-12-25 的报道：http://opinion.people.com.cn/n1/2026/1225/c461530-40857503.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-25 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "创意微视频丨中国机器人2026：这一年有多忙？",
+      "拾古纪丨万里同归 国宝回家",
+      "2027年贺岁金银纪念币发行",
+      "年度最大满月亮相冬夜 一组“超级月亮”靓照来袭"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 新华网 2026-12-25 的报道：https://www.news.cn/politics/20261225/1353f6c4736043778550c8f35208d9ac/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China's top court outlines priorities for judicial work over next five years** 其中的 “court” 最接近的意思是（　）",
+     "options": [
+      "废弃物",
+      "法院",
+      "种子",
+      "冠军"
+     ],
+     "answer": 1,
+     "analysis": "“court” 在新闻中意为「法院」。原文：https://www.chinadaily.com.cn/a/202612/25/WS6b2e2861e4b03ebf851a46f5.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China to expand fiscal spending in 2027: finance minister** 其中的 “finance” 最接近的意思是（　）",
+     "options": [
+      "选举",
+      "金融",
+      "太空舱",
+      "人口"
+     ],
+     "answer": 1,
+     "analysis": "“finance” 在新闻中意为「金融」。原文：https://www.chinadaily.com.cn/a/202612/25/WS6b2dfff1e4b03ebf851a46a1.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Wuxi's Jiangyin opens direct shipping route to India** 其中的 “shipping” 最接近的意思是（　）",
+     "options": [
+      "医疗保健",
+      "峰会",
+      "技术",
+      "航运"
+     ],
+     "answer": 3,
+     "analysis": "“shipping” 在新闻中意为「航运」。原文：https://www.chinadaily.com.cn/a/202612/25/WS6b2e28dee4b03ebf851a4706.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**First snow adds romance to Lushan's love film week** 其中的 “film” 最接近的意思是（　）",
+     "options": [
+      "卫星",
+      "电影",
+      "消费",
+      "对外开放"
+     ],
+     "answer": 1,
+     "analysis": "“film” 在新闻中意为「电影」。原文：https://www.chinadaily.com.cn/a/202612/25/WS6b2e13f4e4b03ebf851a46bd.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Thailand's Christmas Star Parade seeks to boost local tourism** 其中的 “tourism” 最接近的意思是（　）",
+     "options": [
+      "旅游业",
+      "航运",
+      "奖牌",
+      "文化遗产"
+     ],
+     "answer": 0,
+     "analysis": "“tourism” 在新闻中意为「旅游业」。原文：https://www.chinadaily.com.cn/a/202612/24/WS6b2d1836e4b03ebf851a444a.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China to maintain moderately loose monetary policy** 其中的 “policy” 最接近的意思是（　）",
+     "options": [
+      "数字的",
+      "政策",
+      "港口",
+      "出口"
+     ],
+     "answer": 1,
+     "analysis": "“policy” 在新闻中意为「政策」。原文：https://www.chinadaily.com.cn/a/202612/25/WS6b2e508ee4b03ebf851a4768.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**PBOC, CSRC chiefs discuss measures to stabilize capital market** 其中的 “market” 最接近的意思是（　）",
+     "options": [
+      "国防",
+      "投资",
+      "铁路",
+      "市场"
+     ],
+     "answer": 3,
+     "analysis": "“market” 在新闻中意为「市场」。原文：https://www.chinadaily.com.cn/a/202612/24/WS6b2cfd93e4b03ebf851a4418.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**AI helps boost Guangzhou's trade volume to record high** 其中的 “trade” 最接近的意思是（　）",
+     "options": [
+      "遗产",
+      "人口",
+      "贸易",
+      "数字的"
+     ],
+     "answer": 2,
+     "analysis": "“trade” 在新闻中意为「贸易」。原文：https://www.chinadaily.com.cn/a/202612/25/WS6b2de296e4b03ebf851a467d.html"
     }
    }
   ]
