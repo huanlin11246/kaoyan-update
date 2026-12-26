@@ -13,6 +13,42 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 严肃查处结交或充当政治掮客、政治骗子行为（2026-12-24）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 净化政治生态是一项系统工程（2026-12-24）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 新时代我国先进制造业的主攻方向是什么（2026-12-25）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 《求是》杂志“党员来信”栏目征稿启事（2026-12-24）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 习近平总书记关切事|让未来产业拔节生长（2026-12-26）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 步履不停 民生为要（2026-12-26）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：satellite（卫星）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 年终购物车，有啥新变化？（2026-12-26）"
    },
    {
@@ -46,14 +82,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：innovation（创新）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    },
    {
     "subject": "政治",
@@ -864,6 +892,174 @@
      ],
      "answer": 2,
      "analysis": "“policy” 在新闻中意为「政策」。原文：https://www.chinadaily.com.cn/a/202612/26/WS6b2f9da6e4b03ebf851a48e0.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据求是网 2026-12-24 报道：严肃查处结交或充当政治掮客、政治骗子行为。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-24 由求是网公开发布。原文：http://www.qstheory.cn/20261224/341df415ae5e41368e6d0b454ce60c3d/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据人民网 2026-12-24 报道：净化政治生态是一项系统工程。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-24 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261224/f3683a8fc6104782a428b99014663381/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 25 日）据求是网 2026-12-25 报道：新时代我国先进制造业的主攻方向是什么。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-25 由求是网公开发布。原文：http://www.qstheory.cn/20261225/3deaaab8ebf548ebb7553551cdd56709/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 24 日）据中国政府网 2026-12-24 报道：《求是》杂志“党员来信”栏目征稿启事。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-24 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261224/78f038f6edcd427cb4c12cab7b9d5cb5/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 26 日）据人民网 2026-12-26 报道：习近平总书记关切事|让未来产业拔节生长。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-26 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1226/c461001-40858415.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 26 日）据新华网 2026-12-26 报道：步履不停 民生为要。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-26 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1226/c461001-40858417.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 26 日）据人民网 2026-12-26 报道：做好元旦春节期间正风肃纪工作 中纪委印发通知。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-26 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1226/c461001-40858412.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 26 日）据求是网 2026-12-26 报道：激发民间投资活力 民企参与国家重大项目建设再迎利好。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-26 由人民网公开发布，题干误标为求是网。原文：http://finance.people.com.cn/n1/2026/1226/c1004-40858364.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 26 日）据新华网 2026-12-26 报道：丰年承硕果 沃野启新耕。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-26 由新华网公开发布。原文：https://www.news.cn/20261226/4fd977a3b18b4f98b89d4129ddc9cc4e/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 26 日）据新华网 2026-12-26 报道：我国成功发射遥感五十六号04-09星。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-26 由新华网公开发布。原文：https://www.news.cn/tech/20261226/598a54f44bae438aa79ff524398a0fbf/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 26 日）据新华网 2026-12-26 报道：镜观中国·新华社国内新闻照片一周精选。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-26 由新华网公开发布。原文：https://www.news.cn/photo/20261226/f9af8c534780455abb629474f2377a74/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 26 日）据求是网 2026-12-26 报道：我的光影故事丨等待，野生动物摄影最长的曝光。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-26 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/politics/20261226/e8c0d9bf560e4f7d97a8e210fede19f8/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-24 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "严肃查处结交或充当政治掮客、政治骗子行为",
+      "净化政治生态是一项系统工程",
+      "新时代我国先进制造业的主攻方向是什么",
+      "《求是》杂志“党员来信”栏目征稿启事"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-24 的报道：http://www.qstheory.cn/20261224/341df415ae5e41368e6d0b454ce60c3d/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-24 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "《求是》杂志“党员来信”栏目征稿启事",
+      "习近平总书记关切事|让未来产业拔节生长",
+      "步履不停 民生为要",
+      "做好元旦春节期间正风肃纪工作 中纪委印发通知"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-26 的报道：http://politics.people.com.cn/n1/2026/1226/c461001-40858412.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-26 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "做好元旦春节期间正风肃纪工作 中纪委印发通知",
+      "激发民间投资活力 民企参与国家重大项目建设再迎利好",
+      "丰年承硕果 沃野启新耕",
+      "我国成功发射遥感五十六号04-09星"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-12-26 的报道：https://www.news.cn/20261226/4fd977a3b18b4f98b89d4129ddc9cc4e/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China launches new remote sensing satellite group** 其中的 “satellite” 最接近的意思是（　）",
+     "options": [
+      "旅客",
+      "展览",
+      "立法",
+      "卫星"
+     ],
+     "answer": 3,
+     "analysis": "“satellite” 在新闻中意为「卫星」。原文：https://www.chinadaily.com.cn/a/202612/26/WS6b2fbe91e4b03ebf851a48f9.html"
     }
    }
   ]
