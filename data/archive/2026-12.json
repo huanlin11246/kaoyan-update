@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 年终购物车，有啥新变化？（2026-12-26）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 报告显示：中国持续保持全球第一制造大国地位（2026-12-26）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 深入生活、精耕细作，推出更多精品力作（2026-12-26）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 建设现代化产业体系为什么要因地制宜（2026-12-26）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 和音丨守正笃行，做动荡世界的“定盘星”（2026-12-26）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 稳健前行，当好世界经济增长的“稳定锚”（2026-12-25）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：policy（政策）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：heritage（文化遗产）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：innovation（创新）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 财政政策如何更加积极有效（2026-12-26）"
    },
    {
@@ -38,14 +82,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：market（市场）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    }
   ],
   "items": [
@@ -585,6 +621,249 @@
       "9.94"
      ],
      "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=10-\\dfrac{1^{2}}{9+7}\\)。"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 26 日）据求是网 2026-12-26 报道：年终购物车，有啥新变化？。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-26 由求是网公开发布。原文：http://www.qstheory.cn/20261226/e3e94f64e45b4b3589255dade4259c92/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 26 日）据人民网 2026-12-26 报道：报告显示：中国持续保持全球第一制造大国地位。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-26 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261226/704e75d7a15d4e4dbb1647b711d01e0d/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 26 日）据求是网 2026-12-26 报道：深入生活、精耕细作，推出更多精品力作。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-26 由求是网公开发布。原文：http://www.qstheory.cn/20261226/55f45d00c4f7455792041456ef4f1cbd/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 26 日）据中国政府网 2026-12-26 报道：建设现代化产业体系为什么要因地制宜。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-26 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261226/97cc63d0d2094275ada56a9eb87cd9a0/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 26 日）据人民网 2026-12-26 报道：和音丨守正笃行，做动荡世界的“定盘星”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-26 由人民网公开发布。原文：http://opinion.people.com.cn/n1/2026/1226/c461529-40858219.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 25 日）据新华网 2026-12-25 报道：稳健前行，当好世界经济增长的“稳定锚”。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-25 由人民网公开发布，题干误标为新华网。原文：http://opinion.people.com.cn/n1/2026/1225/c461529-40857530.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 22 日）据人民网 2026-12-22 报道：展现应有担当，为全球治理谋动力。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-22 由人民网公开发布。原文：http://world.people.com.cn/n1/2026/1222/c1002-40855625.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 15 日）据求是网 2026-12-15 报道：于逆风中坚守 在开放中共赢。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-15 由人民网公开发布，题干误标为求是网。原文：http://world.people.com.cn/n1/2026/1215/c1002-40851320.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 26 日）据新华网 2026-12-26 报道：2026中国经济回眸丨巩固“稳”的基础。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-26 由新华网公开发布。原文：https://www.news.cn/fortune/20261226/36dba1e4c278423cbc6749cb7dba4138/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 26 日）据新华网 2026-12-26 报道：光影流年丨20载磨砺，见证我国“四极”科考发展。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-26 由新华网公开发布。原文：https://www.news.cn/politics/20261226/0f29cad272a44a19b25005b29fdc669b/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 26 日）据新华网 2026-12-26 报道：子弹库战国帛书《四时令》回归祖国。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-26 由新华网公开发布。原文：https://www.news.cn/photo/20261226/976172fd93d442bf8175a2f6af0e96d9/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 26 日）据求是网 2026-12-26 报道：京冀首条跨省域地铁北京地铁22号线正式通车运营。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-26 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/photo/20261226/7ddba504a0e5402d80acc9a6859b6007/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-26 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "年终购物车，有啥新变化？",
+      "报告显示：中国持续保持全球第一制造大国地位",
+      "深入生活、精耕细作，推出更多精品力作",
+      "建设现代化产业体系为什么要因地制宜"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-26 的报道：http://www.qstheory.cn/20261226/e3e94f64e45b4b3589255dade4259c92/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-26 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "建设现代化产业体系为什么要因地制宜",
+      "和音丨守正笃行，做动荡世界的“定盘星”",
+      "稳健前行，当好世界经济增长的“稳定锚”",
+      "展现应有担当，为全球治理谋动力"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-22 的报道：http://world.people.com.cn/n1/2026/1222/c1002-40855625.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-22 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "展现应有担当，为全球治理谋动力",
+      "于逆风中坚守 在开放中共赢",
+      "2026中国经济回眸丨巩固“稳”的基础",
+      "光影流年丨20载磨砺，见证我国“四极”科考发展"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-12-26 的报道：https://www.news.cn/fortune/20261226/36dba1e4c278423cbc6749cb7dba4138/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**British PM hails China's five-year plans for policy continuity** 其中的 “policy” 最接近的意思是（　）",
+     "options": [
+      "经济",
+      "贫困",
+      "教育",
+      "政策"
+     ],
+     "answer": 3,
+     "analysis": "“policy” 在新闻中意为「政策」。原文：https://www.chinadaily.com.cn/a/202612/26/WS6b2f559de4b03ebf851a48a8.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Leveraging classrooms to pass on heritage** 其中的 “heritage” 最接近的意思是（　）",
+     "options": [
+      "种子",
+      "合作",
+      "电影",
+      "文化遗产"
+     ],
+     "answer": 3,
+     "analysis": "“heritage” 在新闻中意为「文化遗产」。原文：https://www.chinadaily.com.cn/a/202612/26/WS6b2f4270e4b03ebf851a487e.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Lhasa's winning innovation formula** 其中的 “innovation” 最接近的意思是（　）",
+     "options": [
+      "绿色的",
+      "太空舱",
+      "创新",
+      "立法"
+     ],
+     "answer": 2,
+     "analysis": "“innovation” 在新闻中意为「创新」。原文：https://www.chinadaily.com.cn/a/202612/26/WS6b2f32d8e4b03ebf851a4869.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Clay artist keeps folk traditions alive in rural Hebei** 其中的 “rural” 最接近的意思是（　）",
+     "options": [
+      "农村的",
+      "改革",
+      "太空舱",
+      "航空"
+     ],
+     "answer": 0,
+     "analysis": "“rural” 在新闻中意为「农村的」。原文：https://www.chinadaily.com.cn/a/202612/26/WS6b2f9f4ce4b03ebf851a48e4.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China-Kenya music show opens doors for African female talent** 其中的 “talent” 最接近的意思是（　）",
+     "options": [
+      "冠军",
+      "能源",
+      "人才",
+      "奥运的"
+     ],
+     "answer": 2,
+     "analysis": "“talent” 在新闻中意为「人才」。原文：https://www.chinadaily.com.cn/a/202612/26/WS6b2f7165e4b03ebf851a48c5.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**New customs, tax policy to inject fresh vitality into Pingtan** 其中的 “policy” 最接近的意思是（　）",
+     "options": [
+      "文化",
+      "奥运的",
+      "政策",
+      "艺术"
+     ],
+     "answer": 2,
+     "analysis": "“policy” 在新闻中意为「政策」。原文：https://www.chinadaily.com.cn/a/202612/26/WS6b2f9da6e4b03ebf851a48e0.html"
     }
    }
   ]
