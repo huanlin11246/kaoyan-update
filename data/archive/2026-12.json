@@ -13,6 +13,46 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 到2030年全国居民健康素养水平力争提升到40%（2026-12-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 我国现存最早的帛书回归祖国（2026-12-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 交通运输部台湾岛以东海域海上交通专项执法圆满结束（2026-12-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 增强文艺创新创造活力（2026-12-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 天津促进文商旅融合发展：“融”出城市烟火（2026-12-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 四大系列、500余项活动 天津冬季文旅“上新”（2026-12-19）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：astronaut（航天员）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：defense（国防）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 内蒙古、福建、重庆、共青团中央组织开展多种形式宣讲活动（2026-12-27）"
    },
    {
@@ -46,14 +86,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：film（电影）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    }
   ],
   "items": [
@@ -609,6 +641,189 @@
       "10.57"
      ],
      "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=11-\\dfrac{3^{2}}{12+9}\\)。"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 27 日）据求是网 2026-12-27 报道：到2030年全国居民健康素养水平力争提升到40%。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-27 由求是网公开发布。原文：http://www.qstheory.cn/20261227/0d41ac815c074f34923a4241636cf9fb/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 27 日）据人民网 2026-12-27 报道：我国现存最早的帛书回归祖国。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-27 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261227/5ba70a63ec374c149d3021e888b2a189/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 27 日）据求是网 2026-12-27 报道：交通运输部台湾岛以东海域海上交通专项执法圆满结束。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-27 由求是网公开发布。原文：http://www.qstheory.cn/20261227/fddd3715ebf445978d935aa326a19716/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 27 日）据中国政府网 2026-12-27 报道：增强文艺创新创造活力。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-27 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261227/56ab1a51229c47019600b8218442cd52/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 27 日）据人民网 2026-12-27 报道：天津促进文商旅融合发展：“融”出城市烟火。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-27 由人民网公开发布。原文：http://tj.people.com.cn/n2/2026/1227/c375366-41790929.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 19 日）据新华网 2026-12-19 报道：四大系列、500余项活动 天津冬季文旅“上新”。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-19 由人民网公开发布，题干误标为新华网。原文：http://tj.people.com.cn/n2/2026/1219/c375366-41784070.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 10 日）据人民网 2026-12-10 报道：从竞技场到城市记忆 “百年民园”邀你共赴时光之约。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-10 由人民网公开发布。原文：http://tj.people.com.cn/n2/2026/1210/c375366-41775425.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 27 日）据求是网 2026-12-27 报道：时政微观察|\"老百姓的事就是大事\"。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-27 由人民网公开发布，题干误标为求是网。原文：http://politics.people.com.cn/n1/2026/1227/c461001-40858654.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 27 日）据新华网 2026-12-27 报道：动能转换一线观察：创新落地 开放链接。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-27 由新华网公开发布。原文：https://www.news.cn/fortune/20261227/d50bad0a24cc447892d6f15011585eb5/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 27 日）据新华网 2026-12-27 报道：我国成功发射吉利星座07组卫星。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-27 由新华网公开发布。原文：https://www.news.cn/photo/20261227/2b9341c26e284a5eb7a6c771ee9bb0c3/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 27 日）据新华网 2026-12-27 报道：我的光影故事丨在云岭大地，我用照片讲好铁路故事。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-27 由新华网公开发布。原文：https://www.news.cn/20261227/2bb272b319f3493b8ae1bde546eb71ab/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 27 日）据求是网 2026-12-27 报道：数说这一年，中国体育的奋进“密码”。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-27 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/sports/20261227/07bc50429e984966ad4ba4c9340b29bb/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-27 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "到2030年全国居民健康素养水平力争提升到40%",
+      "我国现存最早的帛书回归祖国",
+      "交通运输部台湾岛以东海域海上交通专项执法圆满结束",
+      "增强文艺创新创造活力"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-27 的报道：http://www.qstheory.cn/20261227/0d41ac815c074f34923a4241636cf9fb/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-27 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "增强文艺创新创造活力",
+      "天津促进文商旅融合发展：“融”出城市烟火",
+      "四大系列、500余项活动 天津冬季文旅“上新”",
+      "从竞技场到城市记忆 “百年民园”邀你共赴时光之约"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-10 的报道：http://tj.people.com.cn/n2/2026/1210/c375366-41775425.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-10 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "从竞技场到城市记忆 “百年民园”邀你共赴时光之约",
+      "时政微观察|\"老百姓的事就是大事\"",
+      "动能转换一线观察：创新落地 开放链接",
+      "我国成功发射吉利星座07组卫星"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-12-27 的报道：https://www.news.cn/fortune/20261227/d50bad0a24cc447892d6f15011585eb5/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Astronaut Zhu Yangzhu refreshes Chinese record for longest continuous stay in orbit** 其中的 “astronaut” 最接近的意思是（　）",
+     "options": [
+      "奥运的",
+      "能源",
+      "铁路",
+      "航天员"
+     ],
+     "answer": 3,
+     "analysis": "“astronaut” 在新闻中意为「航天员」。原文：https://www.chinadaily.com.cn/a/202612/27/WS6b30a892e4b03ebf851a496c.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Japan's soaring defense budget lays bare accelerating military buildup** 其中的 “defense” 最接近的意思是（　）",
+     "options": [
+      "法院",
+      "贫困",
+      "国防",
+      "太空舱"
+     ],
+     "answer": 2,
+     "analysis": "“defense” 在新闻中意为「国防」。原文：https://www.chinadaily.com.cn/a/202612/27/WS6b308584e4b03ebf851a495b.html"
     }
    }
   ]
