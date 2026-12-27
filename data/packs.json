@@ -13,6 +13,42 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[人民网] 财米油盐｜鱼油涨价近八成背后，超强厄尔尼诺还会影响什么？（2026-12-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 从“海水变蓝”看超强厄尔尼诺（2026-11-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 农业防灾减灾救灾，须臾不可放松（2026-12-23）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 修好\"心学\"强党性、注重增强战略思维 总书记这样要求（2026-12-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[新华网] 2026年全球“潮流中国”现象观察（2026-12-27）"
+   },
+   {
+    "subject": "政治",
+    "text": "[新华网] 年终报道丨新华社驻外记者的2026（2026-12-27）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：trade（贸易）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 到2030年全国居民健康素养水平力争提升到40%（2026-12-27）"
    },
    {
@@ -42,14 +78,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：defense（国防）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    },
    {
     "subject": "政治",
@@ -824,6 +852,123 @@
      ],
      "answer": 2,
      "analysis": "“defense” 在新闻中意为「国防」。原文：https://www.chinadaily.com.cn/a/202612/27/WS6b308584e4b03ebf851a495b.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 27 日）据人民网 2026-12-27 报道：财米油盐｜鱼油涨价近八成背后，超强厄尔尼诺还会影响什么？。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-27 由人民网公开发布。原文：https://finance.people.com.cn/n1/2026/1227/c1004-40858536.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·11 月 30 日）据中国政府网 2026-11-30 报道：从“海水变蓝”看超强厄尔尼诺。（　）",
+     "answer": false,
+     "analysis": "该条 2026-11-30 由人民网公开发布，题干误标为中国政府网。原文：https://finance.people.com.cn/n1/2026/1130/c1004-40842502.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 23 日）据人民网 2026-12-23 报道：农业防灾减灾救灾，须臾不可放松。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-23 由人民网公开发布。原文：https://finance.people.com.cn/n1/2026/1223/c1004-40856640.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 27 日）据中国共产党新闻网 2026-12-27 报道：修好\"心学\"强党性、注重增强战略思维 总书记这样要求。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-27 由人民网公开发布，题干误标为中国共产党新闻网。原文：http://politics.people.com.cn/n1/2026/1227/c461001-40858672.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 27 日）据新华网 2026-12-27 报道：2026年全球“潮流中国”现象观察。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-27 由新华网公开发布。原文：https://www.news.cn/politics/20261227/0523da398b774c41a727d9e8551fe1b1/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 27 日）据中国政府网 2026-12-27 报道：年终报道丨新华社驻外记者的2026。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-27 由新华网公开发布，题干误标为中国政府网。原文：https://www.news.cn/20261227/80054f284b064fcaa7b4aa10023a1af2/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 27 日）据新华网 2026-12-27 报道：从“和平方舟”到“吉祥方舟”，跨越16年的重逢。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-27 由新华网公开发布。原文：https://www.news.cn/20261227/b1bb9d35d8df47b8a01d87c51fbd8412/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 27 日）据中国共产党新闻网 2026-12-27 报道：12月28日起全国铁路实行新列车运行图。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-27 由新华网公开发布，题干误标为中国共产党新闻网。原文：https://www.news.cn/photo/20261227/8a2e1970694e4389a65e69654d84472a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-27 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "财米油盐｜鱼油涨价近八成背后，超强厄尔尼诺还会影响什么？",
+      "从“海水变蓝”看超强厄尔尼诺",
+      "农业防灾减灾救灾，须臾不可放松",
+      "修好\"心学\"强党性、注重增强战略思维 总书记这样要求"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 人民网 2026-12-27 的报道：https://finance.people.com.cn/n1/2026/1227/c1004-40858536.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-27 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "修好\"心学\"强党性、注重增强战略思维 总书记这样要求",
+      "2026年全球“潮流中国”现象观察",
+      "年终报道丨新华社驻外记者的2026",
+      "从“和平方舟”到“吉祥方舟”，跨越16年的重逢"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 新华网 2026-12-27 的报道：https://www.news.cn/20261227/b1bb9d35d8df47b8a01d87c51fbd8412/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China concludes probe on US trade barrier practices** 其中的 “trade” 最接近的意思是（　）",
+     "options": [
+      "环境",
+      "贸易",
+      "冠军",
+      "政策"
+     ],
+     "answer": 1,
+     "analysis": "“trade” 在新闻中意为「贸易」。原文：https://www.chinadaily.com.cn/a/202612/27/WS6b30f5cbe4b03ebf851a497c.html"
     }
    }
   ]
