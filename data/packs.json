@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[中国政府网] 中共中央办公厅印发《国家哲学社会科学发展“十五五”规划》（2026-12-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国政府网] 国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知（2026-12-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 商务部：对美两起贸易壁垒调查已完成 将适时公布结论（2026-12-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 哪些职业资格证书可享个税专项附加扣除（2026-12-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 以艺通心、美美与共（2026-12-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 当前中东正经历大动荡大调整大分化（2026-12-28）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：court（法院）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：talent（人才）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：legacy（遗产）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 中央军委表彰全军装备保障先进单位和先进个人（2026-12-28）"
    },
    {
@@ -42,18 +86,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：security（安全）"
-   },
-   {
-    "subject": "英语",
-    "text": "新闻词义：talent（人才）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    }
   ],
   "items": [
@@ -704,6 +736,312 @@
       "15.97"
      ],
      "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=16-\\dfrac{1^{2}}{20+11}\\)。"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 28 日）据中国政府网 2026-12-28 报道：中共中央办公厅印发《国家哲学社会科学发展“十五五”规划》。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-28 由中国政府网公开发布。原文：https://www.gov.cn/zhengce/202612/content_7089847.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 28 日）据中国共产党新闻网 2026-12-28 报道：国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-28 由中国政府网公开发布，题干误标为中国共产党新闻网。原文：https://www.gov.cn/zhengce/content/202612/content_7089830.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 28 日）据求是网 2026-12-28 报道：商务部：对美两起贸易壁垒调查已完成 将适时公布结论。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-28 由求是网公开发布。原文：http://www.qstheory.cn/20261228/e943adfb54be4c8f898a4249ded70d90/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 28 日）据中国政府网 2026-12-28 报道：哪些职业资格证书可享个税专项附加扣除。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-28 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261228/8252edeaf32940c4983c0b8b8fa952a5/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 28 日）据求是网 2026-12-28 报道：以艺通心、美美与共。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-28 由求是网公开发布。原文：http://www.qstheory.cn/20261228/2caa3c82a1b543d699ebd0cea3b85849/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 28 日）据中国共产党新闻网 2026-12-28 报道：当前中东正经历大动荡大调整大分化。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-28 由求是网公开发布，题干误标为中国共产党新闻网。原文：http://www.qstheory.cn/20261228/e4d51f359c77430088ba3e3c091ee236/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 28 日）据人民网 2026-12-28 报道：2026 世界朝着多极化方向加速演进。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-28 由人民网公开发布。原文：http://world.people.com.cn/n1/2026/1228/c1002-40858732.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 28 日）据求是网 2026-12-28 报道：2026，世界这样好评中国。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-28 由人民网公开发布，题干误标为求是网。原文：http://politics.people.com.cn/n1/2026/1228/c461001-40858743.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 28 日）据人民网 2026-12-28 报道：相向而行，读懂世界眼中的中国。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-28 由人民网公开发布。原文：http://opinion.people.com.cn/n1/2026/1228/c1003-40858742.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 28 日）据人民网 2026-12-28 报道：近观2026|元首外交引领双向奔赴。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-28 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1228/c461001-40859413.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 28 日）据新华网 2026-12-28 报道：总书记的2026丨步履所至 牵挂绵长。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-28 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261228/d62e9aced38f48de86e54e7485015f13/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 28 日）据求是网 2026-12-28 报道：总书记的2026，一瞬一帧的印记。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-28 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/politics/leaders/20261228/e47e2cf3086646f68cca0ced13b46e5c/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 28 日）据新华网 2026-12-28 报道：习近平外交思想理论新发展与实践新突破。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-28 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261228/7cb97ea22cc9494eb4051bc4b4b948c3/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 28 日）据人民网 2026-12-28 报道：心怀热爱 共赴山海——谈谈我们的2026。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-28 由新华网公开发布，题干误标为人民网。原文：https://www.news.cn/talking/20261228/39cdc9854f744b76944a73b0e5981d6b/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-28 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中共中央办公厅印发《国家哲学社会科学发展“十五五”规划》",
+      "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知",
+      "商务部：对美两起贸易壁垒调查已完成 将适时公布结论",
+      "哪些职业资格证书可享个税专项附加扣除"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 中国政府网 2026-12-28 的报道：https://www.gov.cn/zhengce/202612/content_7089847.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-28 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "哪些职业资格证书可享个税专项附加扣除",
+      "以艺通心、美美与共",
+      "当前中东正经历大动荡大调整大分化",
+      "2026 世界朝着多极化方向加速演进"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-28 的报道：http://world.people.com.cn/n1/2026/1228/c1002-40858732.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-28 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "2026 世界朝着多极化方向加速演进",
+      "2026，世界这样好评中国",
+      "相向而行，读懂世界眼中的中国",
+      "近观2026|元首外交引领双向奔赴"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 人民网 2026-12-28 的报道：http://opinion.people.com.cn/n1/2026/1228/c1003-40858742.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-28 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "近观2026|元首外交引领双向奔赴",
+      "总书记的2026丨步履所至 牵挂绵长",
+      "总书记的2026，一瞬一帧的印记",
+      "习近平外交思想理论新发展与实践新突破"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 新华网 2026-12-28 的报道：https://www.news.cn/politics/leaders/20261228/d62e9aced38f48de86e54e7485015f13/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Top court urges stronger action against financial crimes, investor protection** 其中的 “court” 最接近的意思是（　）",
+     "options": [
+      "太空舱",
+      "经济",
+      "政策",
+      "法院"
+     ],
+     "answer": 3,
+     "analysis": "“court” 在新闻中意为「法院」。原文：https://www.chinadaily.com.cn/a/202612/28/WS6b324ef8e4b03ebf851a4d32.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China expands talent visa program for Hong Kong, Macao SARs to nationwide** 其中的 “talent” 最接近的意思是（　）",
+     "options": [
+      "碳",
+      "博物馆",
+      "购物",
+      "人才"
+     ],
+     "answer": 3,
+     "analysis": "“talent” 在新闻中意为「人才」。原文：https://www.chinadaily.com.cn/a/202612/28/WS6b321c2fe4b03ebf851a4c89.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Turning legacy into a renewed chance for cooperation** 其中的 “legacy” 最接近的意思是（　）",
+     "options": [
+      "国防",
+      "研究",
+      "遗产",
+      "环境"
+     ],
+     "answer": 2,
+     "analysis": "“legacy” 在新闻中意为「遗产」。原文：https://www.chinadaily.com.cn/a/202612/28/WS6b31c401e4b03ebf851a4b2a.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China urges US to stop weaponizing trade and tech issues** 其中的 “trade” 最接近的意思是（　）",
+     "options": [
+      "贸易",
+      "航天器",
+      "太空舱",
+      "展览"
+     ],
+     "answer": 0,
+     "analysis": "“trade” 在新闻中意为「贸易」。原文：https://www.chinadaily.com.cn/a/202612/28/WS6b321bede4b03ebf851a4c84.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China's draft AI law aims for people-centered development and global cooperation** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "城市的",
+      "安全",
+      "合作",
+      "出口"
+     ],
+     "answer": 2,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/28/WS6b31ec00e4b03ebf851a4bc2.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Seed breeders chase sunshine to boost nation's soybean cultivation** 其中的 “seed” 最接近的意思是（　）",
+     "options": [
+      "峰会",
+      "航空",
+      "种子",
+      "投资"
+     ],
+     "answer": 2,
+     "analysis": "“seed” 在新闻中意为「种子」。原文：https://www.chinadaily.com.cn/a/202612/28/WS6b31b877e4b03ebf851a4a99.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**For master of porcelain art, peacocks are the ultimate subject** 其中的 “art” 最接近的意思是（　）",
+     "options": [
+      "艺术",
+      "航运",
+      "革命的",
+      "疫苗"
+     ],
+     "answer": 0,
+     "analysis": "“art” 在新闻中意为「艺术」。原文：https://www.chinadaily.com.cn/a/202612/28/WS6b31bfd7e4b03ebf851a4aee.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Xicheng's heritage goes from tradition to trend** 其中的 “heritage” 最接近的意思是（　）",
+     "options": [
+      "合作",
+      "文化遗产",
+      "监管",
+      "文化"
+     ],
+     "answer": 1,
+     "analysis": "“heritage” 在新闻中意为「文化遗产」。原文：https://www.chinadaily.com.cn/a/202612/28/WS6b321326e4b03ebf851a4c52.html"
     }
    }
   ]
