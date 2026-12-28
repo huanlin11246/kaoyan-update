@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 中国特色的社会帮扶为什么行？（2026-12-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 优秀文艺作品离不开优秀传统文化的丰厚滋养（2026-12-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 牢固树立马克思主义文艺观（2026-12-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 什么是中国特色的社会帮扶？（2026-12-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 我将无我 不负人民（2026-12-28）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 李强主持中柬泰三方领导人会晤（2026-12-28）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：legacy（遗产）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：sports（体育）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：port（港口）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[中国政府网] 中共中央办公厅印发《国家哲学社会科学发展“十五五”规划》（2026-12-28）"
    },
    {
@@ -42,18 +86,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：talent（人才）"
-   },
-   {
-    "subject": "英语",
-    "text": "新闻词义：legacy（遗产）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    },
    {
     "subject": "政治",
@@ -1042,6 +1074,279 @@
      ],
      "answer": 1,
      "analysis": "“heritage” 在新闻中意为「文化遗产」。原文：https://www.chinadaily.com.cn/a/202612/28/WS6b321326e4b03ebf851a4c52.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 28 日）据求是网 2026-12-28 报道：中国特色的社会帮扶为什么行？。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-28 由求是网公开发布。原文：http://www.qstheory.cn/20261228/571cbeee980446c7920cd880a93b52c2/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 28 日）据人民网 2026-12-28 报道：优秀文艺作品离不开优秀传统文化的丰厚滋养。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-28 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261228/bd7259abc48848329a08e6324d27384e/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 28 日）据求是网 2026-12-28 报道：牢固树立马克思主义文艺观。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-28 由求是网公开发布。原文：http://www.qstheory.cn/20261228/d1845fc7c210401aa8e5808a02161d94/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 28 日）据中国政府网 2026-12-28 报道：什么是中国特色的社会帮扶？。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-28 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261228/86ba5fbf821447fcb63358d24ca846e4/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 28 日）据人民网 2026-12-28 报道：我将无我 不负人民。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-28 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1228/c461001-40859411.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 28 日）据新华网 2026-12-28 报道：李强主持中柬泰三方领导人会晤。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-28 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1228/c1024-40859362.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 28 日）据人民网 2026-12-28 报道：赵乐际主持十四届全国人大常委会第二十六次会议。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-28 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1228/c1024-40859427.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 28 日）据求是网 2026-12-28 报道：《国家哲学社会科学发展\"十五五\"规划》印发。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-28 由人民网公开发布，题干误标为求是网。原文：http://politics.people.com.cn/n1/2026/1228/c1001-40859384.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 28 日）据新华网 2026-12-28 报道：2026中国经济回眸丨激发“进”的动能。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-28 由新华网公开发布。原文：https://www.news.cn/fortune/20261228/b28ff2a623b145f9952135a89cc8dde9/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 28 日）据新华网 2026-12-28 报道：2026，中国科技从蓝图擘画到工期推进。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-28 由新华网公开发布。原文：https://www.news.cn/tech/20261228/e15d116f4e724f8094c11a18e1196f43/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 28 日）据新华网 2026-12-28 报道：山东垂域大模型发展观察。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-28 由新华网公开发布。原文：https://www.news.cn/politics/20261228/60fa16b4d43546b893f475025611f102/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 28 日）据求是网 2026-12-28 报道：事关“幼有所育”，托育服务法草案二审稿有这些新看点。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-28 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/20261228/a8df96e0a9cc492ca42b4e535a1769d2/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-28 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中国特色的社会帮扶为什么行？",
+      "优秀文艺作品离不开优秀传统文化的丰厚滋养",
+      "牢固树立马克思主义文艺观",
+      "什么是中国特色的社会帮扶？"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-28 的报道：http://www.qstheory.cn/20261228/571cbeee980446c7920cd880a93b52c2/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-28 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "什么是中国特色的社会帮扶？",
+      "我将无我 不负人民",
+      "李强主持中柬泰三方领导人会晤",
+      "赵乐际主持十四届全国人大常委会第二十六次会议"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-28 的报道：http://politics.people.com.cn/n1/2026/1228/c1024-40859427.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-28 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "赵乐际主持十四届全国人大常委会第二十六次会议",
+      "《国家哲学社会科学发展\"十五五\"规划》印发",
+      "2026中国经济回眸丨激发“进”的动能",
+      "2026，中国科技从蓝图擘画到工期推进"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-12-28 的报道：https://www.news.cn/fortune/20261228/b28ff2a623b145f9952135a89cc8dde9/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Sino-Vietnamese youth inspired by Red legacy** 其中的 “legacy” 最接近的意思是（　）",
+     "options": [
+      "贸易",
+      "遗产",
+      "监管",
+      "市场"
+     ],
+     "answer": 1,
+     "analysis": "“legacy” 在新闻中意为「遗产」。原文：https://www.chinadaily.com.cn/a/202612/28/WS6b31a413e4b03ebf851a4a11.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Sports help reshape life in rural China** 其中的 “sports” 最接近的意思是（　）",
+     "options": [
+      "贫困",
+      "太空舱",
+      "体育",
+      "金融"
+     ],
+     "answer": 2,
+     "analysis": "“sports” 在新闻中意为「体育」。原文：https://www.chinadaily.com.cn/a/202612/28/WS6b31bb1fe4b03ebf851a4ad8.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Shandong Port Group launches initiative for container transport** 其中的 “port” 最接近的意思是（　）",
+     "options": [
+      "半导体",
+      "港口",
+      "外交",
+      "人才"
+     ],
+     "answer": 1,
+     "analysis": "“port” 在新闻中意为「港口」。原文：https://www.chinadaily.com.cn/a/202612/28/WS6b321b31e4b03ebf851a4c7a.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Nantong accelerates green transition in manufacturing** 其中的 “green” 最接近的意思是（　）",
+     "options": [
+      "医疗保健",
+      "协议",
+      "能源",
+      "绿色的"
+     ],
+     "answer": 3,
+     "analysis": "“green” 在新闻中意为「绿色的」。原文：https://www.chinadaily.com.cn/a/202612/28/WS6b321b2ae4b03ebf851a4c72.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**High-speed railway linking inland Hebei with major coal shipping port begins operations** 其中的 “railway” 最接近的意思是（　）",
+     "options": [
+      "疫苗",
+      "旅游业",
+      "铁路",
+      "气候"
+     ],
+     "answer": 2,
+     "analysis": "“railway” 在新闻中意为「铁路」。原文：https://www.chinadaily.com.cn/a/202612/28/WS6b31f7cae4b03ebf851a4bd8.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Gansu university unveils AI models to support agricultural modernization** 其中的 “modernization” 最接近的意思是（　）",
+     "options": [
+      "购物",
+      "现代化",
+      "医疗保健",
+      "人口"
+     ],
+     "answer": 1,
+     "analysis": "“modernization” 在新闻中意为「现代化」。原文：https://www.chinadaily.com.cn/a/202612/28/WS6b324d68e4b03ebf851a4d2b.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China congratulates Radomir Saicic on election as Serbian president** 其中的 “election” 最接近的意思是（　）",
+     "options": [
+      "选举",
+      "医疗保健",
+      "革命的",
+      "经济"
+     ],
+     "answer": 0,
+     "analysis": "“election” 在新闻中意为「选举」。原文：https://www.chinadaily.com.cn/a/202612/28/WS6b321c3ee4b03ebf851a4c8d.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Full text: Guilin Declaration of the Fifth Lancang-Mekong Cooperation Leader's Meeting** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "数字的",
+      "合作",
+      "峰会",
+      "人口"
+     ],
+     "answer": 1,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/28/WS6b3208f1e4b03ebf851a4bf5.html"
     }
    }
   ]
