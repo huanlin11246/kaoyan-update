@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 中东之变的深层动因（2026-12-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 我国社会帮扶理念与实践的世界意义（2026-12-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 创作更多有生命、有灵魂、有温度的作品（2026-12-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 谈到这件事,习近平加重了语气（2026-12-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 习近平:既防止\"新官不理旧账\",也防止\"三把火\"乱烧（2026-12-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 赵乐际同全国人大常委会会议列席代表座谈（2026-12-29）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：tariff（关税）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：diplomacy（外交）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：security（安全）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 全国铁路定新图开新线 流动中国添活力（2026-12-29）"
    },
    {
@@ -46,14 +90,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：railway（铁路）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    },
    {
     "subject": "政治",
@@ -1011,6 +1047,240 @@
      ],
      "answer": 1,
      "analysis": "“election” 在新闻中意为「选举」。原文：https://www.chinadaily.com.cn/a/202612/28/WS6b319a7ce4b03ebf851a49c6.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 29 日）据求是网 2026-12-29 报道：中东之变的深层动因。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-29 由求是网公开发布。原文：http://www.qstheory.cn/20261229/dda8f7edf55a4ac387b645d356a47f02/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 29 日）据人民网 2026-12-29 报道：我国社会帮扶理念与实践的世界意义。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-29 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261229/f4235f4de80145b185377ded547231bf/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 29 日）据求是网 2026-12-29 报道：创作更多有生命、有灵魂、有温度的作品。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-29 由求是网公开发布。原文：http://www.qstheory.cn/20261229/f437932f0c214284a244974dbca22d6f/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 29 日）据中国共产党新闻网 2026-12-29 报道：谈到这件事,习近平加重了语气。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-29 由人民网公开发布，题干误标为中国共产党新闻网。原文：http://politics.people.com.cn/n1/2026/1229/c461001-40860088.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 29 日）据人民网 2026-12-29 报道：习近平:既防止\"新官不理旧账\",也防止\"三把火\"乱烧。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-29 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1229/c461001-40860122.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 29 日）据新华网 2026-12-29 报道：赵乐际同全国人大常委会会议列席代表座谈。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-29 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1229/c1024-40860140.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 29 日）据人民网 2026-12-29 报道：中央军委表彰全军军事训练先进单位和先进个人。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-29 由人民网公开发布。原文：http://military.people.com.cn/n1/2026/1229/c1011-40860089.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据中国共产党新闻网 2026-12-30 报道：2026，总书记治国理政的难忘瞬间。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-30 由新华网公开发布，题干误标为中国共产党新闻网。原文：https://www.news.cn/politics/leaders/20261230/363e1d7e54844ed3a1588c62dfb47a74/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据新华网 2026-12-30 报道：十四届全国人大四次会议代表建议办理故事。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-30 由新华网公开发布。原文：https://www.news.cn/politics/20261230/ab8bc31af1fb4a1e99698632391e9d6a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 29 日）据新华网 2026-12-29 报道：2026年中国体育健儿共获148个世界冠军。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-29 由新华网公开发布。原文：https://www.news.cn/sports/20261229/cf434555920945e89b0e173877697b86/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 29 日）据新华网 2026-12-29 报道：2026，中国科技从追赶突围向引领争先。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-29 由新华网公开发布。原文：https://www.news.cn/tech/20261229/d435cff4840641e9b38e5aa09c76bffa/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-29 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中东之变的深层动因",
+      "我国社会帮扶理念与实践的世界意义",
+      "创作更多有生命、有灵魂、有温度的作品",
+      "谈到这件事,习近平加重了语气"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-29 的报道：http://www.qstheory.cn/20261229/dda8f7edf55a4ac387b645d356a47f02/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-29 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "谈到这件事,习近平加重了语气",
+      "习近平:既防止\"新官不理旧账\",也防止\"三把火\"乱烧",
+      "赵乐际同全国人大常委会会议列席代表座谈",
+      "中央军委表彰全军军事训练先进单位和先进个人"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-29 的报道：http://military.people.com.cn/n1/2026/1229/c1011-40860089.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-29 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中央军委表彰全军军事训练先进单位和先进个人",
+      "2026，总书记治国理政的难忘瞬间",
+      "十四届全国人大四次会议代表建议办理故事",
+      "2026年中国体育健儿共获148个世界冠军"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-12-30 的报道：https://www.news.cn/politics/20261230/ab8bc31af1fb4a1e99698632391e9d6a/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Tariff adjustments represent balanced approach to domestic and global needs: China Daily editorial** 其中的 “tariff” 最接近的意思是（　）",
+     "options": [
+      "对外开放",
+      "国防",
+      "关税",
+      "省"
+     ],
+     "answer": 2,
+     "analysis": "“tariff” 在新闻中意为「关税」。原文：https://www.chinadaily.com.cn/a/202612/29/WS6b33b683e4b03ebf851a50e9.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Beijing eyes growth, peace in diplomacy** 其中的 “diplomacy” 最接近的意思是（　）",
+     "options": [
+      "改革",
+      "种子",
+      "外交",
+      "气候"
+     ],
+     "answer": 2,
+     "analysis": "“diplomacy” 在新闻中意为「外交」。原文：https://www.chinadaily.com.cn/a/202612/29/WS6b33cf7be4b03ebf851a5103.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**UN security council holds emergency meeting on situation in Cuba** 其中的 “security” 最接近的意思是（　）",
+     "options": [
+      "医疗保健",
+      "协议",
+      "政策",
+      "安全"
+     ],
+     "answer": 3,
+     "analysis": "“security” 在新闻中意为「安全」。原文：https://www.chinadaily.com.cn/a/202612/29/WS6b33cf69e4b03ebf851a5101.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Dutch court bans Meta's smart glasses** 其中的 “court” 最接近的意思是（　）",
+     "options": [
+      "消费者",
+      "粮食",
+      "法院",
+      "就业"
+     ],
+     "answer": 2,
+     "analysis": "“court” 在新闻中意为「法院」。原文：https://www.chinadaily.com.cn/a/202612/29/WS6b331835e4b03ebf851a4f22.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China refines 2027 equipment renewal, consumer goods trade-in programs** 其中的 “consumer” 最接近的意思是（　）",
+     "options": [
+      "消费者",
+      "汽车",
+      "选举",
+      "展览"
+     ],
+     "answer": 0,
+     "analysis": "“consumer” 在新闻中意为「消费者」。原文：https://www.chinadaily.com.cn/a/202612/29/WS6b33bc7de4b03ebf851a50ef.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Central SOEs to step up share buybacks to bolster market confidence** 其中的 “market” 最接近的意思是（　）",
+     "options": [
+      "教练",
+      "航天员",
+      "市场",
+      "艺术"
+     ],
+     "answer": 2,
+     "analysis": "“market” 在新闻中意为「市场」。原文：https://www.chinadaily.com.cn/a/202612/29/WS6b33aad3e4b03ebf851a50d7.html"
     }
    }
   ]
