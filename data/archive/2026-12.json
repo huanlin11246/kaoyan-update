@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 全国铁路定新图开新线 流动中国添活力（2026-12-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 国产固定翼飞机完成南极首飞（2026-12-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 120名企业家成同学，聚合力共谋发展新篇（2026-12-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 国家统计局：经最终核实2025年GDP现价总量为1400573亿元（2026-12-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 李强分别会见缅甸总统敏昂莱（2026-12-29）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 柬埔寨首相洪玛奈（2026-12-29）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：sports（体育）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：economy（经济）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：railway（铁路）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 2026世界年度账单出炉：150亿世界杯进项、483亿军费支出、1.18亿人背井离乡……还有多少“挂账”留给2027？（2026-12-29）"
    },
    {
@@ -46,14 +90,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：pollution（污染）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    }
   ],
   "items": [
@@ -669,6 +705,312 @@
       "15.81"
      ],
      "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=16-\\dfrac{2^{2}}{16+5}\\)。"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 29 日）据求是网 2026-12-29 报道：全国铁路定新图开新线 流动中国添活力。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-29 由求是网公开发布。原文：http://www.qstheory.cn/20261229/d8fa6469f78a4910bca971d1ae023b3a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 29 日）据人民网 2026-12-29 报道：国产固定翼飞机完成南极首飞。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-29 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261229/58affc7fbb8c4003a63f52c2b826df09/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 29 日）据求是网 2026-12-29 报道：120名企业家成同学，聚合力共谋发展新篇。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-29 由求是网公开发布。原文：http://www.qstheory.cn/20261229/9695d62512c44684a3c47f070d583868/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 29 日）据中国政府网 2026-12-29 报道：国家统计局：经最终核实2025年GDP现价总量为1400573亿元。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-29 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261229/719dbaf39af0473b860b088cbe27dd7a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 29 日）据中国共产党新闻网 2026-12-29 报道：李强分别会见缅甸总统敏昂莱。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-29 由中国共产党新闻网公开发布。原文：https://cpc.people.com.cn/n1/2026/1229/c64094-40860077.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 29 日）据人民网 2026-12-29 报道：柬埔寨首相洪玛奈。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-29 由中国共产党新闻网公开发布，题干误标为人民网。原文：https://cpc.people.com.cn/n1/2026/1229/c64094-40860078.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 29 日）据人民网 2026-12-29 报道：2026 多极秩序在各方互动中加快塑造。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-29 由人民网公开发布。原文：http://world.people.com.cn/n1/2026/1229/c1002-40859501.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 29 日）据求是网 2026-12-29 报道：经纬线·与中国同行,就是与未来同行。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-29 由人民网公开发布，题干误标为求是网。原文：http://politics.people.com.cn/n1/2026/1229/c461001-40859959.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 29 日）据人民网 2026-12-29 报道：李强分别会见缅甸总统敏昂莱、。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-29 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1229/c1024-40859901.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 29 日）据人民网 2026-12-29 报道：柬埔寨首相洪玛奈。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-29 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1229/c1024-40859902.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 29 日）据新华网 2026-12-29 报道：2026中国经济回眸丨拓展“新”的优势。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-29 由新华网公开发布。原文：https://www.news.cn/20261229/28ba7de19bb34fc3b1347d4e3ea90a09/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 29 日）据求是网 2026-12-29 报道：新华社体育部评出2026年中国体育十大新闻。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-29 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/sports/20261229/c2f86ccdeb084e19b9a8e97a10df28f2/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 29 日）据新华网 2026-12-29 报道：新华社体育部评出2026年国际体育十大新闻。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-29 由新华网公开发布。原文：https://www.news.cn/sports/20261229/8f0adc8b4d8a4a4382cc75735ee6cf1f/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 29 日）据人民网 2026-12-29 报道：新华社出图丨2026体坛有多燃？100张照片告诉你。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-29 由新华网公开发布，题干误标为人民网。原文：https://www.news.cn/sports/20261229/e8f0fce5e78c414ba60018ebb431ff50/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-29 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "全国铁路定新图开新线 流动中国添活力",
+      "国产固定翼飞机完成南极首飞",
+      "120名企业家成同学，聚合力共谋发展新篇",
+      "国家统计局：经最终核实2025年GDP现价总量为1400573亿元"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-29 的报道：http://www.qstheory.cn/20261229/d8fa6469f78a4910bca971d1ae023b3a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-29 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "国家统计局：经最终核实2025年GDP现价总量为1400573亿元",
+      "李强分别会见缅甸总统敏昂莱",
+      "柬埔寨首相洪玛奈",
+      "2026 多极秩序在各方互动中加快塑造"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-29 的报道：http://world.people.com.cn/n1/2026/1229/c1002-40859501.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-29 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "2026 多极秩序在各方互动中加快塑造",
+      "经纬线·与中国同行,就是与未来同行",
+      "李强分别会见缅甸总统敏昂莱、",
+      "柬埔寨首相洪玛奈"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 人民网 2026-12-29 的报道：http://politics.people.com.cn/n1/2026/1229/c1024-40859901.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-29 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "柬埔寨首相洪玛奈",
+      "2026中国经济回眸丨拓展“新”的优势",
+      "新华社体育部评出2026年中国体育十大新闻",
+      "新华社体育部评出2026年国际体育十大新闻"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 新华网 2026-12-29 的报道：https://www.news.cn/20261229/28ba7de19bb34fc3b1347d4e3ea90a09/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Building on sports' economic potential** 其中的 “sports” 最接近的意思是（　）",
+     "options": [
+      "市场",
+      "体育",
+      "文化",
+      "艺术"
+     ],
+     "answer": 1,
+     "analysis": "“sports” 在新闻中意为「体育」。原文：https://www.chinadaily.com.cn/a/202612/29/WS6b331000e4b03ebf851a4ee2.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Kunming's first-store economy fuels consumption** 其中的 “economy” 最接近的意思是（　）",
+     "options": [
+      "税收",
+      "革命的",
+      "航空",
+      "经济"
+     ],
+     "answer": 3,
+     "analysis": "“economy” 在新闻中意为「经济」。原文：https://www.chinadaily.com.cn/a/202612/29/WS6b3374a5e4b03ebf851a5052.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Hangzhou-Quzhou railway boosts regional connectivity** 其中的 “railway” 最接近的意思是（　）",
+     "options": [
+      "贫困",
+      "监管",
+      "铁路",
+      "出口"
+     ],
+     "answer": 2,
+     "analysis": "“railway” 在新闻中意为「铁路」。原文：https://www.chinadaily.com.cn/a/202612/29/WS6b33749de4b03ebf851a504a.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Dalian International Commercial Court opens for cross-border commercial dispute resolution** 其中的 “court” 最接近的意思是（　）",
+     "options": [
+      "人口",
+      "技术",
+      "展览",
+      "法院"
+     ],
+     "answer": 3,
+     "analysis": "“court” 在新闻中意为「法院」。原文：https://www.chinadaily.com.cn/a/202612/29/WS6b33a02ae4b03ebf851a50be.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Chinese premier calls for joint efforts with Cambodia on path toward modernization** 其中的 “modernization” 最接近的意思是（　）",
+     "options": [
+      "峰会",
+      "现代化",
+      "半导体",
+      "金融"
+     ],
+     "answer": 1,
+     "analysis": "“modernization” 在新闻中意为「现代化」。原文：https://www.chinadaily.com.cn/a/202612/29/WS6b3370f2e4b03ebf851a503e.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China ready to strengthen mutual trust, expand practical cooperation with Myanmar: premier** 其中的 “cooperation” 最接近的意思是（　）",
+     "options": [
+      "铁路",
+      "合作",
+      "消费者",
+      "航运"
+     ],
+     "answer": 1,
+     "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/29/WS6b33704de4b03ebf851a503a.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Japan education minister resigns amid mounting criticism over fundraising scandal** 其中的 “education” 最接近的意思是（　）",
+     "options": [
+      "回收利用的",
+      "议会",
+      "创新",
+      "教育"
+     ],
+     "answer": 3,
+     "analysis": "“education” 在新闻中意为「教育」。原文：https://www.chinadaily.com.cn/a/202612/28/WS6b31cb58e4b03ebf851a4b58.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Radomir Saicic wins Serbia's presidential election: citizens' group 'Students Win Again!'** 其中的 “election” 最接近的意思是（　）",
+     "options": [
+      "碳",
+      "选举",
+      "太空舱",
+      "废弃物"
+     ],
+     "answer": 1,
+     "analysis": "“election” 在新闻中意为「选举」。原文：https://www.chinadaily.com.cn/a/202612/28/WS6b319a7ce4b03ebf851a49c6.html"
     }
    }
   ]
