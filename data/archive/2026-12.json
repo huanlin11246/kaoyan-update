@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 新年戏曲晚会在京举行 习近平等出席观看（2026-12-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 持续发力促内需 财金协同政策再优化（2026-12-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 2027年“两新”政策发布（2026-12-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 元旦假期日均出入境旅客将达236万人次 较去年同期增长7%（2026-12-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 新年戏曲晚会在京举行 习近平等出席观看（2026-12-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 一见·从\"全年主要目标\"到\"百年奋斗目标\"（2026-12-30）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：economy（经济）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：economy（经济）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：port（港口）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[中国政府网] 中华人民共和国反间谍法实施条例（2026-12-30）"
    },
    {
@@ -46,14 +90,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：security（安全）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    },
    {
     "subject": "政治",
@@ -1002,6 +1038,219 @@
      ],
      "answer": 2,
      "analysis": "“education” 在新闻中意为「教育」。原文：https://www.chinadaily.com.cn/a/202612/30/WS6b34c27fe4b03ebf851a5403.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据求是网 2026-12-30 报道：新年戏曲晚会在京举行 习近平等出席观看。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-30 由求是网公开发布。原文：http://www.qstheory.cn/20261230/16d6792552e941cf840cb96622d6c421/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据人民网 2026-12-30 报道：持续发力促内需 财金协同政策再优化。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-30 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261230/d42ad9d350e142f38738bfb8e4fd955b/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据求是网 2026-12-30 报道：2027年“两新”政策发布。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-30 由求是网公开发布。原文：http://www.qstheory.cn/20261230/530e347a04c24f28a81cd9b587a6e226/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据中国政府网 2026-12-30 报道：元旦假期日均出入境旅客将达236万人次 较去年同期增长7%。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-30 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261230/73c1bbbabcbd42fe9b4f3911344e91ce/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据人民网 2026-12-30 报道：新年戏曲晚会在京举行 习近平等出席观看。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-30 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1230/c1024-40860830.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据新华网 2026-12-30 报道：一见·从\"全年主要目标\"到\"百年奋斗目标\"。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-30 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2026/1230/c461001-40860823.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据人民网 2026-12-30 报道：时习之|重温习近平主席新年贺词,句句暖心!。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-30 由人民网公开发布。原文：http://cpc.people.com.cn/n1/2026/1230/c164113-40860671.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据求是网 2026-12-30 报道：《中华人民共和国反间谍法实施条例》。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-30 由人民网公开发布，题干误标为求是网。原文：http://society.people.com.cn/n1/2026/1230/c1008-40860791.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据新华网 2026-12-30 报道：每年新年贺词 人民都是主角。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-30 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261230/2a0c1031cdfc4190acbfa43da42cbbb4/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据新华网 2026-12-30 报道：新年贺词里的大国重器。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-30 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261230/474fbd7062a84296bf39f9411159796c/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据新华网 2026-12-30 报道：2026中国经济回眸丨激活“大”的潜能。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-30 由新华网公开发布。原文：https://www.news.cn/fortune/20261230/d3e8c86976fb4259b46b24e36eb6764d/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据求是网 2026-12-30 报道：AI狂奔，何以“为”人——新华体育2027新年献词。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-30 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/sports/20261230/31d1e66e66c14e5fb8529ad379c20efe/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-30 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "新年戏曲晚会在京举行 习近平等出席观看",
+      "持续发力促内需 财金协同政策再优化",
+      "2027年“两新”政策发布",
+      "元旦假期日均出入境旅客将达236万人次 较去年同期增长7%"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-30 的报道：http://www.qstheory.cn/20261230/16d6792552e941cf840cb96622d6c421/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-30 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "元旦假期日均出入境旅客将达236万人次 较去年同期增长7%",
+      "新年戏曲晚会在京举行 习近平等出席观看",
+      "一见·从\"全年主要目标\"到\"百年奋斗目标\"",
+      "时习之|重温习近平主席新年贺词,句句暖心!"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2026-12-30 的报道：http://cpc.people.com.cn/n1/2026/1230/c164113-40860671.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-30 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "时习之|重温习近平主席新年贺词,句句暖心!",
+      "《中华人民共和国反间谍法实施条例》",
+      "每年新年贺词 人民都是主角",
+      "新年贺词里的大国重器"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2026-12-30 的报道：https://www.news.cn/politics/leaders/20261230/2a0c1031cdfc4190acbfa43da42cbbb4/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**CBUAE forecasts UAE economy to grow 9.4% in 2027** 其中的 “economy” 最接近的意思是（　）",
+     "options": [
+      "奖牌",
+      "绿色的",
+      "经济",
+      "对外开放"
+     ],
+     "answer": 2,
+     "analysis": "“economy” 在新闻中意为「经济」。原文：https://www.chinadaily.com.cn/a/202612/30/WS6b349e59e4b03ebf851a537b.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China issues first mandatory national standard for platform economy** 其中的 “economy” 最接近的意思是（　）",
+     "options": [
+      "航天器",
+      "经济",
+      "电影",
+      "气候"
+     ],
+     "answer": 1,
+     "analysis": "“economy” 在新闻中意为「经济」。原文：https://www.chinadaily.com.cn/a/202612/30/WS6b351429e4b03ebf851a54c2.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**AI-powered, near-zero-carbon automated container terminal begins operating at Dalian Port** 其中的 “port” 最接近的意思是（　）",
+     "options": [
+      "太空舱",
+      "奥运的",
+      "港口",
+      "研究"
+     ],
+     "answer": 2,
+     "analysis": "“port” 在新闻中意为「港口」。原文：https://www.chinadaily.com.cn/a/202612/30/WS6b34a623e4b03ebf851a5388.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Danzhou pitches Yangpu Port as Hainan Free Trade Port 'model zone'** 其中的 “port” 最接近的意思是（　）",
+     "options": [
+      "种子",
+      "航运",
+      "可再生的",
+      "港口"
+     ],
+     "answer": 3,
+     "analysis": "“port” 在新闻中意为「港口」。原文：https://www.chinadaily.com.cn/a/202612/30/WS6b34b30be4b03ebf851a53bd.html"
     }
    }
   ]
