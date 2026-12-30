@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[中国政府网] 中华人民共和国反间谍法实施条例（2026-12-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国政府网] 国务院办公厅关于同意《广州南沙深化粤港澳全面合作发展规划》的函（2026-12-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国政府网] 国务院关于做好自由贸易试验区第八批改革试点经验复制推广工作的通知（2026-12-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 中国代表当场驳斥美方涉古巴无端指控（2026-12-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 特朗普称美古正在谈判 进展“非常顺利”（2026-12-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 8个单抗品种集采开标 将惠及更多肿瘤患者（2026-12-30）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：tourism（旅游业）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：railway（铁路）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：security（安全）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 国家主席习近平将发表二〇二七年新年贺词（2026-12-30）"
    },
    {
@@ -46,14 +90,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：tariff（关税）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    }
   ],
   "items": [
@@ -651,6 +687,321 @@
       "18.81"
      ],
      "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=19-\\dfrac{2^{2}}{17+4}\\)。"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据中国政府网 2026-12-30 报道：中华人民共和国反间谍法实施条例。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-30 由中国政府网公开发布。原文：https://www.gov.cn/zhengce/content/202612/content_7090050.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据中国共产党新闻网 2026-12-30 报道：国务院办公厅关于同意《广州南沙深化粤港澳全面合作发展规划》的函。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-30 由中国政府网公开发布，题干误标为中国共产党新闻网。原文：https://www.gov.cn/zhengce/content/202612/content_7090037.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据中国政府网 2026-12-30 报道：国务院关于做好自由贸易试验区第八批改革试点经验复制推广工作的通知。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-30 由中国政府网公开发布。原文：https://www.gov.cn/zhengce/content/202612/content_7090028.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据中国政府网 2026-12-30 报道：中国代表当场驳斥美方涉古巴无端指控。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-30 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261230/574e79d602d648dfa7f4507229a9d796/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据求是网 2026-12-30 报道：特朗普称美古正在谈判 进展“非常顺利”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-30 由求是网公开发布。原文：http://www.qstheory.cn/20261230/b3f7e3a6ab814cb99c22100eb73c4f79/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据中国共产党新闻网 2026-12-30 报道：8个单抗品种集采开标 将惠及更多肿瘤患者。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-30 由求是网公开发布，题干误标为中国共产党新闻网。原文：http://www.qstheory.cn/20261230/60f0781cae4141f198bed74fe5788b4a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据求是网 2026-12-30 报道：从“有房住”到“住好房”，“好房子”激活消费新动能。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-30 由求是网公开发布。原文：http://www.qstheory.cn/20261230/a9d909748ed24e4695ab7a72481a88e9/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据求是网 2026-12-30 报道：高质量发展故事汇｜让历史经典产业焕发时代新韵。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-30 由人民网公开发布，题干误标为求是网。原文：http://finance.people.com.cn/n1/2026/1230/c1004-40860197.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 29 日）据人民网 2026-12-29 报道：数智赋能，古方焕新生。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-29 由人民网公开发布。原文：http://finance.people.com.cn/n1/2026/1229/c1004-40859864.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 29 日）据人民网 2026-12-29 报道：跨界融合 老酒品新味。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-29 由人民网公开发布。原文：http://finance.people.com.cn/n1/2026/1229/c1004-40859866.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 29 日）据人民网 2026-12-29 报道：品牌出海，白瓷闯新路。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-29 由人民网公开发布。原文：http://finance.people.com.cn/n1/2026/1229/c1004-40859867.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据求是网 2026-12-30 报道：总书记的2026丨胸怀天下 大道同行。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-30 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/politics/leaders/20261230/77f5f461e61c491fbdf02226308e0166/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 29 日）据新华网 2026-12-29 报道：包容增长，让发展成果更多更公平惠及各国人民。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-29 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261229/eab01f2c40ee4ddf97b602d600a1deb0/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据人民网 2026-12-30 报道：中国经济面面观丨2026年终观察：数据之外，更看结构之变。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-30 由新华网公开发布，题干误标为人民网。原文：https://www.news.cn/fortune/20261230/5b956f0dcac94b2f9d150f0486f205dc/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据新华网 2026-12-30 报道：每一步，笃行向未来。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-30 由新华网公开发布。原文：https://www.news.cn/video/20261230/3ad2455b92f94495be26bb04884c665d/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-30 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中华人民共和国反间谍法实施条例",
+      "国务院办公厅关于同意《广州南沙深化粤港澳全面合作发展规划》的函",
+      "国务院关于做好自由贸易试验区第八批改革试点经验复制推广工作的通知",
+      "中国代表当场驳斥美方涉古巴无端指控"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 中国政府网 2026-12-30 的报道：https://www.gov.cn/zhengce/content/202612/content_7090050.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-30 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中国代表当场驳斥美方涉古巴无端指控",
+      "特朗普称美古正在谈判 进展“非常顺利”",
+      "8个单抗品种集采开标 将惠及更多肿瘤患者",
+      "从“有房住”到“住好房”，“好房子”激活消费新动能"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 求是网 2026-12-30 的报道：http://www.qstheory.cn/20261230/a9d909748ed24e4695ab7a72481a88e9/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-30 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "从“有房住”到“住好房”，“好房子”激活消费新动能",
+      "高质量发展故事汇｜让历史经典产业焕发时代新韵",
+      "数智赋能，古方焕新生",
+      "跨界融合 老酒品新味"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 人民网 2026-12-29 的报道：http://finance.people.com.cn/n1/2026/1229/c1004-40859864.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-29 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "跨界融合 老酒品新味",
+      "品牌出海，白瓷闯新路",
+      "总书记的2026丨胸怀天下 大道同行",
+      "包容增长，让发展成果更多更公平惠及各国人民"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 人民网 2026-12-29 的报道：http://finance.people.com.cn/n1/2026/1229/c1004-40859867.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China reviews Tourism Law to address industry challenges and boost growth** 其中的 “tourism” 最接近的意思是（　）",
+     "options": [
+      "旅游业",
+      "进口",
+      "就业",
+      "监管"
+     ],
+     "answer": 0,
+     "analysis": "“tourism” 在新闻中意为「旅游业」。原文：https://www.chinadaily.com.cn/a/202612/30/WS6b34a50be4b03ebf851a5380.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Shanghai East Railway Station progresses towards completion and operational goals** 其中的 “railway” 最接近的意思是（　）",
+     "options": [
+      "教育",
+      "对外开放",
+      "选举",
+      "铁路"
+     ],
+     "answer": 3,
+     "analysis": "“railway” 在新闻中意为「铁路」。原文：https://www.chinadaily.com.cn/a/202612/30/WS6b34c3d3e4b03ebf851a542a.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**US and Cuban ambassadors clash at UN Security Council meeting** 其中的 “security” 最接近的意思是（　）",
+     "options": [
+      "教育",
+      "废弃物",
+      "安全",
+      "医疗保健"
+     ],
+     "answer": 2,
+     "analysis": "“security” 在新闻中意为「安全」。原文：https://www.chinadaily.com.cn/a/202612/30/WS6b349d8ae4b03ebf851a536a.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Film revisits Mao Zedong's formative years** 其中的 “film” 最接近的意思是（　）",
+     "options": [
+      "金融",
+      "半导体",
+      "电影",
+      "技术"
+     ],
+     "answer": 2,
+     "analysis": "“film” 在新闻中意为「电影」。原文：https://www.chinadaily.com.cn/a/202612/30/WS6b34cba3e4b03ebf851a544d.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Animated film brings classic hero to big screen** 其中的 “film” 最接近的意思是（　）",
+     "options": [
+      "进口",
+      "市场",
+      "公民的",
+      "电影"
+     ],
+     "answer": 3,
+     "analysis": "“film” 在新闻中意为「电影」。原文：https://www.chinadaily.com.cn/a/202612/30/WS6b34c362e4b03ebf851a5420.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Heze peony culture shines in Romania** 其中的 “culture” 最接近的意思是（　）",
+     "options": [
+      "医疗保健",
+      "经济",
+      "税收",
+      "文化"
+     ],
+     "answer": 3,
+     "analysis": "“culture” 在新闻中意为「文化」。原文：https://www.chinadaily.com.cn/a/202612/30/WS6b34c282e4b03ebf851a5405.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Xiamen's foreign trade on track to top 1 trillion yuan** 其中的 “trade” 最接近的意思是（　）",
+     "options": [
+      "碳",
+      "贸易",
+      "经济的",
+      "市场"
+     ],
+     "answer": 1,
+     "analysis": "“trade” 在新闻中意为「贸易」。原文：https://www.chinadaily.com.cn/a/202612/30/WS6b34c27be4b03ebf851a53fd.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Nantong shares environmental education experience** 其中的 “education” 最接近的意思是（　）",
+     "options": [
+      "粮食",
+      "进口",
+      "教育",
+      "可再生的"
+     ],
+     "answer": 2,
+     "analysis": "“education” 在新闻中意为「教育」。原文：https://www.chinadaily.com.cn/a/202612/30/WS6b34c27fe4b03ebf851a5403.html"
     }
    }
   ]
