@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[中国政府网] 国务院关于修改和废止部分行政法规的决定（2026-12-31）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国政府网] 国务院办公厅关于开展第三次全国污染源普查的通知（2026-12-31）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 中华人民共和国主席令（第九十二号）（2026-12-31）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 中华人民共和国主席令（第九十三号）（2026-12-31）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 中华人民共和国主席令（第九十四号）（2026-12-31）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 中华人民共和国主席令（第九十五号）（2026-12-31）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：shopping（购物）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：imports（进口）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：policy（政策）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[求是网] 习近平致信祝贺中国国际电视台开播10周年（2026-12-31）"
    },
    {
@@ -42,18 +86,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：consumption（消费）"
-   },
-   {
-    "subject": "英语",
-    "text": "新闻词义：policy（政策）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    }
   ],
   "items": [
@@ -692,6 +724,363 @@
       "7.95"
      ],
      "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=8-\\dfrac{1^{2}}{17+5}\\)。"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据中国政府网 2026-12-31 报道：国务院关于修改和废止部分行政法规的决定。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-31 由中国政府网公开发布。原文：https://www.gov.cn/zhengce/content/202612/content_7090197.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据中国共产党新闻网 2026-12-31 报道：国务院办公厅关于开展第三次全国污染源普查的通知。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-31 由中国政府网公开发布，题干误标为中国共产党新闻网。原文：https://www.gov.cn/zhengce/content/202612/content_7090195.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据求是网 2026-12-31 报道：中华人民共和国主席令（第九十二号）。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-31 由求是网公开发布。原文：http://www.qstheory.cn/20261231/6cb83125ac5d45e1a02ad41a809a1b55/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据中国政府网 2026-12-31 报道：中华人民共和国主席令（第九十三号）。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-31 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261231/a474ff7d9bbe4f0ab828fef3f1455448/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据求是网 2026-12-31 报道：中华人民共和国主席令（第九十四号）。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-31 由求是网公开发布。原文：http://www.qstheory.cn/20261231/726d99bf289d4e77bd5ff9a5a13ddae5/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据中国共产党新闻网 2026-12-31 报道：中华人民共和国主席令（第九十五号）。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-31 由求是网公开发布，题干误标为中国共产党新闻网。原文：http://www.qstheory.cn/20261231/5e91d35c53e14e208b68b1e0140dc3ed/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据中国共产党新闻网 2026-12-31 报道：习语丨新年贺词里，这些话语温暖人心！。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-31 由中国共产党新闻网公开发布。原文：http://politics.people.com.cn/n1/2026/1231/c461001-40861508.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据中国政府网 2026-12-30 报道：新年贺词里的大国重器。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-30 由中国共产党新闻网公开发布，题干误标为中国政府网。原文：http://politics.people.com.cn/n1/2026/1230/c461001-40860687.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据中国共产党新闻网 2026-12-31 报道：每年新年贺词 人民都是主角。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-31 由中国共产党新闻网公开发布。原文：http://politics.people.com.cn/n1/2026/1231/c461001-40861241.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据中国共产党新闻网 2026-12-31 报道：感悟欣欣向荣的中国。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-31 由中国共产党新闻网公开发布。原文：http://politics.people.com.cn/n1/2026/1231/c461001-40861304.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据人民网 2026-12-31 报道：国家主席习近平发表二〇二七年新年贺词。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-31 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1231/c1024-40861564.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据中国政府网 2026-12-31 报道：中俄两国元首互致新年贺电。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-31 由人民网公开发布，题干误标为中国政府网。原文：http://politics.people.com.cn/n1/2026/1231/c1024-40861251.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据人民网 2026-12-31 报道：习近平致信祝贺中国国际电视台开播10周年。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-31 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1231/c1024-40861280.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据中国共产党新闻网 2026-12-31 报道：《求是》杂志发表习近平总书记重要文章。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-31 由人民网公开发布，题干误标为中国共产党新闻网。原文：http://politics.people.com.cn/n1/2026/1231/c1024-40861396.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据新华网 2026-12-31 报道：国家主席习近平发表二〇二七年新年贺词。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-31 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261231/5fa6052c553f43f5bd1c1544c9e0a2d9/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据中国政府网 2026-12-31 报道：全国政协举行新年茶话会。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-31 由新华网公开发布，题干误标为中国政府网。原文：https://www.news.cn/politics/leaders/20261231/f6a136039a104d2fa51f0f5af4721cc3/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据新华网 2026-12-31 报道：2026年新华社年度照片·足迹。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-31 由新华网公开发布。原文：https://www.news.cn/politics/leaders/20261231/92796104433e4769af045ddfee5875e5/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据中国共产党新闻网 2026-12-31 报道：钟华论：共绘中国式现代化新气象——2027年新年献词。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-31 由新华网公开发布，题干误标为中国共产党新闻网。原文：https://www.news.cn/politics/leaders/20261231/030ae556f7c044168f7a7406022f0f5a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-31 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "国务院关于修改和废止部分行政法规的决定",
+      "国务院办公厅关于开展第三次全国污染源普查的通知",
+      "中华人民共和国主席令（第九十二号）",
+      "中华人民共和国主席令（第九十三号）"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 中国政府网 2026-12-31 的报道：https://www.gov.cn/zhengce/content/202612/content_7090197.htm"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-31 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中华人民共和国主席令（第九十三号）",
+      "中华人民共和国主席令（第九十四号）",
+      "中华人民共和国主席令（第九十五号）",
+      "习语丨新年贺词里，这些话语温暖人心！"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 中国共产党新闻网 2026-12-31 的报道：http://politics.people.com.cn/n1/2026/1231/c461001-40861508.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-31 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习语丨新年贺词里，这些话语温暖人心！",
+      "新年贺词里的大国重器",
+      "每年新年贺词 人民都是主角",
+      "感悟欣欣向荣的中国"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 中国共产党新闻网 2026-12-31 的报道：http://politics.people.com.cn/n1/2026/1231/c461001-40861241.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-31 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "感悟欣欣向荣的中国",
+      "国家主席习近平发表二〇二七年新年贺词",
+      "中俄两国元首互致新年贺电",
+      "习近平致信祝贺中国国际电视台开播10周年"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 人民网 2026-12-31 的报道：http://politics.people.com.cn/n1/2026/1231/c1024-40861564.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-31 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平致信祝贺中国国际电视台开播10周年",
+      "《求是》杂志发表习近平总书记重要文章",
+      "国家主席习近平发表二〇二七年新年贺词",
+      "全国政协举行新年茶话会"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 人民网 2026-12-31 的报道：http://politics.people.com.cn/n1/2026/1231/c1024-40861280.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Why Chinese products filled shopping carts worldwide in 2026** 其中的 “shopping” 最接近的意思是（　）",
+     "options": [
+      "博物馆",
+      "购物",
+      "对外开放",
+      "污染"
+     ],
+     "answer": 1,
+     "analysis": "“shopping” 在新闻中意为「购物」。原文：https://www.chinadaily.com.cn/a/202612/31/WS6b360b92e4b03ebf851a572f.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China adjusts anti-discrimination measures on Canadian imports** 其中的 “imports” 最接近的意思是（　）",
+     "options": [
+      "进口",
+      "博物馆",
+      "就业",
+      "旅游业"
+     ],
+     "answer": 0,
+     "analysis": "“imports” 在新闻中意为「进口」。原文：https://www.chinadaily.com.cn/a/202612/31/WS6b35fdf7e4b03ebf851a570a.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Fujian adopts 19 policy adjustments to foster trade with Taiwan** 其中的 “policy” 最接近的意思是（　）",
+     "options": [
+      "粮食",
+      "奥运的",
+      "政策",
+      "城市的"
+     ],
+     "answer": 2,
+     "analysis": "“policy” 在新闻中意为「政策」。原文：https://www.chinadaily.com.cn/a/202612/31/WS6b3619dbe4b03ebf851a5763.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Communication at the grassroots level key to policy implementation** 其中的 “policy” 最接近的意思是（　）",
+     "options": [
+      "贸易",
+      "农业",
+      "政策",
+      "种子"
+     ],
+     "answer": 2,
+     "analysis": "“policy” 在新闻中意为「政策」。原文：https://www.chinadaily.com.cn/a/202612/31/WS6b35b64be4b03ebf851a562a.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China sets 2030 goal for climate adaptation system** 其中的 “climate” 最接近的意思是（　）",
+     "options": [
+      "奖牌",
+      "人口",
+      "气候",
+      "旅客"
+     ],
+     "answer": 2,
+     "analysis": "“climate” 在新闻中意为「气候」。原文：https://www.chinadaily.com.cn/a/202612/31/WS6b35e4cee4b03ebf851a56e1.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Thailand eyes boost in international tourism** 其中的 “tourism” 最接近的意思是（　）",
+     "options": [
+      "国防",
+      "对外开放",
+      "旅游业",
+      "太空舱"
+     ],
+     "answer": 2,
+     "analysis": "“tourism” 在新闻中意为「旅游业」。原文：https://www.chinadaily.com.cn/a/202612/31/WS6b35b53fe4b03ebf851a560e.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Doctors develop noninvasive BCI technology to treat tinnitus** 其中的 “technology” 最接近的意思是（　）",
+     "options": [
+      "奖牌",
+      "技术",
+      "市场",
+      "体育"
+     ],
+     "answer": 1,
+     "analysis": "“technology” 在新闻中意为「技术」。原文：https://www.chinadaily.com.cn/a/202612/31/WS6b35acbce4b03ebf851a5580.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Turkiye taps digital platforms to draw Chinese tourists** 其中的 “digital” 最接近的意思是（　）",
+     "options": [
+      "航空",
+      "电影",
+      "数字的",
+      "艺术"
+     ],
+     "answer": 2,
+     "analysis": "“digital” 在新闻中意为「数字的」。原文：https://www.chinadaily.com.cn/a/202612/31/WS6b35b4d0e4b03ebf851a55ff.html"
     }
    }
   ]
