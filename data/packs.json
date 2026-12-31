@@ -13,6 +13,50 @@
   "highlights": [
    {
     "subject": "政治",
+    "text": "[求是网] 中华人民共和国主席令（第九十六号）（2026-12-31）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 国家主席习近平发表二〇二七年新年贺词（2026-12-31）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 全国政协举行新年茶话会 习近平发表重要讲话（2026-12-31）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平：在全国政协新年茶话会上的讲话（2026-12-31）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 国家主席习近平发表二〇二七年新年贺词（2026-12-31）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 全国政协举行新年茶话会（2026-12-31）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：sports（体育）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：agreement（协议）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：economic（经济的）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
+   {
+    "subject": "政治",
     "text": "[中国政府网] 国务院关于修改和废止部分行政法规的决定（2026-12-31）"
    },
    {
@@ -46,14 +90,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：policy（政策）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    },
    {
     "subject": "政治",
@@ -1081,6 +1117,276 @@
      ],
      "answer": 2,
      "analysis": "“digital” 在新闻中意为「数字的」。原文：https://www.chinadaily.com.cn/a/202612/31/WS6b35b4d0e4b03ebf851a55ff.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据求是网 2026-12-31 报道：中华人民共和国主席令（第九十六号）。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-31 由求是网公开发布。原文：http://www.qstheory.cn/20261231/c9f906436e564182aae0cba5979a6aec/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据人民网 2026-12-31 报道：国家主席习近平发表二〇二七年新年贺词。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-31 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261231/6da563a8dcb2459b8682422412af24d3/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据求是网 2026-12-31 报道：全国政协举行新年茶话会 习近平发表重要讲话。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-31 由求是网公开发布。原文：http://www.qstheory.cn/20261231/294e51339816495fa5ee157d6f270e58/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据中国政府网 2026-12-31 报道：习近平：在全国政协新年茶话会上的讲话。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-31 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261231/718929c0689b41749bebba352e864f1e/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据中国共产党新闻网 2026-12-31 报道：国家主席习近平发表二〇二七年新年贺词。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-31 由中国共产党新闻网公开发布。原文：http://cpc.people.com.cn/n1/2026/1231/c435113-40861570.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据人民网 2026-12-31 报道：全国政协举行新年茶话会。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-31 由中国共产党新闻网公开发布，题干误标为人民网。原文：https://cpc.people.com.cn/n1/2026/1231/c435113-40861559.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据中国共产党新闻网 2026-12-31 报道：《求是》杂志发表习近平总书记重要文章《深入学习贯彻党的二十届五中全会精神。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-31 由中国共产党新闻网公开发布。原文：https://cpc.people.com.cn/n1/2026/1231/c64094-40861479.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据求是网 2026-12-31 报道：国家主席习近平向大家致以美好的祝福。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-31 由人民网公开发布，题干误标为求是网。原文：http://politics.people.com.cn/n1/2026/1231/c461001-40861588.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据人民网 2026-12-31 报道：习近平：幸福需要大家一起创造和守护。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-31 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1231/c461001-40861593.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据人民网 2026-12-31 报道：中国愿同各国一起，立己达人、美美与共、同行大道。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-31 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1231/c461001-40861601.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据人民网 2026-12-31 报道：我们要以实际行动迎接党的二十一大胜利召开。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-31 由人民网公开发布。原文：http://politics.people.com.cn/n1/2026/1231/c461001-40861606.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·1 月 1 日）据求是网 2027-01-01 报道：满怀热爱期许 追逐荣光梦想——聆听二〇二七年新年贺词。（　）",
+     "answer": false,
+     "analysis": "该条 2027-01-01 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/politics/leaders/20270101/8eaa5c1dd3e246b19dcf2b950ea4d09b/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据新华网 2026-12-31 报道：微视频丨中国机遇清单。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-31 由新华网公开发布。原文：https://www.news.cn/world/20261231/beac03ab768940878a893379c17aca41/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据人民网 2026-12-31 报道：99次！从2026年发射新纪录看航天强国新征程。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-31 由新华网公开发布，题干误标为人民网。原文：https://www.news.cn/tech/20261231/bfc5d7cc7ee5423a931b466a6289235c/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据新华网 2026-12-31 报道：十年跑赢GDP，体育产业“好体力”。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-31 由新华网公开发布。原文：https://www.news.cn/sports/20261231/406bf46029924dc9b6d85911c3fb655f/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-31 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中华人民共和国主席令（第九十六号）",
+      "国家主席习近平发表二〇二七年新年贺词",
+      "全国政协举行新年茶话会 习近平发表重要讲话",
+      "习近平：在全国政协新年茶话会上的讲话"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-31 的报道：http://www.qstheory.cn/20261231/c9f906436e564182aae0cba5979a6aec/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-31 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平：在全国政协新年茶话会上的讲话",
+      "国家主席习近平发表二〇二七年新年贺词",
+      "全国政协举行新年茶话会",
+      "《求是》杂志发表习近平总书记重要文章《深入学习贯彻党的二十届五中全会精神"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 中国共产党新闻网 2026-12-31 的报道：https://cpc.people.com.cn/n1/2026/1231/c64094-40861479.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-31 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "《求是》杂志发表习近平总书记重要文章《深入学习贯彻党的二十届五中全会精神",
+      "国家主席习近平向大家致以美好的祝福",
+      "习近平：幸福需要大家一起创造和守护",
+      "中国愿同各国一起，立己达人、美美与共、同行大道"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 人民网 2026-12-31 的报道：http://politics.people.com.cn/n1/2026/1231/c461001-40861593.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-31 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中国愿同各国一起，立己达人、美美与共、同行大道",
+      "我们要以实际行动迎接党的二十一大胜利召开",
+      "满怀热爱期许 追逐荣光梦想——聆听二〇二七年新年贺词",
+      "微视频丨中国机遇清单"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 人民网 2026-12-31 的报道：http://politics.people.com.cn/n1/2026/1231/c461001-40861606.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Sports breathe new life into Langao** 其中的 “sports” 最接近的意思是（　）",
+     "options": [
+      "文化",
+      "体育",
+      "购物",
+      "议会"
+     ],
+     "answer": 1,
+     "analysis": "“sports” 在新闻中意为「体育」。原文：https://www.chinadaily.com.cn/a/202612/31/WS6b359ef7e4b03ebf851a5528.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Kunming and Kuching South sign friendship city agreement** 其中的 “agreement” 最接近的意思是（　）",
+     "options": [
+      "冠军",
+      "农村的",
+      "奥运的",
+      "协议"
+     ],
+     "answer": 3,
+     "analysis": "“agreement” 在新闻中意为「协议」。原文：https://www.chinadaily.com.cn/a/202612/31/WS6b360ef8e4b03ebf851a5734.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Tianjin and Syrdarya region explore closer economic ties** 其中的 “economic” 最接近的意思是（　）",
+     "options": [
+      "经济的",
+      "文化遗产",
+      "基础设施",
+      "碳"
+     ],
+     "answer": 0,
+     "analysis": "“economic” 在新闻中意为「经济的」。原文：https://www.chinadaily.com.cn/a/202612/31/WS6b360efae4b03ebf851a5736.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China's economic activities on way to stabilization as demand remains key** 其中的 “economic” 最接近的意思是（　）",
+     "options": [
+      "经济的",
+      "医疗保健",
+      "出口",
+      "消费者"
+     ],
+     "answer": 0,
+     "analysis": "“economic” 在新闻中意为「经济的」。原文：https://www.chinadaily.com.cn/a/202612/31/WS6b3668ebe4b03ebf851a57f5.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**In a billion-dollar jewelry trade, pricing power lies in 'who gets recognized'** 其中的 “trade” 最接近的意思是（　）",
+     "options": [
+      "经济",
+      "贸易",
+      "现代化",
+      "奖牌"
+     ],
+     "answer": 1,
+     "analysis": "“trade” 在新闻中意为「贸易」。原文：https://www.chinadaily.com.cn/a/202612/31/WS6b35f2f4e4b03ebf851a56f4.html"
     }
    }
   ]
