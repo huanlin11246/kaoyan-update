@@ -1,5 +1,684 @@
 [
  {
+  "id": "d20270101",
+  "date": "2027-01-01",
+  "title": "每日全科新题 · 1 月 1 日",
+  "tags": [
+   "全科",
+   "时政",
+   "词汇",
+   "计算",
+   "电路"
+  ],
+  "highlights": [
+   {
+    "subject": "政治",
+    "text": "[求是网] 习近平向瑞士新任联邦主席卡西斯致贺电（2027-01-01）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 外交部介绍2026年中国外交工作进展：七大亮点举世瞩目（2026-12-31）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 经济日报推出2026十大国际经济新闻（2026-12-31）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 2027年1月1日起，一批国家标准将实施（2026-12-31）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 习近平主席新年贺词鼓舞广大干部群众团结一心、拼搏进取（2027-01-01）"
+   },
+   {
+    "subject": "政治",
+    "text": "[中国共产党新闻网] 人民日报评论员：新征程上的每一步，都凝结着大家辛勤的付出（2027-01-01）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：economy（经济）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：green（绿色的）"
+   },
+   {
+    "subject": "英语",
+    "text": "新闻词义：economic（经济的）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   }
+  ],
+  "items": [
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·1 月 1 日）据求是网 2027-01-01 报道：习近平向瑞士新任联邦主席卡西斯致贺电。（　）",
+     "answer": true,
+     "analysis": "该条 2027-01-01 由求是网公开发布。原文：http://www.qstheory.cn/20270101/74706ac36e5c4c37a53cf621ceaff573/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据人民网 2026-12-31 报道：外交部介绍2026年中国外交工作进展：七大亮点举世瞩目。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-31 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261231/7462d7feace74a2ca37a455d703a5f03/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据求是网 2026-12-31 报道：经济日报推出2026十大国际经济新闻。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-31 由求是网公开发布。原文：http://www.qstheory.cn/20261231/a915b68d66dc4d31a0dc6b9dd48d682a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据中国政府网 2026-12-31 报道：2027年1月1日起，一批国家标准将实施。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-31 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261231/b2fa239aec794c5597a1cc92eb8516bc/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·1 月 1 日）据中国共产党新闻网 2027-01-01 报道：习近平主席新年贺词鼓舞广大干部群众团结一心、拼搏进取。（　）",
+     "answer": true,
+     "analysis": "该条 2027-01-01 由中国共产党新闻网公开发布。原文：http://politics.people.com.cn/n1/2027/0101/c461001-40861697.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·1 月 1 日）据人民网 2027-01-01 报道：人民日报评论员：新征程上的每一步，都凝结着大家辛勤的付出。（　）",
+     "answer": false,
+     "analysis": "该条 2027-01-01 由中国共产党新闻网公开发布，题干误标为人民网。原文：http://opinion.people.com.cn/n1/2027/0101/c461529-40861695.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·1 月 1 日）据中国共产党新闻网 2027-01-01 报道：汇聚海内外中华儿女团结奋进的磅礴力量。（　）",
+     "answer": true,
+     "analysis": "该条 2027-01-01 由中国共产党新闻网公开发布。原文：http://politics.people.com.cn/n1/2027/0101/c461001-40861696.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·1 月 1 日）据中国政府网 2027-01-01 报道：《求是》杂志发表习近平总书记重要文章《深入学习贯彻党的二十届五中全会精神。（　）",
+     "answer": false,
+     "analysis": "该条 2027-01-01 由中国共产党新闻网公开发布，题干误标为中国政府网。原文：https://cpc.people.com.cn/n1/2027/0101/c64094-40861750.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·1 月 1 日）据人民网 2027-01-01 报道：国家主席习近平发表二〇二七年新年贺词。（　）",
+     "answer": true,
+     "analysis": "该条 2027-01-01 由人民网公开发布。原文：http://politics.people.com.cn/n1/2027/0101/c1024-40861688.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·1 月 1 日）据人民网 2027-01-01 报道：习近平向瑞士新任联邦主席卡西斯致贺电。（　）",
+     "answer": true,
+     "analysis": "该条 2027-01-01 由人民网公开发布。原文：http://politics.people.com.cn/n1/2027/0101/c1024-40861938.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·1 月 1 日）据人民网 2027-01-01 报道：习近平致信祝贺中国国际电视台开播10周年。（　）",
+     "answer": true,
+     "analysis": "该条 2027-01-01 由人民网公开发布。原文：http://politics.people.com.cn/n1/2027/0101/c1024-40861689.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·1 月 1 日）据中国政府网 2027-01-01 报道：《求是》杂志发表习近平总书记重要文章。（　）",
+     "answer": false,
+     "analysis": "该条 2027-01-01 由人民网公开发布，题干误标为中国政府网。原文：http://politics.people.com.cn/n1/2027/0101/c1001-40861693.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·1 月 1 日）据新华网 2027-01-01 报道：零下十度，天安门广场这一幕让人热血沸腾。（　）",
+     "answer": true,
+     "analysis": "该条 2027-01-01 由新华网公开发布。原文：https://www.news.cn/local/20270101/58baa55873a4405098d983abf4e5f47f/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·1 月 1 日）据人民网 2027-01-01 报道：2026年新华社年度照片·国内新闻。（　）",
+     "answer": false,
+     "analysis": "该条 2027-01-01 由新华网公开发布，题干误标为人民网。原文：https://www.news.cn/photo/20270101/1c96a5e6d56f4385ba5418f05ecd12ad/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·1 月 1 日）据新华网 2027-01-01 报道：2026年新华社年度照片·国际新闻。（　）",
+     "answer": true,
+     "analysis": "该条 2027-01-01 由新华网公开发布。原文：https://www.news.cn/photo/20270101/c4aae353bb3f49189c7a3b7b362756ac/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·1 月 1 日）据中国政府网 2027-01-01 报道：2026年新华社年度照片·体育新闻。（　）",
+     "answer": false,
+     "analysis": "该条 2027-01-01 由新华网公开发布，题干误标为中国政府网。原文：https://www.news.cn/photo/20270101/07536bfdc4294df38caf8f52eae490b1/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2027-01-01 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平向瑞士新任联邦主席卡西斯致贺电",
+      "外交部介绍2026年中国外交工作进展：七大亮点举世瞩目",
+      "经济日报推出2026十大国际经济新闻",
+      "2027年1月1日起，一批国家标准将实施"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2027-01-01 的报道：http://www.qstheory.cn/20270101/74706ac36e5c4c37a53cf621ceaff573/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-31 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "2027年1月1日起，一批国家标准将实施",
+      "习近平主席新年贺词鼓舞广大干部群众团结一心、拼搏进取",
+      "人民日报评论员：新征程上的每一步，都凝结着大家辛勤的付出",
+      "汇聚海内外中华儿女团结奋进的磅礴力量"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 中国共产党新闻网 2027-01-01 的报道：http://politics.people.com.cn/n1/2027/0101/c461001-40861696.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2027-01-01 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "汇聚海内外中华儿女团结奋进的磅礴力量",
+      "《求是》杂志发表习近平总书记重要文章《深入学习贯彻党的二十届五中全会精神",
+      "国家主席习近平发表二〇二七年新年贺词",
+      "习近平向瑞士新任联邦主席卡西斯致贺电"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 人民网 2027-01-01 的报道：http://politics.people.com.cn/n1/2027/0101/c1024-40861688.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2027-01-01 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "习近平向瑞士新任联邦主席卡西斯致贺电",
+      "习近平致信祝贺中国国际电视台开播10周年",
+      "《求是》杂志发表习近平总书记重要文章",
+      "零下十度，天安门广场这一幕让人热血沸腾"
+     ],
+     "answer": 1,
+     "analysis": "正确项来自 人民网 2027-01-01 的报道：http://politics.people.com.cn/n1/2027/0101/c1024-40861689.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2027-01-01 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "零下十度，天安门广场这一幕让人热血沸腾",
+      "2026年新华社年度照片·国内新闻",
+      "2026年新华社年度照片·国际新闻",
+      "2026年新华社年度照片·体育新闻"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 新华网 2027-01-01 的报道：https://www.news.cn/local/20270101/58baa55873a4405098d983abf4e5f47f/c.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Concert economy hits a high note** 其中的 “economy” 最接近的意思是（　）",
+     "options": [
+      "铁路",
+      "经济",
+      "考试",
+      "进口"
+     ],
+     "answer": 1,
+     "analysis": "“economy” 在新闻中意为「经济」。原文：https://www.chinadaily.com.cn/a/202701/01/WS6b370adbe4b03ebf851a5889.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China's green push racks up pivotal milestones** 其中的 “green” 最接近的意思是（　）",
+     "options": [
+      "奖牌",
+      "绿色的",
+      "展览",
+      "现代化"
+     ],
+     "answer": 1,
+     "analysis": "“green” 在新闻中意为「绿色的」。原文：https://www.chinadaily.com.cn/a/202701/01/WS6b370128e4b03ebf851a5875.html"
+    }
+   },
+   {
+    "path": "english/eng1/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**China's economic activities on way to stabilization** 其中的 “economic” 最接近的意思是（　）",
+     "options": [
+      "关税",
+      "对外开放",
+      "经济的",
+      "半导体"
+     ],
+     "answer": 2,
+     "analysis": "“economic” 在新闻中意为「经济的」。原文：https://www.chinadaily.com.cn/a/202701/01/WS6b36ec44e4b03ebf851a5837.html"
+    }
+   },
+   {
+    "path": "english/eng2/reading",
+    "q": {
+     "type": "choice",
+     "stem": "China Daily 报道标题：**Lamu's rich culture charms tourists** 其中的 “culture” 最接近的意思是（　）",
+     "options": [
+      "文化",
+      "旅客",
+      "丰收",
+      "农村的"
+     ],
+     "answer": 0,
+     "analysis": "“culture” 在新闻中意为「文化」。原文：https://www.chinadaily.com.cn/a/202701/01/WS6b370b0de4b03ebf851a588e.html"
+    }
+   },
+   {
+    "path": "math/math1/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求极限 \\(\\lim\\limits_{x\\to0}\\dfrac{\\sin 6x}{3x}\\)。",
+     "answer": "2",
+     "accept": [
+      "2",
+      "2.00"
+     ],
+     "analysis": "\\(x\\to0\\) 时 \\(\\sin 6x\\sim 6x\\)，原式 \\(=\\dfrac{6}{3}\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "设 \\(f(x)=x^{3}+2x^{2}+0x\\)，求 \\(f'(3)\\)。",
+     "answer": "39",
+     "accept": [
+      "39"
+     ],
+     "analysis": "\\(f'(x)=3x^{2}+4x+0\\)，代入 \\(x=3\\) 得 \\(39\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求定积分 \\(\\int_{0}^{2}(5x+3)\\,\\mathrm{d}x\\)。",
+     "answer": "16",
+     "accept": [
+      "16",
+      "16.00"
+     ],
+     "analysis": "\\(\\left[\\dfrac{5}{2}x^{2}+3x\\right]_{0}^{2}=16\\)。"
+    }
+   },
+   {
+    "path": "math/math2/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求极限 \\(\\lim\\limits_{x\\to0}\\dfrac{\\sin 4x}{3x}\\)。",
+     "answer": "4/3",
+     "accept": [
+      "4/3",
+      "1.33",
+      "1.33"
+     ],
+     "analysis": "\\(x\\to0\\) 时 \\(\\sin 4x\\sim 4x\\)，原式 \\(=\\dfrac{4}{3}\\)。"
+    }
+   },
+   {
+    "path": "math/math2/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "设 \\(f(x)=x^{3}-1x^{2}-3x\\)，求 \\(f'(1)\\)。",
+     "answer": "-2",
+     "accept": [
+      "-2"
+     ],
+     "analysis": "\\(f'(x)=3x^{2}-2x-3\\)，代入 \\(x=1\\) 得 \\(-2\\)。"
+    }
+   },
+   {
+    "path": "math/math2/gaoshu",
+    "q": {
+     "type": "calc",
+     "stem": "求定积分 \\(\\int_{0}^{3}(x+4)\\,\\mathrm{d}x\\)。",
+     "answer": "33/2",
+     "accept": [
+      "33/2",
+      "16.50",
+      "16.50"
+     ],
+     "analysis": "\\(\\left[\\dfrac{1}{2}x^{2}+4x\\right]_{0}^{3}=33/2\\)。"
+    }
+   },
+   {
+    "path": "math/math1/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "计算二阶行列式 \\(\\begin{vmatrix}3&1\\\\4&2\\end{vmatrix}\\)。",
+     "answer": "2",
+     "accept": [
+      "2"
+     ],
+     "analysis": "二阶行列式 \\(=ad-bc=3\\times2-1\\times4=2\\)。"
+    }
+   },
+   {
+    "path": "math/math1/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "矩阵 \\(A=\\begin{bmatrix}1&5\\\\0&5\\end{bmatrix}\\) 的两个特征值之和为多少？",
+     "answer": "6",
+     "accept": [
+      "6"
+     ],
+     "analysis": "上三角矩阵的特征值就是对角元 \\(1,5\\)，其和为迹 \\(6\\)。"
+    }
+   },
+   {
+    "path": "math/math2/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "计算二阶行列式 \\(\\begin{vmatrix}5&3\\\\2&5\\end{vmatrix}\\)。",
+     "answer": "19",
+     "accept": [
+      "19"
+     ],
+     "analysis": "二阶行列式 \\(=ad-bc=5\\times5-3\\times2=19\\)。"
+    }
+   },
+   {
+    "path": "math/math2/xiandai",
+    "q": {
+     "type": "calc",
+     "stem": "矩阵 \\(A=\\begin{bmatrix}4&5\\\\0&5\\end{bmatrix}\\) 的两个特征值之和为多少？",
+     "answer": "9",
+     "accept": [
+      "9"
+     ],
+     "analysis": "上三角矩阵的特征值就是对角元 \\(4,5\\)，其和为迹 \\(9\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gailv",
+    "q": {
+     "type": "calc",
+     "stem": "袋中有 5 个白球、2 个黑球，随机取出一球，取到白球的概率是（　）。",
+     "answer": "5/7",
+     "accept": [
+      "5/7",
+      "5/7",
+      "0.71"
+     ],
+     "analysis": "古典概型，\\(P=\\dfrac{5}{5+2}=5/7\\)。"
+    }
+   },
+   {
+    "path": "math/math1/gailv",
+    "q": {
+     "type": "calc",
+     "stem": "已知 \\(P(A)=3/10,\\ P(B)=1/10,\\ P(AB)=1/10\\)，求 \\(P(A\\cup B)\\)。",
+     "answer": "3/10",
+     "accept": [
+      "3/10",
+      "0.30"
+     ],
+     "analysis": "\\(P(A\\cup B)=P(A)+P(B)-P(AB)=3/10\\)。"
+    }
+   },
+   {
+    "path": "circuit/laws",
+    "q": {
+     "type": "calc",
+     "stem": "三个电阻 \\(R_1=7\\,\\Omega,R_2=7\\,\\Omega,R_3=7\\,\\Omega\\) 串联接在 \\(10\\,\\text{V}\\) 电压源上，求电流 \\(I\\)（A）。",
+     "answer": "10/21",
+     "accept": [
+      "10/21",
+      "0.48"
+     ],
+     "analysis": "\\(I=\\dfrac{U}{R_1+R_2+R_3}=\\dfrac{10}{21}\\)。"
+    }
+   },
+   {
+    "path": "circuit/laws",
+    "q": {
+     "type": "calc",
+     "stem": "\\(R=7\\,\\Omega\\) 的电阻流过 \\(I=7\\,\\text{A}\\) 的电流，求它吸收的功率（W）。",
+     "answer": "343",
+     "accept": [
+      "343"
+     ],
+     "analysis": "\\(P=RI^{2}=7\\times7^{2}\\)。"
+    }
+   },
+   {
+    "path": "circuit/equiv",
+    "q": {
+     "type": "calc",
+     "stem": "\\(R_1=7\\,\\Omega\\) 与 \\(R_2=7\\,\\Omega\\) 并联，求等效电阻（\\(\\Omega\\)）。",
+     "answer": "7/2",
+     "accept": [
+      "7/2",
+      "3.50"
+     ],
+     "analysis": "\\(R_{eq}=\\dfrac{R_1R_2}{R_1+R_2}=\\dfrac{49}{14}\\)。"
+    }
+   },
+   {
+    "path": "circuit/analysis",
+    "q": {
+     "type": "calc",
+     "stem": "节点电路中，\\(1\\,\\text{A}\\) 电流源全部注入某节点，该节点经 \\(R_1=7\\,\\Omega\\) 与 \\(R_2=7\\,\\Omega\\) 接地，求节点电压（V）。",
+     "answer": "7/2",
+     "accept": [
+      "7/2",
+      "3.50"
+     ],
+     "analysis": "节点方程 \\(\\left(\\dfrac1{7}+\\dfrac1{7}\\right)U=1\\)，解得 \\(U=7/2\\)。"
+    }
+   },
+   {
+    "path": "circuit/theorems",
+    "q": {
+     "type": "calc",
+     "stem": "戴维南等效电路中 \\(U_{oc}=22\\,\\text{V}\\)，\\(R_{eq}=\\dfrac{7\\times7}{7+7}\\,\\Omega\\)，求负载可获得的最大功率（W）。",
+     "answer": "242/7",
+     "accept": [
+      "242/7",
+      "34.57"
+     ],
+     "analysis": "最大功率 \\(P_{max}=\\dfrac{U_{oc}^{2}}{4R_{eq}}=242/7\\)。"
+    }
+   },
+   {
+    "path": "circuit/opamp",
+    "q": {
+     "type": "calc",
+     "stem": "反相放大电路中 \\(R_f=24\\,\\text{k}\\Omega\\)，\\(R_1=2\\,\\text{k}\\Omega\\)，\\(u_i=2\\,\\text{mV}\\)，求 \\(u_o\\)（mV）。",
+     "answer": "-24",
+     "accept": [
+      "-24"
+     ],
+     "analysis": "\\(u_o=-\\dfrac{R_f}{R_1}u_i=-\\dfrac{24}{2}\\times2\\)。"
+    }
+   },
+   {
+    "path": "circuit/energystore",
+    "q": {
+     "type": "calc",
+     "stem": "\\(C=10\\,\\mu\\text{F}\\) 的电容两端电压为 \\(24\\,\\text{V}\\)，求储存的电场能量（mJ）。",
+     "answer": "72/25",
+     "accept": [
+      "72/25",
+      "2.88"
+     ],
+     "analysis": "\\(W=\\dfrac12CU^{2}=\\dfrac12\\times10\\,\\mu\\text{F}\\times(24\\,\\text{V})^{2}\\)。"
+    }
+   },
+   {
+    "path": "circuit/dynamic",
+    "q": {
+     "type": "calc",
+     "stem": "\\(R=7\\,\\text{k}\\Omega\\) 与 \\(C=10\\,\\mu\\text{F}\\) 构成一阶 RC 电路，求时间常数 \\(\\tau\\)（ms）。",
+     "answer": "7/100",
+     "accept": [
+      "7/100",
+      "0.07"
+     ],
+     "analysis": "\\(\\tau=RC=7\\,\\text{k}\\Omega\\times10\\,\\mu\\text{F}\\)。"
+    }
+   },
+   {
+    "path": "circuit/sinusoid",
+    "q": {
+     "type": "calc",
+     "stem": "阻抗 \\(Z=20+j20\\,\\Omega\\)，求其模 \\(|Z|\\)（\\(\\Omega\\)，保留两位小数）。",
+     "answer": "28.28",
+     "accept": [
+      "28.28"
+     ],
+     "analysis": "\\(|Z|=\\sqrt{R^{2}+X^{2}}=\\sqrt{20^{2}+20^{2}}\\)。"
+    }
+   },
+   {
+    "path": "circuit/frequency",
+    "q": {
+     "type": "calc",
+     "stem": "RLC 串联电路中 \\(L=19\\,\\text{mH}\\)，\\(C=126\\,\\mu\\text{F}\\)，求谐振频率 \\(f_0\\)（Hz，保留一位小数）。",
+     "answer": "102.9",
+     "accept": [
+      "102.9"
+     ],
+     "analysis": "\\(f_0=\\dfrac1{2\\pi\\sqrt{LC}}\\)，代入 \\(L=19\\,\\text{mH},C=126\\,\\mu\\text{F}\\)。"
+    }
+   },
+   {
+    "path": "circuit/coupling",
+    "q": {
+     "type": "calc",
+     "stem": "两线圈 \\(L_1=7\\,\\text{mH}\\)，\\(L_2=19\\,\\text{mH}\\)，耦合系数 \\(k=0.3\\)，求互感 \\(M\\)（mH）。",
+     "answer": "3.46",
+     "accept": [
+      "3.46"
+     ],
+     "analysis": "\\(M=k\\sqrt{L_1L_2}=0.3\\times\\sqrt{7\\times19}\\)。"
+    }
+   },
+   {
+    "path": "circuit/threephase",
+    "q": {
+     "type": "calc",
+     "stem": "三相电源线电压为 \\(415\\,\\text{V}\\)，对称星形负载的相电压是多少 V（保留一位小数）？",
+     "answer": "239.6",
+     "accept": [
+      "239.6"
+     ],
+     "analysis": "星形连接 \\(U_l=\\sqrt3 U_p\\)，故 \\(U_p=\\dfrac{415}{\\sqrt3}\\)。"
+    }
+   },
+   {
+    "path": "circuit/nonsinusoid",
+    "q": {
+     "type": "calc",
+     "stem": "非正弦电流 \\(i(t)=12+9\\sin\\omega t\\,\\text{A}\\)，求其有效值（A，保留两位小数）。",
+     "answer": "13.58",
+     "accept": [
+      "13.58"
+     ],
+     "analysis": "\\(I=\\sqrt{12^{2}+\\left(\\dfrac{9}{\\sqrt2}\\right)^{2}}\\)。"
+    }
+   },
+   {
+    "path": "circuit/laplace",
+    "q": {
+     "type": "calc",
+     "stem": "已知 \\(F(s)=\\dfrac1{s+2}\\)，求初值 \\(f(0_+)\\)。",
+     "answer": "1",
+     "accept": [
+      "1"
+     ],
+     "analysis": "初值定理 \\(f(0_+)=\\lim\\limits_{s\\to\\infty}sF(s)=\\lim\\limits_{s\\to\\infty}\\dfrac{s}{s+2}=1\\)。"
+    }
+   },
+   {
+    "path": "circuit/twoport",
+    "q": {
+     "type": "calc",
+     "stem": "二端口 \\(Z_{11}=13\\,\\Omega,Z_{12}=Z_{21}=4\\,\\Omega,Z_{22}=17\\,\\Omega\\)，负载 \\(Z_L=4\\,\\Omega\\)，求输入阻抗（\\(\\Omega\\)）。",
+     "answer": "257/21",
+     "accept": [
+      "257/21",
+      "12.24"
+     ],
+     "analysis": "\\(Z_{in}=Z_{11}-\\dfrac{Z_{12}Z_{21}}{Z_{22}+Z_L}=13-\\dfrac{4^{2}}{17+4}\\)。"
+    }
+   }
+  ]
+ },
+ {
   "id": "d20261231",
   "date": "2026-12-31",
   "title": "每日全科新题 · 12 月 31 日",
