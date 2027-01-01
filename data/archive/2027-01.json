@@ -6,11 +6,42 @@
   "tags": [
    "全科",
    "时政",
-   "词汇",
    "计算",
    "电路"
   ],
   "highlights": [
+   {
+    "subject": "政治",
+    "text": "[求是网] 中东之变的走势观察（2026-12-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 以艺通心、美美与共（2026-12-30）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 【新闻联播】《求是》杂志发表习近平总书记重要文章《深入学习贯彻党的二十届五中全会精神》（2027-01-01）"
+   },
+   {
+    "subject": "政治",
+    "text": "[求是网] 2027年第1期《求是》杂志发表习近平总书记重要文章（2026-12-31）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 学习手记·聆听新年贺词｜“新新三样”擦亮中国名片（2027-01-01）"
+   },
+   {
+    "subject": "政治",
+    "text": "[人民网] 做动荡世界的稳定力量（2027-01-01）"
+   },
+   {
+    "subject": "数学",
+    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
+   },
+   {
+    "subject": "电路",
+    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
+   },
    {
     "subject": "政治",
     "text": "[求是网] 司法部、国家安全部负责人就《中华人民共和国反间谍法实施条例》答记者问（2026-12-31）"
@@ -42,14 +73,6 @@
    {
     "subject": "英语",
     "text": "新闻词义：cooperation（合作）"
-   },
-   {
-    "subject": "数学",
-    "text": "高数极限/导数/积分、线代行列式、概率古典概型各一题，答案可自判。"
-   },
-   {
-    "subject": "电路",
-    "text": "定律、等效、节点法、戴维南、运放、动态元件与二端口各一题，答案可自判。"
    },
    {
     "subject": "政治",
@@ -889,6 +912,159 @@
      ],
      "answer": 2,
      "analysis": "“cooperation” 在新闻中意为「合作」。原文：https://www.chinadaily.com.cn/a/202612/31/WS6b3676cfe4b03ebf851a5802.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据求是网 2026-12-30 报道：中东之变的走势观察。（　）",
+     "answer": true,
+     "analysis": "该条 2026-12-30 由求是网公开发布。原文：http://www.qstheory.cn/20261230/4a7c50ecb8134b1a9eb34b0f1032f114/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 30 日）据人民网 2026-12-30 报道：以艺通心、美美与共。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-30 由求是网公开发布，题干误标为人民网。原文：http://www.qstheory.cn/20261230/eaf6481f18d0486f94f7e6c76ee0747a/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·1 月 1 日）据求是网 2027-01-01 报道：【新闻联播】《求是》杂志发表习近平总书记重要文章《深入学习贯彻党的二十届五中全会精神》。（　）",
+     "answer": true,
+     "analysis": "该条 2027-01-01 由求是网公开发布。原文：http://www.qstheory.cn/20270101/7234c68121e843e598a7dd9f04f62d8c/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·12 月 31 日）据中国政府网 2026-12-31 报道：2027年第1期《求是》杂志发表习近平总书记重要文章。（　）",
+     "answer": false,
+     "analysis": "该条 2026-12-31 由求是网公开发布，题干误标为中国政府网。原文：http://www.qstheory.cn/20261231/86390fb8a011428a8378940a555c5841/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·1 月 1 日）据人民网 2027-01-01 报道：学习手记·聆听新年贺词｜“新新三样”擦亮中国名片。（　）",
+     "answer": true,
+     "analysis": "该条 2027-01-01 由人民网公开发布。原文：http://politics.people.com.cn/n1/2027/0101/c461001-40861979.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·1 月 1 日）据新华网 2027-01-01 报道：做动荡世界的稳定力量。（　）",
+     "answer": false,
+     "analysis": "该条 2027-01-01 由人民网公开发布，题干误标为新华网。原文：http://politics.people.com.cn/n1/2027/0101/c461001-40861719.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·1 月 1 日）据人民网 2027-01-01 报道：从年度作品看2026年文艺收获。（　）",
+     "answer": true,
+     "analysis": "该条 2027-01-01 由人民网公开发布。原文：http://ent.people.com.cn/n1/2027/0101/c1012-40861720.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·1 月 1 日）据求是网 2027-01-01 报道：会宁地震灾区安置点的新年第一天。（　）",
+     "answer": false,
+     "analysis": "该条 2027-01-01 由人民网公开发布，题干误标为求是网。原文：http://pic.people.com.cn/n1/2027/0101/c1016-40861984.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·1 月 1 日）据新华网 2027-01-01 报道：万象更新 共赴新年。（　）",
+     "answer": true,
+     "analysis": "该条 2027-01-01 由新华网公开发布。原文：https://www.news.cn/politics/20270101/125a51e74f7a42c387fe025225a0d040/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·1 月 1 日）据新华网 2027-01-01 报道：2027聚力启新丨沐光赴新程。（　）",
+     "answer": true,
+     "analysis": "该条 2027-01-01 由新华网公开发布。原文：https://www.news.cn/politics/20270101/2fa93e4688bd4471b64b1b3130a34762/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·1 月 1 日）据新华网 2027-01-01 报道：第四次全国农业普查现场登记工作全面展开。（　）",
+     "answer": true,
+     "analysis": "该条 2027-01-01 由新华网公开发布。原文：https://www.news.cn/photo/20270101/7cff739c6c3a40849ccc6920a5f9a589/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "judge",
+     "stem": "（时政·1 月 1 日）据求是网 2027-01-01 报道：一簇火，两座城，赴一场北国冰雪与青春之约。（　）",
+     "answer": false,
+     "analysis": "该条 2027-01-01 由新华网公开发布，题干误标为求是网。原文：https://www.news.cn/sports/20270101/8539f04e03fb446f83b833df53e30324/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-30 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "中东之变的走势观察",
+      "以艺通心、美美与共",
+      "【新闻联播】《求是》杂志发表习近平总书记重要文章《深入学习贯彻党的二十届五中全会精神》",
+      "2027年第1期《求是》杂志发表习近平总书记重要文章"
+     ],
+     "answer": 0,
+     "analysis": "正确项来自 求是网 2026-12-30 的报道：http://www.qstheory.cn/20261230/4a7c50ecb8134b1a9eb34b0f1032f114/c.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2026-12-31 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "2027年第1期《求是》杂志发表习近平总书记重要文章",
+      "学习手记·聆听新年贺词｜“新新三样”擦亮中国名片",
+      "做动荡世界的稳定力量",
+      "从年度作品看2026年文艺收获"
+     ],
+     "answer": 3,
+     "analysis": "正确项来自 人民网 2027-01-01 的报道：http://ent.people.com.cn/n1/2027/0101/c1012-40861720.html"
+    }
+   },
+   {
+    "path": "politics/shizheng",
+    "q": {
+     "type": "choice",
+     "stem": "下列四条中，哪一条是 2027-01-01 前后官方媒体公开发布的报道标题？（　）",
+     "options": [
+      "从年度作品看2026年文艺收获",
+      "会宁地震灾区安置点的新年第一天",
+      "万象更新 共赴新年",
+      "2027聚力启新丨沐光赴新程"
+     ],
+     "answer": 2,
+     "analysis": "正确项来自 新华网 2027-01-01 的报道：https://www.news.cn/politics/20270101/125a51e74f7a42c387fe025225a0d040/c.html"
     }
    }
   ]
